@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T08:44:40.763547+00:00",
+  "generated_at": "2026-12-01T02:36:48.292522+00:00",
   "expected_sources": 15,
   "successful_sources": 15,
   "failed_sources": [],
-  "raw_new_count": 58,
-  "deduped_count": 53,
-  "deep_read_count": 18,
+  "raw_new_count": 39,
+  "deduped_count": 34,
+  "deep_read_count": 14,
   "sources": [
     {
       "name": "ECデータラボ | 株式会社Nint (ニント)",
@@ -22,13 +22,13 @@
     {
       "name": "ECのミカタ",
       "status": "ok",
-      "new_count": 5,
+      "new_count": 1,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 157,
+      "coverage_cached_count": 158,
       "coverage_errors": []
     },
     {
@@ -46,13 +46,13 @@
     {
       "name": "AdverTimes.（アドタイ） by 宣伝会議",
       "status": "ok",
-      "new_count": 22,
+      "new_count": 5,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 334,
+      "coverage_cached_count": 339,
       "coverage_errors": []
     },
     {
@@ -70,7 +70,7 @@
     {
       "name": "博報堂生活総合研究所",
       "status": "ok",
-      "new_count": 1,
+      "new_count": 0,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
@@ -88,7 +88,7 @@
       "coverage_methods": [
         "official_listing"
       ],
-      "coverage_cached_count": 53,
+      "coverage_cached_count": 54,
       "coverage_errors": []
     },
     {
@@ -125,7 +125,7 @@
         "feed_cache",
         "markezine_feeder"
       ],
-      "coverage_cached_count": 326,
+      "coverage_cached_count": 334,
       "coverage_errors": [
         "article_listing: 403 Client Error: Forbidden for url: https://markezine.jp/article",
         "column_listing: 403 Client Error: Forbidden for url: https://markezine.jp/article/t/%E3%82%B3%E3%83%A9%E3%83%A0"
@@ -134,7 +134,7 @@
     {
       "name": "Agenda note (アジェンダノート)",
       "status": "ok",
-      "new_count": 3,
+      "new_count": 2,
       "error": null,
       "coverage_status": "enhanced",
       "coverage_methods": [
@@ -143,7 +143,7 @@
         "serialization_listing",
         "conference_listing"
       ],
-      "coverage_cached_count": 49,
+      "coverage_cached_count": 50,
       "coverage_errors": []
     },
     {
@@ -155,19 +155,19 @@
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 32,
+      "coverage_cached_count": 33,
       "coverage_errors": []
     },
     {
       "name": "ネットショップ担当者フォーラム",
       "status": "ok",
-      "new_count": 7,
+      "new_count": 9,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 228,
+      "coverage_cached_count": 237,
       "coverage_errors": []
     },
     {
@@ -185,7 +185,7 @@
     {
       "name": "ITmedia ビジネスオンライン 最新記事一覧",
       "status": "ok",
-      "new_count": 8,
+      "new_count": 10,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
@@ -201,8 +201,8 @@
   },
   "dedupe_version": "url+title-v1",
   "semantic_model_family": "multilingual-e5",
-  "semantic_rescored_count": 3119,
-  "semantic_deep_read_count": 2,
+  "semantic_rescored_count": 3093,
+  "semantic_deep_read_count": 1,
   "adaptive_source_control": {
     "enabled": true,
     "window_days": 56,
@@ -222,11 +222,11 @@
   },
   "storage_lifecycle": {
     "hot_retention_days": 90,
-    "hot_count": 3390,
-    "cold_count": 1199
+    "hot_count": 3376,
+    "cold_count": 1247
   },
   "coverage_audit": {
-    "generated_at": "2026-11-30T08:43:08.717253+00:00",
+    "generated_at": "2026-12-01T02:35:27.513258+00:00",
     "retention_days": 45,
     "tracking_start": "2026-08-10",
     "enhanced_count": 2,
