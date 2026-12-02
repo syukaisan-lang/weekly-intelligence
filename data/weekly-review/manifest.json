@@ -2,14 +2,14 @@
   "policy_version": 44,
   "review_version": 41,
   "window_days": 7,
-  "total": 271,
-  "latest_seen": "2026-12-01T02:36:48.048Z",
+  "total": 283,
+  "latest_seen": "2026-12-02T03:04:40.635Z",
   "decisions": {
-    "待核验": 198,
-    "值得精读": 30,
-    "摘要足够": 28,
-    "跳过": 11,
-    "值得阅读": 4
+    "待核验": 203,
+    "摘要足够": 24,
+    "值得精读": 35,
+    "跳过": 15,
+    "值得阅读": 6
   },
   "batches": [
     {
@@ -78,7 +78,11 @@
     },
     {
       "file": "batch-017.json",
-      "articles": 15
+      "articles": 16
+    },
+    {
+      "file": "batch-018.json",
+      "articles": 11
     }
   ]
 }
