@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T07:52:39.106594+00:00",
+  "generated_at": "2026-12-04T08:06:59.919095+00:00",
   "expected_sources": 15,
   "successful_sources": 15,
   "failed_sources": [],
-  "raw_new_count": 71,
-  "deduped_count": 66,
-  "deep_read_count": 24,
+  "raw_new_count": 48,
+  "deduped_count": 43,
+  "deep_read_count": 14,
   "sources": [
     {
       "name": "ECデータラボ | 株式会社Nint (ニント)",
@@ -22,7 +22,7 @@
     {
       "name": "ECのミカタ",
       "status": "ok",
-      "new_count": 10,
+      "new_count": 6,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
@@ -34,7 +34,7 @@
     {
       "name": "ECマーケター by 株式会社いつも",
       "status": "ok",
-      "new_count": 1,
+      "new_count": 0,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
@@ -46,13 +46,13 @@
     {
       "name": "AdverTimes.（アドタイ） by 宣伝会議",
       "status": "ok",
-      "new_count": 14,
+      "new_count": 7,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 366,
+      "coverage_cached_count": 369,
       "coverage_errors": []
     },
     {
@@ -70,7 +70,7 @@
     {
       "name": "博報堂生活総合研究所",
       "status": "ok",
-      "new_count": 1,
+      "new_count": 0,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
@@ -82,13 +82,13 @@
     {
       "name": "ウェブ電通報／ビジネスにもっとアイデアを。",
       "status": "ok",
-      "new_count": 2,
+      "new_count": 0,
       "error": null,
       "coverage_status": "enhanced",
       "coverage_methods": [
         "official_listing"
       ],
-      "coverage_cached_count": 56,
+      "coverage_cached_count": 54,
       "coverage_errors": []
     },
     {
@@ -100,7 +100,7 @@
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 22,
+      "coverage_cached_count": 23,
       "coverage_errors": []
     },
     {
@@ -118,14 +118,14 @@
     {
       "name": "MarkeZine:新着一覧",
       "status": "ok",
-      "new_count": 15,
+      "new_count": 9,
       "error": null,
       "coverage_status": "partial",
       "coverage_methods": [
         "feed_cache",
         "markezine_feeder"
       ],
-      "coverage_cached_count": 349,
+      "coverage_cached_count": 343,
       "coverage_errors": [
         "article_listing: 403 Client Error: Forbidden for url: https://markezine.jp/article",
         "column_listing: 403 Client Error: Forbidden for url: https://markezine.jp/article/t/%E3%82%B3%E3%83%A9%E3%83%A0"
@@ -161,13 +161,13 @@
     {
       "name": "ネットショップ担当者フォーラム",
       "status": "ok",
-      "new_count": 8,
+      "new_count": 7,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 246,
+      "coverage_cached_count": 245,
       "coverage_errors": []
     },
     {
@@ -185,13 +185,13 @@
     {
       "name": "ITmedia ビジネスオンライン 最新記事一覧",
       "status": "ok",
-      "new_count": 15,
+      "new_count": 14,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 290,
+      "coverage_cached_count": 288,
       "coverage_errors": []
     }
   ],
@@ -201,8 +201,8 @@
   },
   "dedupe_version": "url+title-v1",
   "semantic_model_family": "multilingual-e5",
-  "semantic_rescored_count": 3116,
-  "semantic_deep_read_count": 6,
+  "semantic_rescored_count": 3090,
+  "semantic_deep_read_count": 0,
   "adaptive_source_control": {
     "enabled": true,
     "window_days": 56,
@@ -214,19 +214,19 @@
       "B"
     ],
     "trusted_status_origin": "human_v10",
-    "active_count": 8,
-    "cold_count": 6,
+    "active_count": 9,
+    "cold_count": 5,
     "probe_count": 1,
     "probe_skipped_count": 0,
     "discovery_policy": "all configured sources are always checked; cold/probe only raises deep-read threshold"
   },
   "storage_lifecycle": {
     "hot_retention_days": 90,
-    "hot_count": 3326,
-    "cold_count": 1412
+    "hot_count": 3358,
+    "cold_count": 1423
   },
   "coverage_audit": {
-    "generated_at": "2026-12-03T07:50:45.244257+00:00",
+    "generated_at": "2026-12-04T08:05:08.325079+00:00",
     "retention_days": 45,
     "tracking_start": "2026-08-10",
     "enhanced_count": 2,
