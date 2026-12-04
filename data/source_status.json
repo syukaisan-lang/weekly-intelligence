@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:53:23.851569+00:00",
+  "generated_at": "2026-12-04T21:03:37.975057+00:00",
   "expected_sources": 15,
   "successful_sources": 15,
   "failed_sources": [],
@@ -191,7 +191,7 @@
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 288,
+      "coverage_cached_count": 287,
       "coverage_errors": []
     }
   ],
@@ -222,11 +222,11 @@
   },
   "storage_lifecycle": {
     "hot_retention_days": 90,
-    "hot_count": 3365,
-    "cold_count": 1423
+    "hot_count": 3364,
+    "cold_count": 1424
   },
   "coverage_audit": {
-    "generated_at": "2026-12-04T18:52:20.638806+00:00",
+    "generated_at": "2026-12-04T21:02:18.596956+00:00",
     "retention_days": 45,
     "tracking_start": "2026-08-10",
     "enhanced_count": 2,
