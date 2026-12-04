@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T18:30:08.801696+00:00",
+  "generated_at": "2026-12-04T18:53:23.851569+00:00",
   "expected_sources": 15,
   "successful_sources": 15,
   "failed_sources": [],
-  "raw_new_count": 12,
-  "deduped_count": 7,
-  "deep_read_count": 3,
+  "raw_new_count": 5,
+  "deduped_count": 0,
+  "deep_read_count": 1,
   "sources": [
     {
       "name": "ECデータラボ | 株式会社Nint (ニント)",
@@ -46,7 +46,7 @@
     {
       "name": "AdverTimes.（アドタイ） by 宣伝会議",
       "status": "ok",
-      "new_count": 6,
+      "new_count": 0,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
@@ -118,7 +118,7 @@
     {
       "name": "MarkeZine:新着一覧",
       "status": "ok",
-      "new_count": 1,
+      "new_count": 0,
       "error": null,
       "coverage_status": "partial",
       "coverage_methods": [
@@ -226,7 +226,7 @@
     "cold_count": 1423
   },
   "coverage_audit": {
-    "generated_at": "2026-12-04T18:28:53.735716+00:00",
+    "generated_at": "2026-12-04T18:52:20.638806+00:00",
     "retention_days": 45,
     "tracking_start": "2026-08-10",
     "enhanced_count": 2,
