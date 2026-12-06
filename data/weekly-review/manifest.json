@@ -2,12 +2,12 @@
   "policy_version": 44,
   "review_version": 41,
   "window_days": 7,
-  "total": 258,
+  "total": 257,
   "latest_seen": "2026-12-06T07:52:02.623Z",
   "decisions": {
     "待核验": 191,
     "值得精读": 28,
-    "值得阅读": 7,
+    "值得阅读": 6,
     "摘要足够": 16,
     "跳过": 16
   },
@@ -78,7 +78,7 @@
     },
     {
       "file": "batch-017.json",
-      "articles": 2
+      "articles": 1
     }
   ]
 }
