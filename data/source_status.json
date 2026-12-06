@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T20:45:02.933996+00:00",
+  "generated_at": "2026-12-06T07:52:02.865291+00:00",
   "expected_sources": 15,
   "successful_sources": 15,
   "failed_sources": [],
-  "raw_new_count": 5,
-  "deduped_count": 1,
-  "deep_read_count": 1,
+  "raw_new_count": 6,
+  "deduped_count": 2,
+  "deep_read_count": 2,
   "sources": [
     {
       "name": "ECデータラボ | 株式会社Nint (ニント)",
@@ -52,7 +52,7 @@
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 369,
+      "coverage_cached_count": 361,
       "coverage_errors": []
     },
     {
@@ -94,7 +94,7 @@
     {
       "name": "EC業界ニュース・まとめ・コラム「eコマースコンバージョンラボ」",
       "status": "ok",
-      "new_count": 0,
+      "new_count": 1,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
@@ -125,7 +125,7 @@
         "feed_cache",
         "markezine_feeder"
       ],
-      "coverage_cached_count": 339,
+      "coverage_cached_count": 326,
       "coverage_errors": [
         "article_listing: 403 Client Error: Forbidden for url: https://markezine.jp/article",
         "column_listing: 403 Client Error: Forbidden for url: https://markezine.jp/article/t/%E3%82%B3%E3%83%A9%E3%83%A0"
@@ -134,7 +134,7 @@
     {
       "name": "Agenda note (アジェンダノート)",
       "status": "ok",
-      "new_count": 2,
+      "new_count": 1,
       "error": null,
       "coverage_status": "enhanced",
       "coverage_methods": [
@@ -155,7 +155,7 @@
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 33,
+      "coverage_cached_count": 32,
       "coverage_errors": []
     },
     {
@@ -167,7 +167,7 @@
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 235,
+      "coverage_cached_count": 227,
       "coverage_errors": []
     },
     {
@@ -185,13 +185,13 @@
     {
       "name": "ITmedia ビジネスオンライン 最新記事一覧",
       "status": "ok",
-      "new_count": 3,
+      "new_count": 4,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 280,
+      "coverage_cached_count": 270,
       "coverage_errors": []
     }
   ],
@@ -201,7 +201,7 @@
   },
   "dedupe_version": "url+title-v1",
   "semantic_model_family": "multilingual-e5",
-  "semantic_rescored_count": 3087,
+  "semantic_rescored_count": 3084,
   "semantic_deep_read_count": 0,
   "adaptive_source_control": {
     "enabled": true,
@@ -222,11 +222,11 @@
   },
   "storage_lifecycle": {
     "hot_retention_days": 90,
-    "hot_count": 3346,
-    "cold_count": 1445
+    "hot_count": 3314,
+    "cold_count": 1479
   },
   "coverage_audit": {
-    "generated_at": "2026-12-05T20:43:55.533557+00:00",
+    "generated_at": "2026-12-06T07:50:36.346826+00:00",
     "retention_days": 45,
     "tracking_start": "2026-08-10",
     "enhanced_count": 2,
