@@ -10,6 +10,7 @@ import update_feeds_temporal as t
 import update_source_discovery as discovery
 import enrich_reading_time_estimates as reading_time_estimates
 import weekly_dedupe
+from public_text_quality import corrupt
 
 CACHE_PATH = t.p.base.ROOT / 'data' / 'source_discovery.json'
 _original_fetch_feed = t.p.base.fetch_feed
@@ -83,6 +84,8 @@ def fetch_feed_with_discovery_cache(src):
 
 def classify_content_completeness(content: str) -> tuple[str, str]:
     compact = ''.join(str(content or '').split())
+    if corrupt(content):
+        return 'unknown', 'invalid_body_encoding'
     if PARTIAL_RE.search(content or ''):
         return 'partial', 'public_page_signals_paywall_or_continuation'
     # The base extractor currently returns at most 12k characters. Near the cap means the end of the
@@ -100,7 +103,7 @@ def fetch_text_with_metrics(url):
         key = t.p.base.norm_url(url)
         if key:
             _content_char_counts[key] = len(''.join(str(content).split()))
-            completeness, reason = classify_content_completeness(content)
+            completeness, reason = ('partial', 'public_paginated_page') if error == 'partial_public_page' else classify_content_completeness(content)
             _content_completeness[key] = {'status': completeness, 'reason': reason}
     return content, checked, error
 

@@ -19,6 +19,7 @@ from urllib.request import Request, urlopen
 from urllib.robotparser import RobotFileParser
 
 import numpy as np
+from public_text_quality import html_soup, corrupt, repair_cached, public_body, paginated
 
 ROOT = Path(__file__).resolve().parents[1]
 ARTICLES = ROOT / 'data' / 'articles.json'
@@ -170,22 +171,14 @@ def fetch_public_text(url, feeds):
             return '', False, f'HTTP {response.status_code}'
         if 'html' not in response.headers.get('content-type', ''):
             return '', False, '非HTML正文'
-        soup = feeds.BeautifulSoup(response.text, 'html.parser')
+        soup = html_soup(response, feeds.BeautifulSoup)
         paid = bool(re.search(r'"isAccessibleForFree"\s*:\s*(?:false|"false")', response.text, re.I))
-        for element in soup(['script', 'style', 'nav', 'header', 'footer', 'aside']):
-            element.decompose()
-        selectors = ['.article-body', '.articleBody', '.article-body__content', '.article__body',
-                     '#article-body', '#cmsBody', '.entry-content', '[itemprop="articleBody"]', 'article', 'main']
-        chunks = []
-        for selector in selectors:
-            nodes = soup.select(selector)
-            if nodes:
-                chunks = [n.get_text(' ', strip=True) for n in nodes]
-                if len(' '.join(chunks)) >= 160:
-                    break
-        text = feeds.clean(' '.join(dict.fromkeys(chunks)))
+        partial = paginated(soup)
+        text = feeds.clean(public_body(soup))
+        if corrupt(text):
+            return '', False, 'invalid_body_encoding'
         limited = paid or bool(re.search(r'会員限定|有料会員|ここから先は|ログインして.*(?:全文|続き)', text))
-        return text[:12000], bool(text), 'paywall' if limited else None if text else '未抽取到正文'
+        return text[:12000], bool(text), 'paywall' if limited else 'partial_public_page' if partial else None if text else '未抽取到正文'
     return '', False, '跳转次数过多'
 
 
@@ -194,12 +187,15 @@ def main():
     import weekly_lifecycle
     payload = json.loads(ARTICLES.read_text(encoding='utf-8'))
     rows = payload.get('articles') or []
+    repair_audit = repair_cached(rows)
+    if repair_audit['corrupt']:
+        ARTICLES.write_text(json.dumps(payload, ensure_ascii=False), encoding='utf-8')
     ids = candidate_ids()
     # The passphrase only unlocks an existing, user-initiated encrypted backup.
     state = weekly_lifecycle.decrypt_weekly_state()
     picked = select(rows, ids, state)
     counts = {'candidate': len(ids), 'queued': len(picked), 'attempted': 0,
-              'readable': 0, 'robots_blocked': 0, 'unavailable': 0}
+              'readable': 0, 'robots_blocked': 0, 'unavailable': 0, 'cached_encoding_repair': repair_audit}
     deadline = time.monotonic() + MAX_SECONDS
     for a in picked:
         if time.monotonic() >= deadline:
@@ -213,18 +209,20 @@ def main():
         content, checked, error = fetch_public_text(url, feeds)
         a['free_public_retry_error'] = error or ''
         wait_hours = 168 if error in ('robots_or_unavailable', 'paywall', 'HTTP 403', 'HTTP 401', 'HTTP 404') else 24 if error == '未抽取到正文' else 6
-        if error and wait_hours == 6:
+        if error == 'partial_public_page':
+            wait_hours = 168
+        elif error and wait_hours == 6:
             wait_hours = min(72, 6 * 2 ** min(4, a['free_public_retry_attempts'] - 1))
         a['free_public_retry_next_at'] = (datetime.now(timezone.utc) + timedelta(hours=wait_hours)).isoformat()
         if error == 'robots_or_unavailable':
             counts['robots_blocked'] += 1
             a['free_public_retry_status'] = 'robots_or_unavailable'
             continue
-        if checked and content and len(content) > len(a.get('content_excerpt') or ''):
+        if checked and content and not corrupt(content) and (len(content) > len(a.get('content_excerpt') or '') or corrupt(a.get('content_excerpt')) or a.get('content_completeness_reason') == 'recovered_cached_encoding'):
             a['content_excerpt'] = content[:5000]
             a['content_checked'] = True
             a['content_char_count'] = len(''.join(content.split()))
-            partial = error == 'paywall' or bool(re.search(r'次のページ|残り\s*\d+\s*文字|続きを読む', content))
+            partial = error in ('paywall', 'partial_public_page') or bool(re.search(r'次のページ|残り\s*\d+\s*文字|続きを読む', content))
             a['content_completeness'] = 'partial' if partial else 'unknown' if len(content) >= 11800 or len(content) < 240 else 'full'
             a['content_completeness_reason'] = 'public_paywall_or_continuation' if partial else 'public_extracted_body'
             a['free_public_retry_status'] = 'paywall' if error == 'paywall' else 'readable'

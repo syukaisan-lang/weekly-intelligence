@@ -5,6 +5,7 @@ from datetime import datetime,timezone,date
 from urllib.parse import urlsplit,urlunsplit,parse_qsl,urlencode
 import requests,feedparser
 from bs4 import BeautifulSoup
+from public_text_quality import html_soup, corrupt, public_body, paginated
 from dateutil import parser as dtparser
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -127,10 +128,11 @@ def fetch_text(url):
         r=requests.get(url,headers={'User-Agent':UA},timeout=12,allow_redirects=True)
         if r.status_code!=200:return '',False,f'HTTP {r.status_code}'
         if 'html' not in r.headers.get('content-type',''):return '',False,'非HTML正文'
-        soup=BeautifulSoup(r.text,'html.parser')
-        for x in soup(['script','style','nav','header','footer','aside']):x.decompose()
-        text=clean(' '.join(p.get_text(' ',strip=True) for p in soup.select('article p, main p, .article p, .entry-content p')))
-        return text[:12000],bool(text),None if text else '未抽取到正文'
+        soup=html_soup(r,BeautifulSoup)
+        partial=paginated(soup)
+        text=clean(public_body(soup))
+        if corrupt(text):return '',False,'invalid_body_encoding'
+        return text[:12000],bool(text),('partial_public_page' if partial else None) if text else '未抽取到正文'
     except Exception as e:return '',False,str(e)[:150]
 
 def llm_screen(a):
@@ -174,7 +176,7 @@ def fetch_feed(src):
     r=requests.get(src['url'],headers={'User-Agent':UA},timeout=15,allow_redirects=True);r.raise_for_status();return feedparser.parse(r.content)
 
 def fetch_xtrend(src):
-    r=requests.get(src['url'],headers={'User-Agent':UA},timeout=15,allow_redirects=True);r.raise_for_status();soup=BeautifulSoup(r.text,'html.parser');rows=[];seen=set()
+    r=requests.get(src['url'],headers={'User-Agent':UA},timeout=15,allow_redirects=True);r.raise_for_status();soup=html_soup(r,BeautifulSoup);rows=[];seen=set()
     for a in soup.find_all('a',href=True):
         href=a['href'];title=clean(a.get_text(' ',strip=True))
         if len(title)<12 or '/atcl/' not in href:continue

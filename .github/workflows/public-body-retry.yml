@@ -11,6 +11,9 @@ on:
       - "scripts/audit_weekly_feedback_recall.cjs"
       - "data/weekly-review-overrides.json"
       - "scripts/weekly_review_*.cjs"
+      - "scripts/public_text_quality.py"
+      - "scripts/retry_uncertain_public_content.py"
+      - "scripts/free_review_candidates.cjs"
       - "weekly-feedback-learning-v38.js"
 
 permissions:

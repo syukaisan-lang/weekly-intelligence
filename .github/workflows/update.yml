@@ -27,6 +27,7 @@ on:
       - "scripts/weekly_semantic_runtime.py"
       - "scripts/personal_relevance.py"
       - "scripts/update_feeds.py"
+      - "scripts/public_text_quality.py"
       - "weekly-priority-policy.js"
       - "scripts/apply_priority_policy.cjs"
       - "scripts/free_review_candidates.cjs"
