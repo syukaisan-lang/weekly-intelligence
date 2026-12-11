@@ -2,83 +2,152 @@
   "policy_version": 44,
   "review_version": 41,
   "window_days": 7,
-  "total": 268,
-  "latest_seen": "2026-12-10T23:09:01.314Z",
+  "total": 260,
+  "review_progress": {
+    "reviewed": 0,
+    "evidence_blocked": 0,
+    "pending": 260
+  },
+  "latest_seen": "2026-12-11T12:03:43.833Z",
   "decisions": {
-    "待核验": 199,
-    "摘要足够": 20,
-    "值得精读": 33,
+    "待核验": 189,
+    "值得精读": 38,
+    "摘要足够": 18,
     "跳过": 10,
-    "值得阅读": 6
+    "值得阅读": 5
   },
   "batches": [
     {
       "file": "batch-001.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-002.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-003.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-004.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-005.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-006.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-007.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-008.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-009.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-010.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-011.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-012.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-013.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-014.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-015.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-016.json",
-      "articles": 16
+      "articles": 8
     },
     {
       "file": "batch-017.json",
-      "articles": 12
+      "articles": 8
+    },
+    {
+      "file": "batch-018.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-019.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-020.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-021.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-022.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-023.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-024.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-025.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-026.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-027.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-028.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-029.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-030.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-031.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-032.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-033.json",
+      "articles": 4
     }
   ]
 }
