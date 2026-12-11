@@ -53,11 +53,13 @@ jobs:
         run: |
           node scripts/test_priority_policy.cjs
           node scripts/test_weekly_review_override.cjs
+          node scripts/test_weekly_review_progress.cjs
           node scripts/test_feedback_learning.cjs
           node scripts/test_interaction_performance.cjs
           node scripts/test_articles_brief.cjs
           python scripts/test_priority_review.py
           python scripts/test_retry_uncertain_public_content.py
+          python scripts/test_public_text_quality.py
           python scripts/test_semantic_reuse.py
       - name: Check Python syntax
         run: python -m py_compile scripts/*.py

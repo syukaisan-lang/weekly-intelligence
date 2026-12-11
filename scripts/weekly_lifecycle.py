@@ -199,8 +199,8 @@ def _is_positive_adoption(status: str, st: dict, feedback: str | None) -> bool:
 def source_yield(articles: list[dict], state: dict, now=None) -> dict[str, dict]:
     """Evaluate source usefulness separately from content-preference learning.
 
-    A completely unlabeled article is an implicit pass for source-quality purposes. It is not
-    written back as a human skip and therefore never becomes a strong negative content sample.
+    Unlabeled articles are neutral, even for source-level deep-read prioritization.
+    Source demotion needs explicit negative feedback, not the model's own low ratings.
     Legacy read/save records without a trusted human-origin marker are treated as unlabeled.
     """
     now = now or datetime.now(timezone.utc)
@@ -236,7 +236,7 @@ def source_yield(articles: list[dict], state: dict, now=None) -> dict[str, dict]
         elif status == 'skip':
             r['skipped'] += 1
         if _is_unlabeled(st):
-            r['implicit_skipped'] += 1
+            # Unlabeled observations are tracked only as diagnostic expiry.
             if _is_expired_unlabeled(a, st, now):
                 r['expired_unlabeled'] += 1
         if fb in ('accurate', 'more'):
@@ -253,7 +253,7 @@ def source_yield(articles: list[dict], state: dict, now=None) -> dict[str, dict]
         t = max(1, r['total'])
         r['sa_rate'] = r['sa'] / t
         r['duplicate_rate'] = r['duplicates'] / t
-        r['pass_count'] = r['skipped'] + r['implicit_skipped']
+        r['pass_count'] = r['skipped']
         r['pass_rate'] = r['pass_count'] / t
         r['explicit_skip_rate'] = r['skipped'] / t
         r['implicit_skip_rate'] = r['implicit_skipped'] / t
@@ -270,18 +270,12 @@ def source_mode(metrics: dict | None) -> str:
     sa_adopted = metrics.get('sa_adopted', 0)
     sa_adoption_rate = metrics.get('sa_adoption_rate', 0)
 
-    if total >= 50 and pass_rate >= .90 and sa_adopted == 0:
+    # Require a sufficient explicit-negative sample; low model grades and non-clicks
+    # cannot suppress sources, otherwise the retrieval model reinforces itself.
+    negative = metrics.get('negative', 0) + metrics.get('skipped', 0)
+    if total >= 50 and negative >= 12 and pass_rate >= .60 and sa_adopted == 0:
         return 'probe'
-    if total >= 30 and pass_rate >= .80 and sa_adopted <= 1:
-        return 'cold'
-    if total >= 24 and pass_rate >= .70 and sa_adoption_rate < .15 and metrics.get('positive', 0) == 0:
-        return 'cold'
-
-    if total >= 50 and sa_rate < .025 and metrics.get('positive', 0) == 0:
-        return 'probe'
-    if total >= 30 and sa_rate < .08 and metrics.get('positive', 0) == 0:
-        return 'cold'
-    if total >= 24 and sa_rate < .11 and metrics.get('negative', 0) + metrics.get('skipped', 0) >= 3:
+    if total >= 24 and negative >= 8 and pass_rate >= .35 and sa_adopted <= 1:
         return 'cold'
     return 'active'
 
@@ -395,7 +389,7 @@ def annotate_status(source_counts: dict, storage_counts: dict) -> None:
     st['adaptive_source_control'] = {
         'enabled': True,
         'window_days': SOURCE_WINDOW_DAYS,
-        'unlabeled_counts_as_implicit_pass': True,
+        'unlabeled_counts_as_implicit_pass': False,
         'unread_expiry_days': UNLABELED_EXPIRE_DAYS,
         'queue_grades': ['S', 'A', 'B'],
         'trusted_status_origin': TRUSTED_STATUS_ORIGIN,

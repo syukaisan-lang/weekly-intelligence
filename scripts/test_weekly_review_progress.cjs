@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict');
+const policy=require('../weekly-priority-policy.js');
+const {checkpoint}=require('./weekly_review_progress.cjs');
+const a={id:'one',title:'調査結果',summary:'購買率を価格と販売チャネル別に比較した。',content_checked:false};
+const r={source_signature:policy.sourceSignature(a),review_version:policy.REVIEW_VERSION,two_pass:true,verdict:'brief',confidence:'medium',evidence:[a.summary]};
+const ledger={checked:{one:r}};
+assert.equal(checkpoint(a,ledger),'reviewed');
+assert.equal(checkpoint({...a,summary:'違う本文'},ledger),'pending');
+assert.equal(checkpoint(a,{checked:{one:{...r,evidence:['invented evidence']}}}),'pending');
+assert.equal(checkpoint(a,{checked:{one:{...r,verdict:'uncertain',reason:'本文が公開されていない'}}}),'evidence_blocked');
+assert.equal(checkpoint(a,{checked:{one:{...r,verdict:'recommend'}}}),'pending');
+console.log('Review checkpoints invalidate changed evidence and distinguish blocked from complete.');
