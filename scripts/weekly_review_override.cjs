@@ -6,7 +6,7 @@ function apply(a,entries,now){
   if(a.priority_review?.origin==='weekly_public_review')delete a.priority_review;
   const r=Object.hasOwn(entries||{},String(a.id))?entries[a.id]:null;
   const seen=Date.parse(a.first_seen||a.published||'');
-  if(!r||!Number.isFinite(seen)||seen<now-7*day||seen>now)return false;
+  if(!r||!Number.isFinite(seen)||seen<now-14*day||seen>now)return false;
   if(r.source_signature!==policy.sourceSignature(a)||!['recommend','brief','skip'].includes(r.verdict))return false;
   if(!['medium','high'].includes(r.confidence)||!Array.isArray(r.evidence)||!r.evidence.length||r.evidence.length>2)return false;
   const text=[a.summary||'',a.content_excerpt||''];
