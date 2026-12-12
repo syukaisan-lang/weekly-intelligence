@@ -26,3 +26,6 @@ for(const title of ['日本国内ECのCVR改善方法','シニアマネージャ
   assert.equal(policy.excludedTopic({title,summary:'越境ECや高齢者、中古の話題を一部含む。'}),null,title);
 }
 console.log('Topic scope: 13 exclusion examples and 5 protected comparison examples passed; explicit reviews cannot re-promote.');
+
+const footer={title:'新製品の発売',summary:'製品を発売するという発表。',content_excerpt:'製品の提供開始を発表した。'.repeat(25)+' 関連記事 他社の広告効果は前年比20%増加した。'};
+assert(!policy.sourceText(footer).body.includes('前年比20%'));
