@@ -5,7 +5,7 @@
   if(typeof module==='object'&&module.exports)module.exports=api;
   else root.weeklyPriorityPolicy=api;
 })(typeof window==='object'?window:this,function(){
-  const VERSION=45;
+  const VERSION=46;
   const REVIEW_VERSION=41;
   const DOMAINS=[
     ['竞争分析',/競合分析|競合調査|競争分析|競合.{0,10}(比較|データ)/i,'对照竞品的价格、渠道和销售表现'],
@@ -28,8 +28,11 @@
     if(/越境\s*(?:EC|通販|電子商取引|eコマース)|クロス[・\s-]?ボーダー\s*(?:EC|通販|eコマース)|海外(?:向け)?\s*(?:EC|通販|eコマース)|cross[-\s]?border\s*(?:e[-\s]?commerce|EC)|跨境电商|跨境EC/i.test(title))return '跨境EC';
     const senior=title.replace(/シニア[・\s]*(?:マネージャー|マネジャー|ディレクター|アナリスト|コンサルタント|エンジニア|アドバイザー|デザイナー|リサーチャー|フェロー|パートナー|エグゼクティブ)/g,'');
     if(/高齢者|シニア|プレシニア|シルバー(?:世代|層|市場|人材)|老人|(?:65|70|75|80)歳以上|(?:70|80|90)代(?:の|向け|を対象)|老年|银发|老年人/.test(senior))return '老年群体';
-    if(/中古|リユース|リセール|二次流通|2次流通|セカンド[・\s-]?ハンド|買取|used\s+goods|second[-\s]?hand|二手|再流通/i.test(title))return '二手与再流通';
-    if(/(?:新会社|新法人).{0,45}(?:設立|発足|創業|開業)|会社設立|法人設立|(?:設立|発足).{0,15}(?:新会社|新法人)|(?:新店舗|新店|第[0-9一二三四五六七八九十]+号店).{0,40}(?:開業|開店|オープン)|(?:開業|開店)(?:決定|予定|を発表|$)|(?:店舗|ショップ|ストア|カフェ|商業施設|拠点).{0,55}オープン(?:決定|予定|を発表|$)|新公司(?:成立|开业)|新店(?:开业|开幕)/.test(title))return '成立或开业消息';
+    if(/中古|古着|リユース|リセール|二次流通|2次流通|セカンド[・\s-]?ハンド|買取|used\s+goods|second[-\s]?hand|二手|再流通/i.test(title))return '二手与再流通';
+    if(/(?:新会社|新法人|子会社).{0,45}(?:設立|発足|創業|開業)|会社設立|法人設立|初(?:めて)?.{0,12}単独出店|(?:設立|発足).{0,15}(?:新会社|新法人)|(?:新店舗|新店|第[0-9一二三四五六七八九十]+号店).{0,40}(?:開業|開店|オープン)|(?:開業|開店)(?:決定|予定|を発表|$)|(?:店舗|ショップ|ストア|カフェ|商業施設|拠点).{0,55}オープン(?:決定|予定|を発表|$)|新公司(?:成立|开业)|新店(?:开业|开幕)/.test(title))return '成立或开业消息';
+    // Explicit ordinary channel openings; preserve measured post-launch cases.
+    if(/(?:公式販売チャネル|オンラインストア|公式EC|ネットショップ).{0,60}(?:オープン|開設)|(?:オープン|開設).{0,35}(?:公式販売チャネル|オンラインストア)/.test(title)&&! /前年比|改善|実績|効果|比較|検証|分析|調査|成長|成功|なぜ/.test(title))return '成立或开业消息';
+    if(/(?:eBay|Amazon).{0,45}(?:日本セラー|JAPAN STORE)/i.test(title)&&/米国|英国|海外|越境|輸出|日本セラー/.test(title+' '+clean(a?.summary).slice(0,500)))return '跨境EC';
     return null;
   }
   function sourceText(a){return {head:clean(a.title+' '+(a.summary||'')),body:clean(a.content_excerpt).split(/この記事の続きは有料会員限定|有料会員限定です|ログインして続きを読む/)[0].trim()};}
@@ -115,8 +118,8 @@
     }
     if(!recapped&&(scheduled.test(title)||EVENT.test(title))&&registration.test(head+' '+body.slice(0,1800)))
       return defer('跳过','正文是报名与议程，未交付方法和结果','announcement');
-    const sale=/ブラックフライデー|セール|キャンペーン/.test(title)&&
-      /開催|実施|特設|前倒し|期間|限定セール/.test(title)&&discount.test(head+' '+body.slice(0,1200))&&!STUDY.test(title);
+    const sale=/ブラックフライデー|セール|キャンペーン|超PayPay祭|還元祭/.test(title)&&
+      /開催|実施|特設|前倒し|期間|限定セール/.test(title)&&discount.test(head+' '+body.slice(0,2000))&&!STUDY.test(title);
     if(sale)return defer('摘要足够','主要交付促销日期、优惠或券；不能把折扣数字当作业务效果','announcement');
     if(!first.eligible)return first;
     const e=practicalEvidence(a.content_checked&&body.length>=160?body:summary);
@@ -141,6 +144,7 @@
     // Event promises remain announcements even if they promise strategy, data or case studies.
     if((EVENT.test(head+' '+lead)&&!RECAP.test(title))||((body.match(/本講演|今回の講演|参加費|開催日時/g)||[]).length>=2))return reject('跳过','活动报名或预告，方法与结果尚未在本文交付',5.3);
     if(/ブラックフライデー|セール|キャンペーン/.test(title)&&/(?:開催|実施|開始|特設ページ)(?:$|[！!。]|[　 ]|を公開)/.test(title)&&!STUDY.test(title))return reject('摘要足够','促销档期通知，摘要已足够用于知悉');
+    if(/超PayPay祭|超超ホリデーセール/.test(title)&&/開催|付与|還元/.test(title))return reject('摘要足够','促销档期通知，折扣和积分数字不是业务效果');
     if(ROUNDUP.test(title))return reject('摘要足够','合集或排行榜，避免重复占用优先阅读名额');
     if(PRICE_NOTICE.test(title)&&!STUDY.test(title))return reject('摘要足够','价格或费用调整通知，摘要已足够用于知悉');
     if(CORPORATE_NEWS.test(title)&&!STUDY.test(title))return reject('摘要足够','企业合作或产品消息，未交付可复用的决策依据');
