@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": 2,
-    "built_at": "2026-12-12T02:36:02.329660+00:00",
+    "built_at": "2026-12-12T02:55:28.737704+00:00",
     "encrypted_full_data": true,
     "model": "Xenova/multilingual-e5-small",
     "embedding_family": "multilingual-e5",
@@ -9,9 +9,9 @@
     "vector_count": 1167,
     "item_count": 664,
     "item_counts": {
-      "private": 358,
+      "notion": 160,
       "rule": 146,
-      "notion": 160
+      "private": 358
     },
     "query_runs_locally": true,
     "private_text_sent_to_external_api": false,
