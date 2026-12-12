@@ -5,7 +5,7 @@
   if(typeof module==='object'&&module.exports)module.exports=api;
   else root.weeklyPriorityPolicy=api;
 })(typeof window==='object'?window:this,function(){
-  const VERSION=44;
+  const VERSION=45;
   const REVIEW_VERSION=41;
   const DOMAINS=[
     ['竞争分析',/競合分析|競合調査|競争分析|競合.{0,10}(比較|データ)/i,'对照竞品的价格、渠道和销售表现'],
@@ -20,6 +20,18 @@
     ['团队管理',/マーケ組織|マーケティング組織|マネジメント|チーム運営|人材育成|組織はどう動|店舗.{0,18}(?:方針|目標|役割)|1on1|カスタマーサクセス/i,'改进团队协作或客户经营判断']
   ];
   function clean(v){return String(v||'').normalize('NFKC').replace(/https?:\/\/\S+/g,'').replace(/The post .*?first appeared on.*$/i,'').replace(/\s+/g,' ').trim();}
+  // Standing editorial scope: headline subjects, not incidental mentions in
+  // an unrelated article. These exclusions are applied before evidence review
+  // or feedback rescue; discovery and explicit user-owned state remain intact.
+  function excludedTopic(a){
+    const title=clean(a?.title);
+    if(/越境\s*(?:EC|通販|電子商取引|eコマース)|クロス[・\s-]?ボーダー\s*(?:EC|通販|eコマース)|海外(?:向け)?\s*(?:EC|通販|eコマース)|cross[-\s]?border\s*(?:e[-\s]?commerce|EC)|跨境电商|跨境EC/i.test(title))return '跨境EC';
+    const senior=title.replace(/シニア[・\s]*(?:マネージャー|マネジャー|ディレクター|アナリスト|コンサルタント|エンジニア|アドバイザー|デザイナー|リサーチャー|フェロー|パートナー|エグゼクティブ)/g,'');
+    if(/高齢者|シニア|プレシニア|シルバー(?:世代|層|市場|人材)|老人|(?:65|70|75|80)歳以上|(?:70|80|90)代(?:の|向け|を対象)|老年|银发|老年人/.test(senior))return '老年群体';
+    if(/中古|リユース|リセール|二次流通|2次流通|セカンド[・\s-]?ハンド|買取|used\s+goods|second[-\s]?hand|二手|再流通/i.test(title))return '二手与再流通';
+    if(/(?:新会社|新法人).{0,45}(?:設立|発足|創業|開業)|会社設立|法人設立|(?:設立|発足).{0,15}(?:新会社|新法人)|(?:新店舗|新店|第[0-9一二三四五六七八九十]+号店).{0,40}(?:開業|開店|オープン)|(?:開業|開店)(?:決定|予定|を発表|$)|(?:店舗|ショップ|ストア|カフェ|商業施設|拠点).{0,55}オープン(?:決定|予定|を発表|$)|新公司(?:成立|开业)|新店(?:开业|开幕)/.test(title))return '成立或开业消息';
+    return null;
+  }
   function sourceText(a){return {head:clean(a.title+' '+(a.summary||'')),body:clean(a.content_excerpt).split(/この記事の続きは有料会員限定|有料会員限定です|ログインして続きを読む/)[0].trim()};}
   function sentences(text){return text.split(/(?<=[。！？])|\n+/).map(x=>x.trim()).filter(x=>x.length>=24);}
   const EVENT=/オンラインセミナー|ウェビナー|参加募集|参加企業募集中|申込|申し込み|開催日時|参加費|本講演|今回の講演|紹介される予定|登壇決定/i;
@@ -67,7 +79,10 @@
     const inputs=[a.title,a.summary,a.content_excerpt,a.content_checked,a.content_completeness,a.priority_review];
     const hit=cache.get(a);
     if(hit&&inputs.every((v,i)=>v===hit.inputs[i]))return hit.result;
-    const result=reviewedAssessment(a)||assessSource(a);cache.set(a,{inputs,result});return result;
+    const excluded=excludedTopic(a);
+    const result=excluded?{version:VERSION,eligible:false,score:5.0,cap:5.3,decision:'跳过',
+      reason:'非本期编辑推荐主题：'+excluded,domain:'',use:'',evidence:[],kind:'excluded_topic',confidence:'high'}
+      :reviewedAssessment(a)||assessSource(a);cache.set(a,{inputs,result});return result;
   }
   // Second pass: check whether the "evidence" actually supports reading
   // the article, rather than a registration, planned action or coupon.
@@ -228,5 +243,5 @@
     }
     return selected;
   }
-  return {VERSION,REVIEW_VERSION,assess,assessBase,select,sameStory,sourceText,sourceSignature};
+  return {VERSION,REVIEW_VERSION,assess,assessBase,select,sameStory,sourceText,sourceSignature,excludedTopic};
 });

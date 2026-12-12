@@ -49,6 +49,8 @@ jobs:
         run: |
           node scripts/test_weekly_auto_sync.cjs
           python scripts/test_sync_weekly_cloud.py
+      - name: Check explicit editorial topic scope
+        run: node scripts/test_weekly_topic_scope.cjs
       - name: Check priority selection regressions
         run: |
           node scripts/test_priority_policy.cjs
