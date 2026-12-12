@@ -2,19 +2,19 @@
   "policy_version": 44,
   "review_version": 41,
   "window_days": 7,
-  "total": 261,
+  "total": 259,
   "review_progress": {
     "reviewed": 0,
     "evidence_blocked": 0,
-    "pending": 261
+    "pending": 259
   },
-  "latest_seen": "2026-12-11T15:26:34.800Z",
+  "latest_seen": "2026-12-12T02:39:19.726Z",
   "decisions": {
     "待核验": 187,
-    "值得精读": 41,
+    "值得精读": 40,
     "摘要足够": 18,
     "跳过": 10,
-    "值得阅读": 5
+    "值得阅读": 4
   },
   "batches": [
     {
@@ -147,7 +147,7 @@
     },
     {
       "file": "batch-033.json",
-      "articles": 5
+      "articles": 3
     }
   ]
 }
