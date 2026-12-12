@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T02:39:20.153450+00:00",
+  "generated_at": "2026-12-12T02:59:01.344886+00:00",
   "expected_sources": 15,
   "successful_sources": 15,
   "failed_sources": [],
-  "raw_new_count": 8,
-  "deduped_count": 5,
-  "deep_read_count": 3,
+  "raw_new_count": 3,
+  "deduped_count": 0,
+  "deep_read_count": 1,
   "sources": [
     {
       "name": "ECデータラボ | 株式会社Nint (ニント)",
@@ -52,7 +52,7 @@
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 365,
+      "coverage_cached_count": 363,
       "coverage_errors": []
     },
     {
@@ -122,11 +122,11 @@
       "error": null,
       "coverage_status": "partial",
       "coverage_methods": [
-        "feed_cache"
+        "feed_cache",
+        "markezine_feeder"
       ],
       "coverage_cached_count": 335,
       "coverage_errors": [
-        "markezine_feeder: 503 Server Error: Service Temporarily Unavailable for url: https://feeder.co/discover/f5a21ad90c/markezine-jp",
         "article_listing: 403 Client Error: Forbidden for url: https://markezine.jp/article",
         "column_listing: 403 Client Error: Forbidden for url: https://markezine.jp/article/t/%E3%82%B3%E3%83%A9%E3%83%A0"
       ]
@@ -185,7 +185,7 @@
     {
       "name": "ITmedia ビジネスオンライン 最新記事一覧",
       "status": "ok",
-      "new_count": 8,
+      "new_count": 3,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
@@ -201,7 +201,7 @@
   },
   "dedupe_version": "url+title-v1",
   "semantic_model_family": "multilingual-e5",
-  "semantic_rescored_count": 3109,
+  "semantic_rescored_count": 3107,
   "semantic_deep_read_count": 0,
   "adaptive_source_control": {
     "enabled": true,
@@ -226,7 +226,7 @@
     "cold_count": 1733
   },
   "coverage_audit": {
-    "generated_at": "2026-12-12T02:38:04.000135+00:00",
+    "generated_at": "2026-12-12T02:57:46.574452+00:00",
     "retention_days": 45,
     "tracking_start": "2026-08-10",
     "enhanced_count": 2,
