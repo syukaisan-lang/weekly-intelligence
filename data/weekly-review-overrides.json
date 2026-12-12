@@ -1,4 +1,131 @@
 {
-  "reviews": {},
-  "pattern_checks": []
+  "reviews": {
+    "5c3cc30e66c067ac1b": {
+      "source_signature": "0cfc5392",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "費目別では、原材料費の価格転嫁率が47.3%だったのに対し、人件費は32.0%、物流費は34.5%、エネルギーコストは29.6%にとどまった。"
+      ],
+      "use": "EC利益計画・価格転嫁・コスト別感応度",
+      "gain": "費目別価格転嫁率から人件費・物流費が原材料より転嫁しにくい差を定量化",
+      "reason": "調査時点・費目別実測値・倒産定義を確認。定量的比較をEC収益管理の仮説に使える。",
+      "domain": "EC収益管理"
+    }
+  },
+  "pattern_checks": [],
+  "checked": {
+    "c6f4ef4d55babe42df": {
+      "source_signature": "8d9f9b74",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "skip",
+      "confidence": "high",
+      "evidence": [
+        "収益の柱とする企業融資の強化に向け、個人向けサービスの拡大で資金調達基盤の安定化につなげる方針だ。"
+      ],
+      "use": "銀行資金調達",
+      "gain": "預金口座の拡大方針",
+      "reason": "個別銀行の資金調達計画が主題。施策の効果検証や転用可能な方法は確認できない。",
+      "domain": "銀行",
+      "reviewed_at": "2026-12-12T06:31:08.302Z"
+    },
+    "68a1d7c074c6d84b55": {
+      "source_signature": "b9bc3336",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "初出は2025年12月11日、文中の記述は掲載当時のまま。"
+      ],
+      "use": "店舗体験と購買測定",
+      "gain": "前年記事の再掲",
+      "reason": "POS連携の試験事例に参考価値があるが、前年記事の再掲で新規の検証結果ではない。",
+      "domain": "小売DX",
+      "reviewed_at": "2026-12-12T06:31:08.302Z"
+    },
+    "40c46cf7a1a953c41e": {
+      "source_signature": "3534051a",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "価格と顧客価値設計",
+      "gain": "経営者向けカード選好",
+      "reason": "価格帯別の販売実績と販促頻度は確認できたが主要価格戦略の解説が次ページ以降で比較条件が不足。",
+      "domain": "価格戦略",
+      "reviewed_at": "2026-12-12T06:31:08.302Z"
+    },
+    "1ed4a363b13dc69d72": {
+      "source_signature": "5e18e759",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "組織管理",
+      "gain": "データと現場対話の組合せ",
+      "reason": "第一ページは確認したが後続の組織育成の具体的運用が欠落。転用価値の判定に不足。",
+      "domain": "組織管理",
+      "reviewed_at": "2026-12-12T06:31:08.302Z"
+    },
+    "89cb251c350a681895": {
+      "source_signature": "88306d51",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "製品プラットフォーム戦略",
+      "gain": "動力源に依存しない共通基盤という仮説",
+      "reason": "後続のコモディティ化比較が欠落。計画と実績を区別して保留。",
+      "domain": "製品戦略",
+      "reviewed_at": "2026-12-12T06:31:08.302Z"
+    },
+    "ec6f571ce75a50948e": {
+      "source_signature": "6993c44c",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "skip",
+      "confidence": "high",
+      "evidence": [
+        "ITガバナンス・内部管理体制を強化することなどに取り組むことなどを挙げた。"
+      ],
+      "use": "情報漏えい対応",
+      "gain": "補償方針の発表",
+      "reason": "事件と補償方針が主体で、施策の検証結果や具体的実装方法は示されない。",
+      "domain": "危機管理",
+      "reviewed_at": "2026-12-12T06:31:08.302Z"
+    },
+    "54dcd13e654a88f374": {
+      "source_signature": "12bd0d9d",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "法人向け働き方",
+      "gain": "面積削減と出社率の具体例",
+      "reason": "オフィス縮小数値は確認できたが総務の具体的なデジタル運用の説明が次ページ以降で不足。",
+      "domain": "法人業務",
+      "reviewed_at": "2026-12-12T06:31:08.302Z"
+    },
+    "5c3cc30e66c067ac1b": {
+      "source_signature": "0cfc5392",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "費目別では、原材料費の価格転嫁率が47.3%だったのに対し、人件費は32.0%、物流費は34.5%、エネルギーコストは29.6%にとどまった。"
+      ],
+      "use": "EC利益計画・価格転嫁・コスト別感応度",
+      "gain": "費目別価格転嫁率から人件費・物流費が原材料より転嫁しにくい差を定量化",
+      "reason": "調査時点・費目別実測値・倒産定義を確認。定量的比較をEC収益管理の仮説に使える。",
+      "domain": "EC収益管理",
+      "reviewed_at": "2026-12-12T06:31:08.302Z"
+    }
+  }
 }
