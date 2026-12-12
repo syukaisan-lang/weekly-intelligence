@@ -443,6 +443,282 @@
       "gain": "设置操作说明，摘要存档，不占业务精读优先级。",
       "reason": "设置操作说明，摘要存档，不占业务精读优先级。",
       "domain": "商业分析"
+    },
+    "e2229d7c6b257740fe": {
+      "source_signature": "0e6d33f5",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "を利用する」と答える率は学齢が上がると共に増加し、高校生・大学生がともに8割を超える高水準であることが明らかになった。一方で、Z世代社会人は56.7％、ゆ"
+      ],
+      "use": "AI利用者の世代別ターゲット整理",
+      "gain": "1万人調査で利用率・複数サービス利用と検証行動を比較",
+      "reason": "年齢によるAI利用差を定量的に示す。",
+      "domain": "AI市場"
+    },
+    "b78c77871c687a300f": {
+      "source_signature": "17f49373",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "されつつある」と指摘する。 ただし、コンテンツへの支出人数は横ばい～微減の傾向が続く。レコメンド機能の強化で新しいジャンルに興味を広げることが"
+      ],
+      "use": "市場成長を購入者数と単価に分解",
+      "gain": "支出人口と熱心なファンの多額支出の違い",
+      "reason": "カテゴリーの成長を平均支出だけで判断しない視点。",
+      "domain": "消費者調査"
+    },
+    "46c411fdfc7eb98c50": {
+      "source_signature": "56ed84eb",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "3人）。 調査によると、まず前提として、生成AIの利用率は昨年の33.6%から63.7%へと大きく増加している。年代別の生成AI利用率においても、全ての年代に"
+      ],
+      "use": "日本AI市場の普及と信頼を分ける",
+      "gain": "同一調査で普及率・情報信頼度・利用シーンを確認",
+      "reason": "利用普及と信頼低下の両立をターゲット・訴求判断に使える。",
+      "domain": "AI市場"
+    },
+    "446263ef44a8d2c875": {
+      "source_signature": "8d16ce2c",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "「ラーメン山岡家」を運営する丸千代山岡家が、店舗カメラ映像の保存コストを従来の約3分の1に削減した。社内のファイルサーバを、クラウドストレージ「Box」に移行することで"
+      ],
+      "use": "店舗の映像・記録運用のROI仮説",
+      "gain": "保管費用と確認工数の改善事例",
+      "reason": "公開部分に運用変更と実績がある。",
+      "domain": "業務DX"
+    },
+    "48079ec4900ccc06ae": {
+      "source_signature": "a5144b84",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "施策を実施。その結果、公式noteのトップページの閲覧数は2.5倍に伸びたという。 生成AIの普及により記事制作の効率化が進む中、同社はあえて社"
+      ],
+      "use": "既存店頭接点からコンテンツ導線を計測",
+      "gain": "レシートQRと閲覧数の変化",
+      "reason": "実施施策と測定結果が具体的。因果の断定はしない。",
+      "domain": "マーケティング"
+    },
+    "9c7a41caafa35c441d": {
+      "source_signature": "aafa9f90",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "いたのか。 4月の社内調査では、商品開発を手掛けるマーケティング本部の業務時間の54.4％を、会議・資料作成・メール対応などの調整・報告業務が占めていた。菓子の"
+      ],
+      "use": "マーケ業務のAI化対象選定",
+      "gain": "業務時間を棚卸ししてAI適用を評価",
+      "reason": "マーケ部門の業務配分と自動化の実例。",
+      "domain": "業務AI"
+    },
+    "71f013d68edad762b1": {
+      "source_signature": "763b0842",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "るという。 そこで同社は定期的に市場調査を実施し、利用意向や利用回数を左右する要因（キードライバー）を分析している。「市場の変化はあっても、根幹は変わらない。利用意向や利用回数につなが"
+      ],
+      "use": "ブランド指標から売上KGIへ接続",
+      "gain": "定期市場調査・利用意向と回数の要因分析",
+      "reason": "飲食の事例だが測定設計は他カテゴリにも転用可能。",
+      "domain": "マーケティング"
+    },
+    "ad8c66bfe911b3f7f9": {
+      "source_signature": "692fd303",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "。わずか半年で10個以上のツールを実務に組み込み、月間約601時間もの工数削減に成功した。 同社総務部 ワークプレイスマネジメントグループの佐藤賢司氏は「総務"
+      ],
+      "use": "業務棚卸し・小工程化・AI内製",
+      "gain": "892業務の可視化と月601時間削減",
+      "reason": "実際の失敗から工程分解した点が再現可能。",
+      "domain": "業務AI"
+    },
+    "7a2d26ec4e4ad20dca": {
+      "source_signature": "1f3ae6fb",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "SBFジャパン戦略企画本部ビジネス開発部）は語る。同事業の規模は、2年連続で約3倍に拡大している。推し活市場も伸びており、 GEM Partnersの調査 によると、"
+      ],
+      "use": "想定外顧客からの新商品仮説",
+      "gain": "ラベルのオンデマンド印刷で商品化3週間、事業拡大",
+      "reason": "顧客反応からターゲットを修正した具体例。",
+      "domain": "GTM"
+    },
+    "9ffbb86c8112fc9703": {
+      "source_signature": "c0562557",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "VoCを全件テキスト化し、分析できるツールを導入。32万件全ての会話を分析できるようにした。 「配送が遅れている、価格が高い、商品が壊れて届いたといったキーワー"
+      ],
+      "use": "VoCの全件分析とサンプル偏りの見直し",
+      "gain": "従来1%のフラグ対象から全問い合わせへ",
+      "reason": "選別バイアスに対応する分析設計を転用できる。",
+      "domain": "顧客分析"
+    },
+    "5fd425c762121b0342": {
+      "source_signature": "9b6a892e",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "は社内でも生成AIを活用し、業務を効率化している。社内のAI基盤を毎週利用する従業員は全体の85％を超え、コードの変更の半分以上はAIが審査しているという。タイ・バンコクには"
+      ],
+      "use": "AI導入の定着指標",
+      "gain": "AI利用頻度と業務審査の割合",
+      "reason": "利用率と開発業務での実践を比較できる。",
+      "domain": "業務AI"
+    },
+    "75d774e421978d153a": {
+      "source_signature": "d94eb20b",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "めるのが特徴だ。 今シーズンは小型モデルも投入し、シリーズの出荷台数は既に約6万5000台に達している。メーカー希望小売価格はリビング向けが1万9800円、小型モデルが1万"
+      ],
+      "use": "家電の成熟市場で差別化・需要検証",
+      "gain": "デザインと利用体験を変えた加湿器の出荷実績",
+      "reason": "3C家電の企画・価格・販売の具体事例。",
+      "domain": "商品戦略"
+    },
+    "2d9307428cfe945c3d": {
+      "source_signature": "090e8079",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "店」を運営するクラシコムでは、2026年6月から、生成AIのClaude CodeとGitHubを組み合わせ、広報に関する情報を蓄積・整理を進めている。 プレスリリースやメディア"
+      ],
+      "use": "業務知識の記録・検索・再利用",
+      "gain": "議事録や調査資料を蓄積し発信物に活用",
+      "reason": "実際の構成と記録対象が利用中のツールに合う。効果量は未確認。",
+      "domain": "業務AI"
+    },
+    "549adaf99cd3044dbf": {
+      "source_signature": "2339f3a5",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "食べたい」という衝動を作るものだ。 丸亀製麺では、衝動のアプローチをより重視する。その理由は、価格帯にある。同社の商品は基本的に1000"
+      ],
+      "use": "新商品開発における購買トリガー設計",
+      "gain": "認知と衝動を分けて価格帯に応じた訴求を設計",
+      "reason": "商品開発と顧客接点の接続事例。",
+      "domain": "商品戦略"
+    },
+    "6826e6e7a783e9a20f": {
+      "source_signature": "e5e94283",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "アクトインディ株式会社は2026年11月30日、情報メディア「いこーよ総研」にて、子どものクリスマスプレゼントの予算などについて、いこーよモニターアンケートをもとに調査・分析した結果を発表した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "子どもへの「クリスマスプレゼントの購入時期」12月1日〜7日が最多 アクトインディ調査",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース"
+    },
+    "08d08d6c47ffd83b2e": {
+      "source_signature": "ecb1ae8b",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "一般社団法人ダークパターン対策協会（以下、本協会）は2026年11月26日、「ダークパターン被害防止に向けた官民の取り組み発表会」（以下、本発表会）を開催。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "ダークパターン対策協会、年末商戦期に向けた「隠れダークパターン」注意喚起",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知"
+    },
+    "7e57c0e775ef6cf62a": {
+      "source_signature": "1b8f8e94",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "LINEギフトの送料込み価格の考え方と、選ばれる価格帯 LINEギフトに出店する際、多くの事業者が最初に悩むのが価格の決め方だ。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "LINEギフトの価格はどう決める？送料込み価格の考え方と、1個より2個セットが効く理由",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説"
+    },
+    "974511ad79bf6cc940": {
+      "source_signature": "99e51ef1",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "eギフトを始める4つの方法と選び方 2026年5月、楽天市場が「楽天ソーシャルギフト」の提供を始めた。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "eギフトを始める4つの方法と選び方 ― モール機能・ギフト専業PF・カートアプリ・外部システムを比較",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説"
+    },
+    "cbfdf9e53937e4334a": {
+      "source_signature": "0c6a4130",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ブランド構築を怠ったとしても、コスト削減にはつながらない。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "ブランド構築を軽視すると売上が損なわれる3つの理由とは",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説"
+    },
+    "66af7d9e948ed7b4ec": {
+      "source_signature": "b53e2816",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "026年10月19日～10月20日 ▷調査対象：全国の20～30代の働く女性500名 ▷調査方法：インターネット調査 ▷調査会社：株式会社ネオマーケティング ◆参"
+      ],
+      "use": "消費者調査",
+      "gain": "働く女性の約6割が「値段が高くても社会貢献している企業の商品」を選択 Qoo10調査",
+      "reason": "特定セグメントの自己申告意向。より大規模な行動・意向比較を優先。",
+      "domain": "消費者調査"
+    },
+    "59e4a2785227481d76": {
+      "source_signature": "32b6e45b",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "して、大広・読売広告社・オプトの3社を中心とする新事業体の組成に向けた検討を開始したと発表した。 筆者は1981年に現在のADK（当時は旭通信社）に入社し、2"
+      ],
+      "use": "組織再編",
+      "gain": "博報堂DYHD傘下3社の統合 その意味合いを内部者視点を交えて考える【多摩美術大学 名誉教授 佐藤達郎】",
+      "reason": "広告会社の統合検討と歴史的考察が中心。",
+      "domain": "組織再編"
+    },
+    "c6fcfef41bd5dfe572": {
+      "source_signature": "f0f69154",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "、普段どの程度ネット通販を利用しているかを質問。月1回以上、利用している人は67.01%となった。 過去1年以内にネット通販で購入したことがある商品ジャンルを複数回答"
+      ],
+      "use": "EC市場動向",
+      "gain": "EC利用者の半数以上「不安またはトラブル」感じた経験 JEL調査",
+      "reason": "一般的な利用実態の調査。対象業務に特化した根拠は限定的。",
+      "domain": "EC市場動向"
+    },
+    "787def17d741664f20": {
+      "source_signature": "b2944f57",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "読み取れます。 ●来年の｢世の中の景気｣予想は､｢悪くなる｣が42.2%と､前回(45.2%)と比べて-3.0ptと減少したものの依然として高水準で推"
+      ],
+      "use": "消費者の景況感と支出配分",
+      "gain": "“2027年 生活気分”・来年の景気予想｢悪くなる｣は42.2%で､依然として高水準で推移・｢来年お金をかけたい｣が｢今年お金をか…",
+      "reason": "毎年の比較設計と支出意向の変化をGTM需要仮説に活用。",
+      "domain": "消費者の景況感と支出配分"
     }
   },
   "pattern_checks": [
@@ -2594,6 +2870,5229 @@
       "reason": "设置操作说明，摘要存档，不占业务精读优先级。",
       "domain": "商业分析",
       "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "37168a89e1cc295545": {
+      "source_signature": "37b99192",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "あてはまる」「ややあてはまる」と回答した人の合計は47.2％。一方、「SDGsに関連する商品・サービスを選ぶようにしている」は35"
+      ],
+      "use": "購買意向と行動の差を測定",
+      "gain": "意向47.2%、自己申告の選択35.3%；価格障壁を別に分析",
+      "reason": "SDGsそのものではなく、意向と行動の差の定量調査。実購買ログではない点に注意。",
+      "domain": "消費者調査",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "0bae154bdc316ba484": {
+      "source_signature": "d3479917",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "、同じ会話の中でそれらの情報も参照可能。 ▷例：「今週の売上をモール別の表にして」「在庫が10点を切った商品を、発注先ごとにまとめて」 ◆データの更新"
+      ],
+      "use": "EC受注・在庫データをAIで横断集計",
+      "gain": "MCPの読取・更新・アプリ化と料金の具体例",
+      "reason": "使用中のAIとマルチモール業務に直接応用可能。導入効果は未計測。",
+      "domain": "業務AI",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "e2229d7c6b257740fe": {
+      "source_signature": "0e6d33f5",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "を利用する」と答える率は学齢が上がると共に増加し、高校生・大学生がともに8割を超える高水準であることが明らかになった。一方で、Z世代社会人は56.7％、ゆ"
+      ],
+      "use": "AI利用者の世代別ターゲット整理",
+      "gain": "1万人調査で利用率・複数サービス利用と検証行動を比較",
+      "reason": "年齢によるAI利用差を定量的に示す。",
+      "domain": "AI市場",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "b78c77871c687a300f": {
+      "source_signature": "17f49373",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "されつつある」と指摘する。 ただし、コンテンツへの支出人数は横ばい～微減の傾向が続く。レコメンド機能の強化で新しいジャンルに興味を広げることが"
+      ],
+      "use": "市場成長を購入者数と単価に分解",
+      "gain": "支出人口と熱心なファンの多額支出の違い",
+      "reason": "カテゴリーの成長を平均支出だけで判断しない視点。",
+      "domain": "消費者調査",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "46c411fdfc7eb98c50": {
+      "source_signature": "56ed84eb",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "3人）。 調査によると、まず前提として、生成AIの利用率は昨年の33.6%から63.7%へと大きく増加している。年代別の生成AI利用率においても、全ての年代に"
+      ],
+      "use": "日本AI市場の普及と信頼を分ける",
+      "gain": "同一調査で普及率・情報信頼度・利用シーンを確認",
+      "reason": "利用普及と信頼低下の両立をターゲット・訴求判断に使える。",
+      "domain": "AI市場",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "446263ef44a8d2c875": {
+      "source_signature": "8d16ce2c",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "「ラーメン山岡家」を運営する丸千代山岡家が、店舗カメラ映像の保存コストを従来の約3分の1に削減した。社内のファイルサーバを、クラウドストレージ「Box」に移行することで"
+      ],
+      "use": "店舗の映像・記録運用のROI仮説",
+      "gain": "保管費用と確認工数の改善事例",
+      "reason": "公開部分に運用変更と実績がある。",
+      "domain": "業務DX",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "48079ec4900ccc06ae": {
+      "source_signature": "a5144b84",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "施策を実施。その結果、公式noteのトップページの閲覧数は2.5倍に伸びたという。 生成AIの普及により記事制作の効率化が進む中、同社はあえて社"
+      ],
+      "use": "既存店頭接点からコンテンツ導線を計測",
+      "gain": "レシートQRと閲覧数の変化",
+      "reason": "実施施策と測定結果が具体的。因果の断定はしない。",
+      "domain": "マーケティング",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "9c7a41caafa35c441d": {
+      "source_signature": "aafa9f90",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "いたのか。 4月の社内調査では、商品開発を手掛けるマーケティング本部の業務時間の54.4％を、会議・資料作成・メール対応などの調整・報告業務が占めていた。菓子の"
+      ],
+      "use": "マーケ業務のAI化対象選定",
+      "gain": "業務時間を棚卸ししてAI適用を評価",
+      "reason": "マーケ部門の業務配分と自動化の実例。",
+      "domain": "業務AI",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "71f013d68edad762b1": {
+      "source_signature": "763b0842",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "るという。 そこで同社は定期的に市場調査を実施し、利用意向や利用回数を左右する要因（キードライバー）を分析している。「市場の変化はあっても、根幹は変わらない。利用意向や利用回数につなが"
+      ],
+      "use": "ブランド指標から売上KGIへ接続",
+      "gain": "定期市場調査・利用意向と回数の要因分析",
+      "reason": "飲食の事例だが測定設計は他カテゴリにも転用可能。",
+      "domain": "マーケティング",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "ad8c66bfe911b3f7f9": {
+      "source_signature": "692fd303",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "。わずか半年で10個以上のツールを実務に組み込み、月間約601時間もの工数削減に成功した。 同社総務部 ワークプレイスマネジメントグループの佐藤賢司氏は「総務"
+      ],
+      "use": "業務棚卸し・小工程化・AI内製",
+      "gain": "892業務の可視化と月601時間削減",
+      "reason": "実際の失敗から工程分解した点が再現可能。",
+      "domain": "業務AI",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "7a2d26ec4e4ad20dca": {
+      "source_signature": "1f3ae6fb",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "SBFジャパン戦略企画本部ビジネス開発部）は語る。同事業の規模は、2年連続で約3倍に拡大している。推し活市場も伸びており、 GEM Partnersの調査 によると、"
+      ],
+      "use": "想定外顧客からの新商品仮説",
+      "gain": "ラベルのオンデマンド印刷で商品化3週間、事業拡大",
+      "reason": "顧客反応からターゲットを修正した具体例。",
+      "domain": "GTM",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "9ffbb86c8112fc9703": {
+      "source_signature": "c0562557",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "VoCを全件テキスト化し、分析できるツールを導入。32万件全ての会話を分析できるようにした。 「配送が遅れている、価格が高い、商品が壊れて届いたといったキーワー"
+      ],
+      "use": "VoCの全件分析とサンプル偏りの見直し",
+      "gain": "従来1%のフラグ対象から全問い合わせへ",
+      "reason": "選別バイアスに対応する分析設計を転用できる。",
+      "domain": "顧客分析",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "5fd425c762121b0342": {
+      "source_signature": "9b6a892e",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "は社内でも生成AIを活用し、業務を効率化している。社内のAI基盤を毎週利用する従業員は全体の85％を超え、コードの変更の半分以上はAIが審査しているという。タイ・バンコクには"
+      ],
+      "use": "AI導入の定着指標",
+      "gain": "AI利用頻度と業務審査の割合",
+      "reason": "利用率と開発業務での実践を比較できる。",
+      "domain": "業務AI",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "75d774e421978d153a": {
+      "source_signature": "d94eb20b",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "めるのが特徴だ。 今シーズンは小型モデルも投入し、シリーズの出荷台数は既に約6万5000台に達している。メーカー希望小売価格はリビング向けが1万9800円、小型モデルが1万"
+      ],
+      "use": "家電の成熟市場で差別化・需要検証",
+      "gain": "デザインと利用体験を変えた加湿器の出荷実績",
+      "reason": "3C家電の企画・価格・販売の具体事例。",
+      "domain": "商品戦略",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "2d9307428cfe945c3d": {
+      "source_signature": "090e8079",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "店」を運営するクラシコムでは、2026年6月から、生成AIのClaude CodeとGitHubを組み合わせ、広報に関する情報を蓄積・整理を進めている。 プレスリリースやメディア"
+      ],
+      "use": "業務知識の記録・検索・再利用",
+      "gain": "議事録や調査資料を蓄積し発信物に活用",
+      "reason": "実際の構成と記録対象が利用中のツールに合う。効果量は未確認。",
+      "domain": "業務AI",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "549adaf99cd3044dbf": {
+      "source_signature": "2339f3a5",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "食べたい」という衝動を作るものだ。 丸亀製麺では、衝動のアプローチをより重視する。その理由は、価格帯にある。同社の商品は基本的に1000"
+      ],
+      "use": "新商品開発における購買トリガー設計",
+      "gain": "認知と衝動を分けて価格帯に応じた訴求を設計",
+      "reason": "商品開発と顧客接点の接続事例。",
+      "domain": "商品戦略",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.288Z"
+    },
+    "f71ff0e0b745871863": {
+      "source_signature": "db005743",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "大阪・道頓堀の顔ともいえる江崎グリコの看板は、いま6代目から7代目へとお色直し中だ。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "道頓堀の「グリコのランナー」はどこへ？ 特別デザインの工事幕が出現 ヘラルボニーとタッグ",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "6b4fed33db2aeca53b": {
+      "source_signature": "43a9713a",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "12月9日に、東京・銀座のギンザ・グラフィック・ギャラリー（ggg）で、「フランチェスカ・ゲルマンディとジャンルイジ・トッカフォンド」展が始まった。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "タミヤ、ユナイテッドアローズの広告を手がけた、ボローニャの2人のアーティスト展が銀座で開幕",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "fbefe2ffae39aa25c3": {
+      "source_signature": "e9333c60",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "タナベコンサルティンググループは12月1日、統合報告書「TCG REPORT 2026」を発行した。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "タナベコンサルティンググループ、統合報告書2026を発行 新たな成長戦略や社外取締役座談会を掲載",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "9123e3044f291319f7": {
+      "source_signature": "cf227b63",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "12月11日から、東京・渋谷ヒカリエ9F・ヒカリエホールにて「おしゃれするのは誰のため？"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "ファッション誌1000冊から読み解く時代と価値観、集英社が創業100周年記念展を渋谷で開催",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "42f70f823815c91f1c": {
+      "source_signature": "de1aaf1a",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "radikoは11月30日から、受験生応援企画「radiko 耳の自習室 supported by リポビタンD」を開始した。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "radikoが「集中音」を配信？ 受験生サポート企画「耳の自習室」公開中",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "00675c54b501b03d19": {
+      "source_signature": "472cb2b7",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "ニュース 公開日: 2026/12/11 0 アイデアがゲームになるまでの膨大な試行錯誤の過程を紹介する「KOJIMA PRODUCTIONS 10周年記念展」が開催中 # デジタル/テクノロジー # クリエイティブ # ゲーム 前の記事 ゲームクリエイター・小島秀夫さん率いるKOJIMA PRODUCTIONSの設立10周年を記念した展"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "デジタル/テクノロジー 2026/12/11 アイデアがゲームになるまでの膨大な試行錯誤の過程を紹介する「KOJIMA PRODUCTIONS 10周年記念展」が開催中 0 0",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "969457e12138b2a713": {
+      "source_signature": "e22696c8",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "新東通信は12月1日付で、創業者で代表取締役会長の谷喜久郎氏、代表取締役副会長の梅村正直氏が退任し、谷鉃也社長のみを代表取締役とする新経営体制に移行した。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "【人事】新東通信、創業者の谷喜久郎氏が退任、谷鉃也社長による新体制に移行",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "29681eec380432f44a": {
+      "source_signature": "c4c1a654",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "JR東日本は、2027年3月末をもって卒業する「Suicaのペンギン」について、2027年1月～同年3月にSuicaのペンギンが東日本の各地を巡って感謝を伝えに行脚する「Penguin Years Final 特別グリーティング」を実施する。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "Suicaのペンギンと「一緒に」列車旅 卒業前の特別列車を運行 駅や車内で撮影会も",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "78f8c2756f0d62287b": {
+      "source_signature": "d64181c9",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "ニュース 公開日: 2026/12/08 0 学生×企業で未来を動かせ「DREAM JAPAN PROJECT 2026」表彰式 # クリエイティブ # アイデア # 学生 # 社会課題 前の記事 電通ソーシャル・デザイン・エンジン が主催する、社会課題解決をテーマとした公募プロジェクト「DREAM JAPAN PROJECT 2026」"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "クリエイティブ 2026/12/08 学生×企業で未来を動かせ「DREAM JAPAN PROJECT 2026」表彰式 1 0",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "5fbcf622f3d63d93de": {
+      "source_signature": "40950912",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "ー世界最大級のテック見本市「CES2027」の見どころ 株式会社電通 / ビジネストランスフォーメーション・クリエイティブセンター エクスペリエンス・デザイン 部長/クリエイティブディレクター 森 直樹 2026/12/07 CES , 前回の記事: 世界最大級のテック見本市「CES2027」特別視察プログラムが募集開始 電通・森直樹氏が"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "Waymo、レノボ、ワーナーミュージック、WPPのCEOが登壇！各業界トップはAIをどう語る？ ー世界最大級のテック見本市「CES2027」の見どころ 株式会社電通 / 森 直樹 2026/12/07",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "99b3f1a599b223aafa": {
+      "source_signature": "2afb8bc0",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "最も賞賛すべき優れたネーミング最優秀賞は瀬戸内百姓の「怪獣レモン」、TENTIALの「BAKUNE」が化粧品・アパレルなどの部門で優秀賞 最優秀賞（大賞）に瀬戸内百姓の「怪獣レモン」が選ばれた「日本ネーミング大賞2026」。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "最も賞賛すべき優れたネーミング最優秀賞は瀬戸内百姓の「怪獣レモン」、TENTIALの「BAKUNE」が化粧品・アパレルなどの部門で優秀賞",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "1bfac64480bd49065c": {
+      "source_signature": "74ec9aaa",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "このたび、同カンファレンスのカウンシルメンバーに、資生堂ジャパン DX統括部 DX統括部長の小椋 一平氏が就任することが決まった。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "資生堂ジャパン DX統括部長・小椋一平氏が「ダイレクトアジェンダ」カウンシルに就任 ナノベーション / アジェンダノート 編集部 2026/12/03",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "40bbd78dc14a876f50": {
+      "source_signature": "17758c8b",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "12月21日に、東京・品川のハイデルベルグ・ジャパンで「12 Visions 1 Year」というイベントが開催される。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "12社と12人でつくる12カ月、カレンダー制作を通じて探る印刷業の新たな可能性",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "6a30cf0ffb9e18e904": {
+      "source_signature": "f142d3bc",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "日本広告業協会（JAAA）は、第89回JAAAクリエイティブ研究会を12月14日に開催する。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "広告会社のクリエイティブはどこまで広がるか、クリエイター・オブ・ザ・イヤー受賞者3人が登壇",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "920251cbd9f28850b2": {
+      "source_signature": "4236ce27",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "EC事業を取り巻く環境は、AIの急速な普及や購買接点の多様化などによって大きく揺れ動いている。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "【12/9表参道・無料】申し込み受付中！ EC業界の変動から2027年の成長戦略を描く『ECのミカタ CONFERENCE 2026-2027』開催",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "86f3667d9cce153b52": {
+      "source_signature": "5e6a758d",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "株式会社バニッシュ・スタンダードは2026年11月26日、11月12日に開催された店舗スタッフの接客日本一を決めるコンテスト「STAFF OF THE YEAR 2026 supported by スマレジ」ファイナルステージのレポートを発表した。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "バニッシュ・スタンダード、店舗・オンライン「接客日本一」を決めるコンテスト開催",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "0a782ecb5383a249b3": {
+      "source_signature": "e336cfd3",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "一般社団法人日本通販CRM協会は、「JAPAN EC 大賞 2027」を現在開催している。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "【2026年12月4日投票締切】「JAPAN EC 大賞 2027」注目のEC商品・ブランドの一部を公開",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "8e0a5a188896aae58f": {
+      "source_signature": "0ac651d1",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "このたび、同カンファレンスのカウンシルメンバーに、再春館製薬所 事業開発部部長の松嶋大和氏が就任することが決まった。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "再春館製薬所 事業開発部部長・松嶋大和氏が「ダイレクトアジェンダ」カウンシルに就任 ナノベーション / アジェンダノート 編集部 2026/12/02",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "2d78d1f85e24a25659": {
+      "source_signature": "0a4a6e06",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "両手を挙げ、さわやかな笑顔で走り、誰もが真似したであろうあの看板——。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "さようなら「グリコの看板」6代目 来春新デザインで登場 工事中は特別な工事幕も",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "f30765d4c293f4ce11": {
+      "source_signature": "9f2e908a",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "JR東日本は、Suicaの新しいキャラクターの立体模型をJR高輪ゲートウェイ駅前のTAKANAWA GATEWAY CITY内にあるMoN Takanawa: The Museum of Narrativesに展示することを決めた。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "Suicaの「紫のウサギ」と記念撮影できる 立体模型を高輪ゲートウェイで展示へ",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "3c5c9a88b8987b4535": {
+      "source_signature": "bfb71920",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "EC事業の成長を牽引してきた経験を生かし、日本発のダイレクトマーケティングの可能性を探る 直販・通販事業に携わるマーケターが集うカンファレンス「ダイレクトアジェンダ2027」（主催：ナノベーション）が、2027年3月11日から13日までの3日間、熊本県熊本市のホテル日航熊本で開催される。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "オイシックス EC事業本部長・青木孝哲氏が「ダイレクトアジェンダ」カウンシルに就任",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "18ba244639aef1491d": {
+      "source_signature": "6a23a234",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "《竹内謙礼氏ご登壇》2027年を徹底予測！"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "[12/15開催]《竹内謙礼氏ご登壇》2027年を徹底予測！AIに選ばれて、お客さまに愛されるネットショップ AI時代を勝ち抜く「自社ブランド」の創り方",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "dde4f76ef4f2d4428c": {
+      "source_signature": "65da24c3",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "クリエイターの皆さんに独自のお題を設定してもらいプレイリストをつくってもらうシリーズ企画。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "クリエイティブディレクター 清水恵介さんが選んだ「ここちいい虚無に耳をゆだねる」プレイリスト",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "ca1aa0979204a02946": {
+      "source_signature": "454df7a8",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "日本アドバタイザーズ協会 デジタルマーケティング研究機構は11月27日、第14回「Webグランプリ」の「Web人部門」において、「Web人賞」の受賞者6名を決定したと発表した。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "Netflix・坂本和隆氏やアソビシステム・中川悠介氏ら6人「Web人賞」に選出",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "f8cc251dc1ebc2c92b": {
+      "source_signature": "d6698c6c",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "JR新宿駅前に設置されている「Suicaのペンギン」の銅像が、来春にも撤去されることが決まった。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "「Suicaのペンギン」がついに… JR新宿駅前の銅像、来春撤去へ 引退後の処遇や広場の名称は",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "3c442a5072cf96aed3": {
+      "source_signature": "40902643",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "広告の祭典「虎ノ門広告祭」が、10月9日から17日まで東京・虎ノ門ヒルズのTOKYO NODEなどで開かれた。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "来場者の75％が30代以下に 菅野薫氏が語る「虎ノ門広告祭」2年目とこれから",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "ffbf9e09fed502a48c": {
+      "source_signature": "47fadf7e",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "【人事】電通（2027年1月1日付） The post 【人事】電通（2027年1月1日付） first appeared on AdverTimes.（アドタイ） by 宣伝会議 ."
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "【人事】電通（2027年1月1日付）",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "1e312bcc6dda33f629": {
+      "source_signature": "af8d99d2",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "PR TIMESは12月7日、「Public of The Year 2026」の受賞者の発表と授賞式を実施した。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "りくりゅう、『ちいかわ』ナガノ、M!LK、ボンボンドロップシールの仕掛け人らが受賞 Public of The Year 2026",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "d8ab7e8c8c38286cf5": {
+      "source_signature": "5cffc18e",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "2026年3月に66歳で逝去した、ブックデザイナーの祖父江慎氏。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "ブックデザイナー 祖父江慎氏の作品を “見て触って連れて帰れる”「そぶえさんといっしょ」展が開催中 見どころは？",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.289Z"
+    },
+    "3ba821f44fcb86e2b0": {
+      "source_signature": "97f16993",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "クラシルが神田明神で12月17・18日にレシチャレ「レシート納め祭」を開催 使用済みレシート1枚で「節約福くじ」に1回参加でき、約3万円分の旅行券や日用品などが当たる。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "クラシルが神田明神で12月17・18日にレシチャレ「レシート納め祭」を開催",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "5692dd6d2c894f80ef": {
+      "source_signature": "26b078d4",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "日本グラフィックデザイン協会（JAGDA）は、「JAGDA国際学生ポスターアワード2026」の贈賞式を11月29日に東京・六本木の国立新美術館で開催した。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "SNSで議論、審査員は満場一致 JAGDA国際学生ポスターアワード「欠けた円」誕生の背景",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "6100c694f9cf2d87aa": {
+      "source_signature": "00abe6d6",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "」をブランドメッセージに掲げて、新しいブランドコミュニケーションを展開してきたみずほフィナンシャルグループ。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "目黒蓮の「今しか撮れない姿」をCMに、みずほFG「青さで、挑む。」で描いたドキュメンタリータッチの映像",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "0ccec876806241d1d7": {
+      "source_signature": "a53d9a41",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "MarkeZineとCommerceZineは、明日12月3日（木）にJR東京駅から徒歩約1分の会場で「Retail & Commerce Standard 2026」を開催します。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "追加登録受付中！資生堂・花王ら登壇「Retail & Commerce Standard 2026」",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "2b56b903ae30c32f61": {
+      "source_signature": "cd4c4e9c",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "日本で本当に実力のあるマーケターは誰なのか。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "審査委員長は足立光氏、「日本のBtoCマーケターTOP10」実施決定",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "ab5d3a28f3437f7bcf": {
+      "source_signature": "642f3e05",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "ティーブランドの「リプトン」は、2026年9月に「抹茶入り緑茶シリーズ」の発売を開始。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "阿部亮平が和装姿で抹茶入り緑茶をPR、リプトン新CMで香り高い一杯を届ける",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "4bf9c6c2253d498837": {
+      "source_signature": "43689d2a",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "11月25日から、東京・浜離宮恩賜庭園にて野外アート展「チームラボ 浜離宮」がスタートした。"
+      ],
+      "use": "人事・表彰・催事告知",
+      "gain": "チームラボが浜離宮で夜限定アートイベント開催、ARTE TOKYOの一環で",
+      "reason": "主題は人事・表彰・催事等の告知。業務の意思決定に必要な新規検証とは区別する。",
+      "domain": "人事・表彰・催事告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "12f8c6120cb372d44b": {
+      "source_signature": "68bcc534",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "「サトウのごはん」や「サトウの切り餅」を展開するサトウ食品（本社・新潟市）が12月11日に発表した2027年4月期中間連結決算（2026年5～10月）は、売上高が前年同期比1.5％減の201億6600万円、営業利益が76.1％減の4億8200万円、純利益が80.9％減の3億6500万円となった。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "サトウ食品、純利益8割減 コメ価格下落でパックごはんに逆風、一方で餅は好調",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "374217be01bfcfa52f": {
+      "source_signature": "05695a0f",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "消費者庁は、2026年（令和8年）7月から9月までの期間に実施した「インターネットにおける健康食品等の虚偽・誇大表示」に対する監視および改善指導について発表。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "消費者庁、「虚偽・誇大表示」改善指導を発表 健康食品等129事業者、134商品",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "73210b16d320bc4fa5": {
+      "source_signature": "8f961db6",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "2026年冬のボーナス、24.2%の企業が支給額「増加」――業界別トップは製造業（29.7%）、小売業は14.5%で最低に【帝国データバンク調査】 帝国データバンクの調査によると、2026年冬のボーナスで支給額が「増加」するとした企業は24.2％だった。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "2026年冬のボーナス、24.2%の企業が支給額「増加」――業界別トップは製造業（29.7%）、小売業は14.5%で最低に【帝国データバンク調査】",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "68ff28c62cf0811ee0": {
+      "source_signature": "2880858e",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "大阪ガスの藤原正隆社長が産経新聞のインタビューに応じ、橋梁（きょうりょう）などのインフラ点検に使うドローン（無人機）向けに、従来の2倍以上の長寿命のリチウムイオン電池開発を進めていると明らかにした。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "大阪ガスが新規事業で利益100億円増へ 「寿命2倍超」のドローン電池で稼ぐ",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "282749093417fac85f": {
+      "source_signature": "16e8f7ce",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "政府は12月8日、日本成長戦略会議を開催し、高市早苗政権が掲げる「戦略17分野」に関する今後5年間の政策や投資事業計画を盛り込んだ「日本成長戦略実行計画」の原案を示した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "半導体は15兆円、AI拠点も1000万キロワット追加へ 高市政権が示す「成長戦略」の勝ち筋",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "2169ee68db75a5295b": {
+      "source_signature": "64a48d7b",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "東京都は12月2日、台場に設置した噴水「東京アクアシンフォニー」の2026年4月～8月の経済波及効果が約77億円であるとの中間推計を発表した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "噴水で77億円？ お台場の新名所「東京アクアシンフォニー」が生んだ経済効果 訪日客も増",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "4e9c4d77146dfd6cd5": {
+      "source_signature": "28b3bac2",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "ジャパネットが正社員の月給を平均15%アップ。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "ジャパネットが正社員の月給を平均15%アップ。新卒初任給は最大30万9800円、AI・M&Aなど専門職に最大月35万円支給",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "38f598e64e2c56594b": {
+      "source_signature": "59c5c97e",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "「楽天トラベル」2026～2027の年末年始、人気の行き先都道府県トップ5は東京都、大阪府、北海道、沖縄県、静岡県 秋田県では旅行支援施策のクーポン利用が好調で、予約泊数は前年同期比約1.4倍に伸長した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "「楽天トラベル」2026～2027の年末年始、人気の行き先都道府県トップ5は東京都、大阪府、北海道、沖縄県、静岡県",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "c0d7ff5f7b415162c3": {
+      "source_signature": "f07bd51b",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "ガソリン価格補助の縮小がスタート、12月から基準価格を毎月5円ずつ引き上げ ガソリン価格補助の縮小が12月から始まった。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "ガソリン価格補助の縮小がスタート、12月から基準価格を毎月5円ずつ引き上げ",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "2a75561414abda8df7": {
+      "source_signature": "61fca6e6",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "TBS系の人気ドラマ『VIVANT』の劇場版が12月4日に公開され、初日の興行収入は19億円に上った。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "「ルールを守らない奴は万死に値する」VIVANT映画公開で盛況 ネタバレ防止対策実施 鑑賞マナーも「悪役」が警告",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "6826e6e7a783e9a20f": {
+      "source_signature": "e5e94283",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "アクトインディ株式会社は2026年11月30日、情報メディア「いこーよ総研」にて、子どものクリスマスプレゼントの予算などについて、いこーよモニターアンケートをもとに調査・分析した結果を発表した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "子どもへの「クリスマスプレゼントの購入時期」12月1日〜7日が最多 アクトインディ調査",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "ca742a704275fe65d5": {
+      "source_signature": "0cbf97a7",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "鹿児島県鹿屋市は12月1日、朝日新聞（東京23区・多摩エリア）に15段広告を出稿した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "鹿児島県鹿屋市が「クリスマスに鰻」訴求、その勝算は？ 5期目の「クリイエェェェーイティブディレクター」起用で",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "badbb3364dff8c3a06": {
+      "source_signature": "aa4a8c71",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "福山通運の年末年始の配送対応について【2026年～2027年】 福山通運の年末年始の配送体制は12月29日の集荷は事前予約制で、希望する場合は12月23日までに担当店所への連絡が必要となる。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "福山通運の年末年始の配送対応について【2026年～2027年】",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "a46b617f0fe3901b77": {
+      "source_signature": "2b807097",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "包装資材の品質維持と安定供給を継続するため 福山通運は包装資材を無償から有料化。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "福山通運、包装資材を無償から有料化。包装資材の品質維持と安定供給を継続するため",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "9ce887ddb79759d3da": {
+      "source_signature": "09b690a3",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "12月に入り、年末年始に忘年会・新年会シーズンとなったが、物価高など様々な要因が実施の足かせになっている。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "財布も時間もしんどい…忘・新年会はもう不要？ 実施率は「2年連続」減 物価高の波が年末年始の風物詩にも",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "2ee0633f05b7332c6a": {
+      "source_signature": "dd11822f",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "ヤマト運輸株式会社は2026年11月26日、「送り状発行システムB2クラウド」の「他社送り状データ直接取り込み機能」操作ガイドを公開した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "ヤマト運輸、「他社送り状データ」直接取り込み機能の操作ガイド公開",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "db3755eb784a8ee309": {
+      "source_signature": "5edb5f54",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "りそな銀行などの持ち株会社、りそなホールディングス（HD）の南昌宏社長は12月2日までに産経新聞の取材に応じ、顧客企業の事業承継を巡るM＆A（合併・買収）について、仲介から経営統合までの一貫支援体制を強化する考えを示した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "りそながM＆A大手と組んだ真の理由 南社長が「制約が出る」と明かした自組織の限界",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "798d93716313fb6261": {
+      "source_signature": "e26a89ce",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "SMBC日興証券の吉岡秀二社長は2日までに産経新聞のインタビューに応じ、2027年1月に開業する米金融大手ジェフリーズとの新会社で多様な投資ニーズを取り込み、売上高に当たる純営業収益を5割増の1000億円にする目標を明らかにした。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "「純営業収益5割増・1000億円へ」 SMBC日興が米ジェフリーズと新会社を設立する理由",
+      "reason": "主題がリユース・越境EC・シニア・新会社開業等の対象外テーマに該当。業務上の精読対象から除外。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "4593ad42d8e50dda95": {
+      "source_signature": "e2b03c54",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "コメリの店舗購入商品を最短翌日に届ける配送サービス「コッコ便」の対応可能エリア、石川県の一部店舗を追加し全25都道府県に拡大 コメリは、店舗で購入した商品を最短翌日に届ける配送サービス「コッコ便」の対応エリアに、石川県の一部店舗を追加した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "コメリの店舗購入商品を最短翌日に届ける配送サービス「コッコ便」の対応可能エリア、石川県の一部店舗を追加し全25都道府県に拡大",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "73c46ad3d667bb8617": {
+      "source_signature": "c3fd78d0",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "日系クライアントの海外マーケット新規参入のヒント [ 4 / 4 ] 公開日: 2026/12/03 0 台湾の地方創生に、日本発のIPと共に挑む！"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "マーケティング 2026/12/03 台湾の地方創生に、日本発のIPと共に挑む！ 尾崎拓 , 武内昌司郎 日系クライアントの海外マーケット新規参入のヒント [ 4 / 4 ] 1 0",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "27f58c2d05366e6057": {
+      "source_signature": "200d5642",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "私は長年、多くの広告コミュニケーションの海外事例を紹介、その分析に努めているのですが、この連載では、いつもとはある意味では逆に、まず日本の話題作に目を向けて解説し、そのうえで、その意図や施策の在り方が、海外のどんな潮流と関連しているのかについて考えていこうと思います。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "65歳からのハワイ・キャンペーン「もう歳だから」ではなく「楽しもう、歳だから。」 常識の反転で意表を突き共感を得る",
+      "reason": "主題がリユース・越境EC・シニア・新会社開業等の対象外テーマに該当。業務上の精読対象から除外。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "600983d74ae182a5ad": {
+      "source_signature": "2c72e068",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "「スポーツ未来研究ノート」 [ 8 / 8 ] 公開日: 2026/12/02 1 人類学で読み解く。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "社会課題 2026/12/02 人類学で読み解く。スポーツをめぐる私たちの価値観 磯野 真穂 , 勝見 文一 スポーツの価値を見える化する。「スポーツ未来研究ノート」 [ 8 / 8 ] 1 1",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "aeccd3d89ad1b9a957": {
+      "source_signature": "6789909c",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "企業内大学の設立・運営支援を手がける企業内大学協会（CUC）は11月25日、国内上場企業3820社を対象とした「日本企業における企業内大学の実態調査」の結果を発表した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "「企業内大学」の設置率、人的資本100構成企業では39％ 上場企業全体の約7倍に",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "0ec10e16a5abcb51af": {
+      "source_signature": "7fcb5ef5",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "株式会社メルカリは2026年11月24日、「日常生活におけるAI活用と『はじめの一歩』に関する意識調査」の結果を発表した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "出品時間の平均は約4分6秒「手間がかかるイメージ」が先行 メルカリ調査",
+      "reason": "主題がリユース・越境EC・シニア・新会社開業等の対象外テーマに該当。業務上の精読対象から除外。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "41db2b6ef465350bd2": {
+      "source_signature": "67971b76",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "イーベイ・ジャパン株式会社は2026年11月25日、2026年第3四半期（7〜9月）に日本セラー（販売者）から出品されたアイテムの販売動向を発表した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "eBay、2026年第3四半期越境ECレポート公開 欧州への販路拡大が進展",
+      "reason": "主題がリユース・越境EC・シニア・新会社開業等の対象外テーマに該当。業務上の精読対象から除外。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.290Z"
+    },
+    "6a8e0f6e53e33759f7": {
+      "source_signature": "b596fa2d",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "日本郵便が始める「基盤的サービス提供業務」とは？"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "日本郵便が始める「基盤的サービス提供業務」とは？ 郵便局を起点に地域課題を解決",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "9141dc603ce8677944": {
+      "source_signature": "6e4cf1fc",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "ビズリーチが運営する「ビズリーチ WorkTech研究所」は11月26日、従業員300人以上の企業に勤める正社員700人を対象とした、社内でのキャリアに関する調査結果を発表した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "希望のキャリアがかなわず6割超が転職を検討 ビズリーチ調査、社内公募の課題も浮き彫りに",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "8840100588d7a7512f": {
+      "source_signature": "868b71a1",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "パーソルホールディングスは11月20日、公益財団法人Well-being for Planet Earthと共同で実施した第6回「はたらいて、笑おう。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "仕事に「喜びや楽しみ」を感じる日本人は70％、世界118位に低下 パーソルが140カ国・地域を調査",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "4fd9d3ec3950984b7c": {
+      "source_signature": "bae683a2",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "LINEヤフーが秋田市と「AX・DXを通じた地域活性化に関する包括連携協定」締結、コマース領域ではショッピングを活用した地域産品の紹介など 「LINEミニアプリ」による予約・注文受付のデジタル化や、「LINE公式アカウント」を活用した情報発信を検討する。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "LINEヤフーが秋田市と「AX・DXを通じた地域活性化に関する包括連携協定」締結、コマース領域ではショッピングを活用した地域産品の紹介など",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "6deb7ff6d665706819": {
+      "source_signature": "0c72336e",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "農林水産省は11月26日、消費者庁や環境省と連携し、忘年会や新年会など外食の機会が増える12月と1月に外食時の「おいしい食べきり」全国共同キャンペーンを実施すると発表した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "「食べ残しは持ち帰って」政府が年末年始に呼びかけ 知っておきたい注意点",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "b15d1f151aaddf8b44": {
+      "source_signature": "bcb98a41",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "IR領域を中心に企業のコーポレートブランディングを支援するリンクソシュールは11月30日、有価証券報告書（有報）の株主総会前開示に関する個人投資家の意識調査結果を発表した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "有報確認後、個人投資家の14％が会社提案に「賛成」から「反対」へ リンクソシュール調査",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "55e63b29330f386af1": {
+      "source_signature": "584f6aff",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "クックパッド株式会社は2026年11月19日、2026年を象徴する料理・食材のトレンドおよび2027年に流行の兆しがある料理・食材を選出する「食トレンド大賞2026・食トレンド予測2027」を発表した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "クックパッド、食トレンド予測2027を発表 「消費税1％高級食材」など9点を選出",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "cd287ab6e39827b4c5": {
+      "source_signature": "cdb05752",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "福山通運株式会社は2026年～2027年、年末年始期間中の集荷・配達業務に関するスケジュールを発表した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "福山通運、年末年始期間中の集荷・配達業務を発表【2026年～2027年】",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "1b70dac634a988dbe4": {
+      "source_signature": "f123aa49",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "東南アジアでデータセンター投資が過熱している。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "東南アジア「データセンター建設」急増、日本企業の勝ち筋は？ NTTデータ、鹿島、富士電機も参戦",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "64ac29ac27dad1b5fa": {
+      "source_signature": "f42c4aa3",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "日本航空（JAL）は12月9日、全国の空港の搭乗口や保安検査場で発生したシステム機器の不具合が復旧したと発表した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "JALとANAのシステム障害が復旧 原因は委託先ITインフラの「設定変更」",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "52fa8910835f76851a": {
+      "source_signature": "c5f62a59",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "山奥の一軒家にハガキ1通を片道1時間半かけて運ぶ――。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "「郵便物は半減」「運ぶ値段が倍に」日本郵便が語る危機感 JAL・KDDIと挑む「ドローン配送」の現在地",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "81e13ac849b8502aef": {
+      "source_signature": "24ce989b",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "今回は「自治体システム標準化」と「ガバメントクラウド移行」をテーマに考察したい。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "「自治体システム標準化」は、なぜここまで迷走するのか？ 現場で見えた2つの“ボタンの掛け違い”",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "2a71b1ba80f5073806": {
+      "source_signature": "6916a69b",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "世界的な抹茶ブームで原料価格が1年で2.6倍に高騰する中、カフェブランド「nana's green tea」を展開する七葉が新ブランド「THIS IS MATCHA」を立ち上げる。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "原料価格「2.6倍」でも抹茶で勝てるワケ 「5坪の極小店」を武器に世界300店舗へ",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "01ad6f5e3e68be6bee": {
+      "source_signature": "eb17905c",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "富士通の国産CPU「モナカ」の性能について、同社CTOは「断トツでNo.1」と自信を見せた。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢“のワケ",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "8fb573a1877b951ecf": {
+      "source_signature": "e21613b7",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "ラーメンや雑炊と同じように忘年会の〆にニオイ対策も——。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "忘年会の〆に消臭はいかが？ 花王が「ニオイ対策」屋台始めました 焼肉帰りも「大将おまかせ」",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "c99d96b0165399cbfe": {
+      "source_signature": "1858a415",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "グーグル日本法人が12月9日に発表した2026年の検索ランキングで、アニメ部門の1位となったのは「ヤニねこ」だった。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "「ヤニねこ」がまさかのプリキュア超え Google検索のアニメ部門で年間1位、地上波版と表現解禁版を使い分ける喫煙アニメの実力",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "ac79c860199baa3846": {
+      "source_signature": "a3536ad2",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "2026年はサッカーのワールドカップ（W杯）や野球のワールド・ベースボール・クラシック（WBC）、冬季五輪など、スポーツの世界大会が相次いで開催された年だった。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "WBCを上回った謎の検索ワード「MetaMask」（メタマスク）とは何者か Google年間検索ランキングでまさかの総合2位、今年何があった？",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "5a82ddef8ba355cb9f": {
+      "source_signature": "8febaf1b",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "北海道など国内9地域にデータセンターを集積させる。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "データセンターどこに建つ？ 9地域の「地図あり計画概要」、経産省が公開 事業者に求めるものは",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "d4fc68c423e185badf": {
+      "source_signature": "0349f2be",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "ユニクロよりも早く海外進出を果たしていた国内衣料品大手がある。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "「しまむら」って海外ではどうなの？ 実はユニクロより早く海外進出、売上高の98.5％が国内 タイで着々と進める市場開拓、ロゴ刷新の狙いとは",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "7b0abdb4934b126ce7": {
+      "source_signature": "182c47b4",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "事業ポートフォリオ改革に区切りを付け、新たに「フェーズ2」へ突入するレゾナック。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "レゾナック高橋社長を導いた、NVIDIAフアン氏の「一言」 “脱・ケミカル“で目指すものは？",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "aea17a53d44617673c": {
+      "source_signature": "9e032190",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "エヌビディアは「日本のマーケットは非常にポテンシャルがある」とみる。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "NVIDIAが「日本の製造・サービス業」に期待、なぜ？ 世界に“モーメント“を起こせるか",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "6ff395c610d88a1538": {
+      "source_signature": "ef7112fd",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "デビュー前から楽曲の関連動画の総再生数が7億回を超え、CMのオファーも相次いだ4人組グループ「モナキ」。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "モナキはなぜ “一発屋” で終わらなかったのか それは歌手であると同時に、優れた “TikToker” でもあったから TikTok幹部が明かした人気の秘密",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "d1cc016387d0897b7c": {
+      "source_signature": "70aa0375",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "ココイチを運営する壱番屋が、ハウス食品から米投資ファンドKKRに譲渡される見通しだ。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "ハウス食品が「ココイチ」を手放すワケ 客離れが続く中、米国ファンドへの譲渡でどう変わる？",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "f04e4f607d43aa70f7": {
+      "source_signature": "9ac223dd",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "ぐるなびは、12月2日、今年の⽇本の世相を反映し、象徴する⾷として「今年の⼀⽫」に「背徳グルメ」を選んだ。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "体に悪そう、でも食べたい… 今年の一皿に「背徳グルメ」 手軽なご褒美が人気に",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "9bb47a7a2327bd887c": {
+      "source_signature": "008d23ff",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "KDDIとKDDIスマートドローンは、必要なときにドローンを遠隔で提供するサービスを開始した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "KDDI「ドローンを必要ときに呼べる」サービスに「ニーズは確実にある」 全国に1000拠点のポート設置へ",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "a1d8cfa9f8921b8970": {
+      "source_signature": "fcde6f26",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "任天堂やスクウェア・エニックスなど人気ゲームシリーズのCG制作に携わる企業D・A・Gは、約250人のクリエイターを東京と福岡に半数ずつ配置し、ゲーム開発の中枢を福岡に置く。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "リモート全盛でも「出社率9割」 任天堂・スクエニのCG担う企業が福岡・天神を選んだワケ",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "b8e96b09229471572b": {
+      "source_signature": "1d47d7e4",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "データセンター事業者のAirTrunkが、日本国内に約3兆円を投じてデータセンターを新設することが分かった。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "始動した「約3兆円」の新データセンター計画 “政府戦略”に基づき展開、建設地は？",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "7e179db22ca9900deb": {
+      "source_signature": "3c552ca0",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "スタートアップのOishii Farmは12月1日から25日まで、麻布台ヒルズにて期間限定の体験型イベント「アドベントロッカー」を開催している。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "「いちごのアドベントロッカー」麻布台ヒルズに登場、スタートアップのOishii Farmが日本未発売のいちごを一般向けに初提供",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "310eaa220d782a8212": {
+      "source_signature": "58811167",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "アニメなどのコンテンツや日本食などの日本の文化を海外に発信する目的で設立された官民ファンド「海外需要開拓支援機構」（クールジャパン機構）について、経済産業省の有識者会議は、2034年の設置期限を待たずに「速やかに廃止することが基本的な方向性だ」とする最終報告をまとめた。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "巨額赤字540億円を抱えて廃止…クールジャパン機構「甘すぎた」投資判断の実態",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "340ffa684dd7eb0051": {
+      "source_signature": "0df80e2a",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "パナソニックHDは、2026年度通期が「過去最高益」になると見込む。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "パナソニックHD絶好調、なぜ？ 「家電は苦戦」「半導体は撤退」なのに……42年ぶり「過去最高益」予想のウラ側",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "19e0fa5373f488fad1": {
+      "source_signature": "2eca4599",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "スーパー業界では約8割の企業が減益となり、業界全体が苦境に陥っているようにも見える。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "トライアルは好調、イオン系は不調――これは本当？ 「現在の業績」だけでは分からない、業界再編の行方",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "dd253368535e118663": {
+      "source_signature": "7e682f59",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "PHPの脆弱性、業務ツールのシステム障害、不正アクセスなど「サイバーリスク」にさらされる日本企業。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "実は「4月からパニックだった」米国企業、PHP騒動で見えた“差”とは？ 有事の対応、日本の強みと手薄な点",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "e1606fd6f623895150": {
+      "source_signature": "1537ae1d",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "半導体材料を手掛ける富士フイルムの新工場が竣工した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "富士フイルム「半導体材料の新工場」竣工 約250億円かけて台湾に作った狙いは？",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "f317bdefa2f77b0274": {
+      "source_signature": "441704e4",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "“電線御三家”と呼ばれる住友電工、古河電工、フジクラの2026年上期はそろって過去最高益だった。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "データセンターで“爆もうけ” 住友電工・古河電工・フジクラが上期「過去最高益」 決算比較で分かった“稼ぎ方”",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "b825708610f13f5af9": {
+      "source_signature": "d7171741",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "日立・NEC・富士通の2026年度上期業績は、そろって増収だった。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "日立・NEC・富士通、“SIerの死“懸念も「IT事業は増益」 それでも上期決算で差がついたワケ",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "5c72cf450cf660e9a6": {
+      "source_signature": "bc775405",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "本当に「りくりゅう」は今年の流行語だったのか。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "「“りくりゅう” が流行語大賞はおかしい」→検索データが突き付けた真実、やはり今年の顔だった Yahoo!検索大賞でも堂々の1位",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "78e50d980e66f10404": {
+      "source_signature": "1e454486",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "振込手数料が1件100円で横並びとなった法人口座競争で、SMBCグループは預金残高に応じて特典が増す「Trunkリワード」を2027年1月に始める。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "預金1000万円で「振込15回無料・還元1.5%」 SMBC「Trunk」は法人口座争奪戦を制するか？",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "160efaaab4998cdc86": {
+      "source_signature": "38ecb52b",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "「Z世代」「シニア」といった世代による区分だけで、生活者の価値観や消費行動を捉えることはできるのか。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "Z世代と60代は、なぜ似ている？「SBNR」と「令和シニア」から考える新たな消費者像",
+      "reason": "主題がリユース・越境EC・シニア・新会社開業等の対象外テーマに該当。業務上の精読対象から除外。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "2669117d789a4a22b3": {
+      "source_signature": "a66890cd",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "カナダ発のスポーツウェアブランド「ルルレモン・アスレティカ」の創業者、チップ・ウィルソン氏の発言を受け、タイでは同ブランドの不買運動が呼び掛けられている。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "ルルレモン創業者がまた暴言 「タイから花嫁を」発言で不買の声拡散 過去には日本人や女性を侮辱",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "ff78302301eb646a74": {
+      "source_signature": "d98f9cda",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "高市早苗首相が11月29日、自身のX（旧Twitter）に投稿した料理写真を巡り、著作権者の許可を得ていなかったことが明らかになった。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "高市首相は料理写真、トランプ政権はポケモン・ゼルダ 相次ぐ著作物の無断使用、政治家のSNS発信で問われる著作権管理",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "190c88fe70364a7305": {
+      "source_signature": "a9fc4b0d",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "ゆうちょ銀行が、大規模なシステム更改に乗り出す。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "ゆうちょ銀行「巨額のシステム更改」、NTTデータに2574億円、さらにコンサル2社が入る体制は“異例“なのか？",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "6892cf4ecf7dc213db": {
+      "source_signature": "4cb4d735",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "キオクシアでSSD開発に携わる技師長が「夢というか野望がある」と語った。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "キオクシア技師長「夢というか野望がある」 AI時代に描く、SSDの勝ち筋",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "b3619ba51a9bea3e1e": {
+      "source_signature": "2dcea10a",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "AI活用により税務調査先の選定の精度が高まる中、そもそも調査対象に「選ばれない会社」になるにはどうすればいいのか。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "「もう逃げられない」と国税庁OB AIで「税務調査」の“打率“アップ、“ごまかし“利かない中、企業は何を見直すべき？",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "0e9db4aad8109023f4": {
+      "source_signature": "0798a548",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "キオクシアは11月26日、NVIDIAと手を組んで「AIシステムが抱える課題」の解決に取り組むと発表した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "キオクシアはなぜ、NVIDIAと手を組んだ？ そこまでして解決したい「AIシステムの課題」とは",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "f82776ea89b5a3dfdf": {
+      "source_signature": "b274614c",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "「開明墨汁」で知られる老舗文具メーカーの開明は11月29日、2026年12月31日をもって事業を終了すると公式Xで発表した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "創業128年の開明が事業終了へ 大物漫画家たちから惜別と感謝の声 世代を超えて愛された「開明墨汁」、旧ぺんてるが引き継ぎ",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "301c65c4752d9ae08b": {
+      "source_signature": "5d9c63bd",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "帝国データバンクは11月19日、人流データの分析結果を公表した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "「中国頼み」の観光地に異変 USJ周辺も伏見稲荷もインバウンド減 人気観光地に何が起きた？",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "9f3a87832053f15c0a": {
+      "source_signature": "05c2510a",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "朝日新聞は11月29日、2026年1月22日に配信した記事「『人柄や人間味を表現』 スピーチの専門家が見た高市首相の解散表明」の公開を停止したと発表し、おわびした。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "朝日新聞が記事を「公開停止」 専門家と高市首相の関係を知らず…政治資金収支報告書で判明",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "68fe68aeec65e2cb27": {
+      "source_signature": "57fab6f7",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "2025年の旅行収支は6兆3429億円と過去最大の黒字を更新した。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "日本人が海外に出ないのは「国の危機」 エクスペディア日本法人トップの有給改革論",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "8c1930e4fba2181a52": {
+      "source_signature": "da2ee800",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "中小メーカーが、世界市場で勝ち残るには何が必要なのか。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "「3分の1」に縮小した「家庭用ミシン」国内市場 大阪の老舗メーカー社長が米国で見つけた“意外な勝機”",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "113140b6a1acb5e454": {
+      "source_signature": "1554294f",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "日本人の海外旅行者数がコロナ禍前の7割水準にとどまる中、現場では鮮明な二極化が起きている。"
+      ],
+      "use": "対象外の業界・一般ニュース",
+      "gain": "なぜ20代女性は円安でも海外へ行くのか？ エクスペディア日本トップが語る「旅の二極化」",
+      "reason": "主題が対象外の個別業界・一般ニュースであり、要約から直接の業務上の活用優先度は低い。",
+      "domain": "対象外の業界・一般ニュース",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "3610debe0ebd25d13b": {
+      "source_signature": "32e922d2",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "2026年、音楽シーンのみならず、広告界でも存在感を高めた5人組ダンスボーカルグループ「M!LK」。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "2026年は広告界も「M!LKイヤー」 マクドナルド、明治…各社を虜にする5人の魅力",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "aaa886e917dc1a8966": {
+      "source_signature": "10d971c5",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "群馬の奥地で未確認生物 発見か!? 群馬県は12月10日、ぐんまちゃんの新CMを公開した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "グンマー帝国で未確認生物発見か!? 「自虐」あふれる群馬県の新CM ついに「未開の地」を自らネタに",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "a24af3d118cd003b5f": {
+      "source_signature": "b69c1582",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "株式会社日比谷花壇は2026年12月1日、同社グループが展開する主要サービスの会員基盤をひとつに統合する新たな会員プログラム「Bloom Members」の提供を開始した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "日比谷花壇、店舗・EC・サブスクの会員基盤を統合する「新会員プログラム」提供開始",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "3205bab7b6b51bc2e9": {
+      "source_signature": "9ebdac60",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ECでも障害兆候の把握から顧客影響の可視化、再発防止・改修まで支援 富士ソフトはNew Relicと協業し、同社のオブザーバビリティ基盤を活用したアプリケーション運用保守サービスを開始する。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "富士ソフト、運用保守サービスを高度化。ECでも障害兆候の把握から顧客影響の可視化、再発防止・改修まで支援",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "c2e3a9ea5efa379f89": {
+      "source_signature": "d073c8ab",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "株式会社YTGATEは2026年12月2日、複数の不正検知サービスの特長を組み合わせて使える「不正検知オーケストレーション」を始動。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "YTGATE、「不正検知オーケストレーション」を始動 第1号としてJTB公式サイトに導入",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "f29b00318c466fa21e": {
+      "source_signature": "4b4a869d",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "AIエージェントによる自動決済「Agentic Payment」の検証開始――三菱UFJ銀行がNE・大塚商会と2027年3月に実証実験 三菱UFJ銀行は、AIエージェントによる購買・決済を支える「Agentic Payment」の検証を開始し、2027年3月中の実証実験を目指す。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "AIエージェントによる自動決済「Agentic Payment」の検証開始――三菱UFJ銀行がNE・大塚商会と2027年3月に実証実験",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "c1079fb20ef554cf66": {
+      "source_signature": "6b34643c",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "不正アクセス被害の「PAL CLOSET」、安全性を確認し再開。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "不正アクセス被害の「PAL CLOSET」、安全性を確認し再開。脆弱性の改修＋外部連携の安全対策実施＋再発防止へ監視体制を強化",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "98d6ecd1462c9b7f0e": {
+      "source_signature": "756b5622",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "「1位だから買う」から「利用シーンで選ぶ」へ。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "「1位だから買う」から「利用シーンで選ぶ」へ。eBayのECモール「Qoo10」のコスメアワード新設賞に見るZ世代の購買トレンド",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "81930cd848db20246e": {
+      "source_signature": "4570a289",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "食品のeギフトで失敗しないためのチェックポイント スイーツやフルーツ、グルメ食品は、ギフトの主力となる商材だ。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "食品のeギフトで失敗しないためのチェックポイント ― 温度帯・賞味期限・のし・アレルゲン・お届け日",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "58407eb89e816bcbd4": {
+      "source_signature": "f03b737c",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "LINEギフトの出店審査で見られるポイントと準備 LINEギフトは、固定費をかけずに出店でき、ギフト目的のユーザーに直接届く販路として、出店を検討するEC事業者が増えている。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "LINEギフトの出店審査とは？審査で見られるポイントと、通過に向けて準備すべきこと",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "f728e368f8e44174f4": {
+      "source_signature": "6887ebf7",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "＜本文＞ マキタは10月11日から、新たなテレビCM「ストイックに、ストロングに。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "マキタが草刈正雄以来「13年ぶりのテレビCM」始めた理由とは？ジェシー、髙地優吾、森本慎太郎の起用で狙う若年層開拓",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "caf1e8905988a004b0": {
+      "source_signature": "b1bf02f0",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "nishikawaは12月8日から13日までの6日間、東京・表参道にて、現代人の快眠を応援する体験型カフェ「いい寝で飲めるカフェ」を期間限定でオープンしている。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "Xでトレンド1位の企画がリアルへ nishikawaが表参道に体験型「いい寝で飲めるカフェ」をオープン",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "db4ec61d37b15304d9": {
+      "source_signature": "6a3923b5",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "株式会社ZOZOは2026年12月2日、商品選びをサポートする生成AI機能（以下、本機能）の提供をZOZOTOWN上で開始した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "ZOZOTOWN、商品選びの「疑問や迷い」を相談できるAI機能を提供",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "54d8031e31d2aca5bc": {
+      "source_signature": "a5b35bad",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "日本マクドナルドは12月15日から、俳優の堺雅人と日向坂46の大野愛実が出演する新テレビCM「トクニナルド『年末はパーティーセット』」篇の放映を開始する。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "堺雅人と日向坂46・大野愛実がついに初共演 マクドナルドが「トクニナルド」で狙う年末のパーティー需要",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "8b23dbc149d3b88459": {
+      "source_signature": "3c008746",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "auコマース&ライフ株式会社は2026年12月1日、「au PAY マーケット」のスマートフォンアプリにて、次世代型の「新感覚のショッピング機能（β版）」を一部店舗を対象に先行して提供開始したことを発表した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "auコマース&ライフ、「新感覚のショッピング機能（β版）」を先行提供",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "8f686625b5ff5dfe79": {
+      "source_signature": "ab7fba89",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "LINEヤフー株式会社が提供する「LINEギフト」は2026年12月1日、ホリデーシーズンを彩る「クリスマス特集」を公開した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "LINEギフト、「クリスマス特集」公開 複数の企画を順次展開",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "179b7b84b8cd054cb7": {
+      "source_signature": "b2499633",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "株式会社メルカリは2026年12月2日、新しいAIサービスを\"かたち\"にし、いち早く使用できる場「mercari0（メルカリゼロ）」の始動を発表した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "メルカリ、新サービス「mercari0」始動 新たなAIサービスをいち早く形に",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "34963dab5d3777a1ea": {
+      "source_signature": "436c8ae3",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "カシオ計算機が公式オンラインストア「CASIOオンラインストア」にEC商品検索・サイト内検索エンジン「ZETA SEARCH」を導入 「製品」「取扱説明書」「よくある質問」の横断的な検索、トレンドワードの表示でユーザーの利便性向上につなげる fujita-h 2026年12月8日 シェア ポスト はてブ Bluesky Googleのお気"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "カシオ計算機が公式オンラインストア「CASIOオンラインストア」にEC商品検索・サイト内検索エンジン「ZETA SEARCH」を導入",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "c82cd8488aac1e6088": {
+      "source_signature": "01335500",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "パルコ、EC売上93億円超のトランザクションと資本業務提携へ パルコがトランザクションと資本業務提携に向けた基本合意書を締結。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "パルコ、EC売上93億円超のトランザクションと資本業務提携へ",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.291Z"
+    },
+    "31bee52caa52d154f1": {
+      "source_signature": "6bb77f1b",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "「Amazonフレッシュ」が「Amazonネットスーパー」へ統合 ライフや成城石井など提携ネットスーパーは順次終了へ 「Amazonフレッシュ」を「Amazonネットスーパー」に統合し、ライフや成城石井などAmazon上の提携ネットスーパーも順次終了へ。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "「Amazonフレッシュ」が「Amazonネットスーパー」へ統合 ライフや成城石井など提携ネットスーパーは順次終了へ",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "ae60dae448fc70c873": {
+      "source_signature": "c7cf00c4",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "アクルの不正ログイン対策サービスなどに不正アクセス。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "アクルの不正ログイン対策サービスなどに不正アクセス。導入先のAOKIや赤ちゃん本舗、ヤマダデンキのECサイトで漏えいの可能性",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "21443bfa6320dc37e7": {
+      "source_signature": "fa4cf070",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "イードのECシステム「marble ASP」に不正アクセス、2社の購入画面改ざんでカード情報や個人情報が流出の可能性 イードは、同社のECサイト構築ソリューション「marble ASP」への不正アクセスにより、利用企業2社のECサイトで購入画面などが改ざんされ、カード情報や個人情報が外部に流出した可能性があると発表した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "イードのECシステム「marble ASP」に不正アクセス、2社の購入画面改ざんでカード情報や個人情報が流出の可能性",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "aeb7fdd3f8644ead4a": {
+      "source_signature": "9552f96e",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "Stripeが耐量子暗号（PQC）に対応へ。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "Stripeが耐量子暗号（PQC）に対応へ。2026年末までに実装、EC事業者の設定変更は原則不要",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "3a5cfca01e51173e27": {
+      "source_signature": "f857579a",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "もし私がGMOの記者会見を任されたら 東京片岡英彦事務所、代表取締役 / 戦略PRプロデューサー 片岡 英彦 2026/12/07 「守りの広報」で設けるべき「3つの防衛ライン」 2026年10 月、GMOインターネットが提供するFX自動売買向けサーバー「お名前.com デスクトップクラウド」が不正アクセスを受けた。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "GMO熊谷社長の不正アクセス問題への謝罪は適切だったか？ もし私がGMOの記者会見を任されたら 2026/12/07",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "08d08d6c47ffd83b2e": {
+      "source_signature": "ecb1ae8b",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "一般社団法人ダークパターン対策協会（以下、本協会）は2026年11月26日、「ダークパターン被害防止に向けた官民の取り組み発表会」（以下、本発表会）を開催。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "ダークパターン対策協会、年末商戦期に向けた「隠れダークパターン」注意喚起",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "65aa9cd2355b5cf0f3": {
+      "source_signature": "4fc4ed9f",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "株式会社カウシェは2026年11月30日、持続可能な物流の実現を目指す取り組みの第一歩として、お買い物アプリ「カウシェ」において、対象商品を2つ以上購入するとお得になる配送サービス「まとめてお得便」の提供を開始した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "カウシェ、「まとめてお得便」提供開始 顧客・出店事業者・物流事業者にメリット",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "d84a9e90946a1e7f04": {
+      "source_signature": "49ebee72",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "株式会社ウィゴーが運営する、【WE LABO ［ヒト・コト・モノ・バ］研究所】は2026年11月30日、「界隈別トレンドランキング2026」を発表した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "ウィゴー「界隈別トレンドランキング2026」発表。ネクストトレンド予測には「骨モチーフアイテム」ほか",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "553ff41197b3627bed": {
+      "source_signature": "27399f50",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "「楽天市場」の2026年最後の「楽天スーパーSALE」で合計約500本のライブ配信、「楽天スーパーSALE ライブスペシャル」を実施 「楽天市場」は12月の「楽天スーパーSALE」にあわせ、合計約500本のライブ配信企画「楽天スーパーSALE ライブスペシャル」を実施。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "「楽天市場」の2026年最後の「楽天スーパーSALE」で合計約500本のライブ配信、「楽天スーパーSALE ライブスペシャル」を実施",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "f3f7624509bbb8a389": {
+      "source_signature": "58255031",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "相次ぐパスワードリスト攻撃による不正ログインに対して事業者がすべき対策／日本郵便が始める「基盤的サービス提供業務」とは【ネッ担アクセスランキング】 fujita-h 2026年12月4日 人気記事ランキング シェア ポスト はてブ Bluesky Googleのお気に入りに追加 相次ぐパスワードリスト攻撃による不正ログイン、ABCマートも"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "相次ぐパスワードリスト攻撃による不正ログインに対して事業者がすべき対策／日本郵便が始める「基盤的サービス提供業務」とは【ネッ担アクセスランキング】",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "72e02ca8b499828171": {
+      "source_signature": "32c83e4c",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "株式会社デジタルガレージは2026年11月25日、子会社である株式会社DGビジネステクノロジー（以下、DGBT）および株式会社DGフィナンシャルテクノロジー（以下、DGFT）とのグループ会社連携により、ECサイトにおける包括的な不正対策と収益最大化に向け、提供ソリューションの連携およびサポート体制を強化することを発表した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "デジタルガレージ、「Riskified」と包括業務提携を締結 不正利用への対策を実現",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "a14ecb1a8816fc837c": {
+      "source_signature": "5c8ecc61",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "株式会社ミスミグループ本社（以下、ミスミ）は2026年11月27日、大型カンファレンス「MISUMIX（ミスミックス）」において、新サービス「MISUMI MiMA（MISUMI Multimodal Agent）」を2027年に提供開始することを発表した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "ミスミ、2027年に新サービス「MISUMI MiMA」を提供開始",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "197b56f8f999b36dfd": {
+      "source_signature": "629e1242",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "かっこ株式会社と株式会社リンクは2026年11月30日、クレジットカード情報流出事件の統計とECの不正利用傾向をまとめた四半期レポート「キャッシュレスセキュリティレポート」を公開した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "国内企業から個人情報流出が相次いで報告 かっこ・リンク【キャッシュレスセキュリティレポート 2026年4-6月版】",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "4b609e56e71c2abde6": {
+      "source_signature": "ce381f89",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "オルビスが実施する学生向けプログラム「ミライ肌アトリエ」とは？"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "オルビスが実施する学生向けプログラム「ミライ肌アトリエ」とは？ ネット社会だからこそ「セルフケア」の大切さを伝える",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "21333d448a2db0dd56": {
+      "source_signature": "8e7ce28a",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "「ZOZOTOWN」が商品選びをサポートする生成AI機能を実装、素材の特徴や類似商品の検索など購入前の疑問や迷いをAIに相談 ZOZOは、ファッションEC「ZOZOTOWN」で商品選びをサポートする生成AI機能の提供を始めた。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "「ZOZOTOWN」が商品選びをサポートする生成AI機能を実装、素材の特徴や類似商品の検索など購入前の疑問や迷いをAIに相談",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "f33b120e6c5b763b9f": {
+      "source_signature": "38b31c3d",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "しまむら事業の新ロゴを制定、海外事業展開やインバウンド需要獲得などグローバル戦略を推進するエンジンの1つとして導入 しまむら事業の新しいロゴは「ファッションセンター」の表記を外し、英字「SHIMAMURA」と「S」をモチーフにしたシンボルマークを採用した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "しまむら事業の新ロゴを制定、海外事業展開やインバウンド需要獲得などグローバル戦略を推進するエンジンの1つとして導入",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "222ba3d0a3096af31a": {
+      "source_signature": "bfa2e89e",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "airCloset Mall×ビックカメラ、“持ち帰りレンタル”を既存大型店舗に初展開 エアークローゼットは2025年11月にビックカメラと連携。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "airCloset Mall×ビックカメラ、“持ち帰りレンタル”を既存大型店舗に初展開",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "d5b02ee747a0f7685a": {
+      "source_signature": "11cb7d35",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "EC業界カオスマップ2026 － 運営効率化編 今シーズンで11年目を迎えるeコマースコンバージョンラボと日本ネット経済新聞の共同企画の「EC業界カオスマップ」。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "EC業界カオスマップ2026 － 運営効率化編",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "ff90b7529731eb9a68": {
+      "source_signature": "c266b3a8",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "オリエンタルランドは11月30日、東京ディズニーシー（TDS）内にカプセルトイ専門のショップを開くと発表した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "ついに東京ディズニーシーにも専門店 「もはや日常の買い物」となったカプセルトイの魅力",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "53fbaac4771b5b2b40": {
+      "source_signature": "6c9aa247",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "全国各地で親しまれてきた「ファッションセンターしまむら」のロゴから、「ファッションセンター」の表記がなくなる。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "しまむらのロゴから「ファッションセンター」が消える おなじみの赤色とひらがなは継承、1400店超の国内店舗も順次切り替えへ",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "fe98b1ff20097f95e4": {
+      "source_signature": "478b148f",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "米メタは米国時間12月1日、パーソナルAIエージェント「Muse」専用の端末「Muse Charm」を米国で発売すると発表した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "スマホなしでOK メタが「たまごっちみたい」なAI専用端末「Muse Charm」発売 会話もカメラも手のひらサイズに",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "344db0ae4b7f412506": {
+      "source_signature": "4c875b87",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "佐川急便株式会社は2026年11月27日、「お荷物問い合わせサービス」への不正アクセスに伴い、引き続き停止していた一部サービスを再開したことを発表した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "佐川急便、不正アクセスに伴い停止していたWebサービスを再開【第8報】",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "18b1ac48f943eb96d8": {
+      "source_signature": "1857fb88",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "株式会社ecbeingは2026年11月26日、EC運営に関わる幅広い業務をAIが支援・代行する新たなAI業務実行基盤「ecbeing CommerceOS（イーシービーイングコマースオーエス）」を発表した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "ecbeing、EC運営業務をAIが支援・代行する新基盤を発表 順次追加機能も提供",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "fb1568ed93fa5b2332": {
+      "source_signature": "d72fe2c4",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "楽天グループ株式会社（以下、楽天）が運営するフリマアプリ「楽天ラクマ」は2026年11月16日、小規模事業者向けの新プラン「ラクマminiショップ」の試験運用を12月7日に開始することを発表した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "楽天ラクマ、小規模事業者向け新プランの試験運用を2026年12月7日から開始",
+      "reason": "主題がリユース・越境EC・シニア・新会社開業等の対象外テーマに該当。業務上の精読対象から除外。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "8f71fb4aff07e3b75d": {
+      "source_signature": "84adf428",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "GMOインターネットグループ株式会社は2026年11月27日、国民をサイバー攻撃から守る「サイバー・イージス構想」を発表。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "GMOインターネットグループ、「サイバー・イージス構想」発表 被害が出る前に防ぐ新技術",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "c05691759c1c7c448b": {
+      "source_signature": "92d02132",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "auコマース&ライフ株式会社は2026年11月27日、「au PAY マーケット」の出店店舗向けサポートサイト「au PAY マーケット Salon」において、新規出店店舗向けに生成AI活用チャットボット「ナラティブサポートAI」の本格提供を開始した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "au PAY マーケット、生成AIパートナー「ナラティブサポートAI」の本格提供開始",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "00b5a0488167ce528d": {
+      "source_signature": "92166df7",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "EC加盟店に「なりすまし不正利用」対策の徹底を要請。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "EC加盟店に「なりすまし不正利用」対策の徹底を要請。日本クレジット協会が「EMV 3-Dセキュア」や不正ログイン対策の再確認を呼びかけ",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "ae5b3368f94bfc47ce": {
+      "source_signature": "900041e9",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "楽天グループの日用品や小型家電を最短当日配送する直販サービス「楽天24エクスプレス」が1周年 「楽天24エクスプレス」は、日用品や小型家電を最短当日配送する直販サービス。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "楽天グループの日用品や小型家電を最短当日配送する直販サービス「楽天24エクスプレス」が1周年",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "a76cef9cadae39dfe2": {
+      "source_signature": "a85ca2f3",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "フューチャーショップ、「チャネルトーク」とAPI連携。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "フューチャーショップ、「チャネルトーク」とAPI連携。「注文」「商品」「在庫」情報の照会で購入前後の問い合わせをAIが即座に解決",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "9f6958c1c95e25fc89": {
+      "source_signature": "b7faea2a",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "マンダムは11月21日、福岡県飯塚市の商店街で開催された飯塚高等学校の「街なか学園祭2026」に、メンズコスメブランド「ギャツビー」のヘアワックス「ムービングラバー」のラッピングトラックを出展し、高校生向けのヘアスタイリング体験ブースを展開した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "校則でワックス禁止の高校が「ギャツビー」と連携 学園祭で1日限定解禁した理由",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "bf456225611b6e2920": {
+      "source_signature": "fdf6f282",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "日本郵便株式会社、株式会社JPデジタルおよびGMOメイクショップ株式会社は2026年11月24日より、国土交通省の「物流負荷の低減に向けた多様・柔軟な受取・注文方法の普及促進事業費補助金」の対象事業として採択された実証事業（以下、本実証事業）を本格開始したことを発表した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "日本郵便、3社と共同で「ビジネスデジタルアドレス」を活用した荷物受取の実証事業を開始",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "0de3c986f9ea6566c6": {
+      "source_signature": "c9b27e5f",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "株式会社MonotaRO（以下、モノタロウ）は2026年11月24日より、自社で開発したAIショッピングアシスタント「モノタロウAI」の提供を開始した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "モノタロウ、自社開発したAIショッピングアシスタント「モノタロウAI」提供開始",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "658e9a13e1aeaa595c": {
+      "source_signature": "93ba63a8",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ミスミのAI対話で設計から部品調達までを効率化する新サービス「MISUMI MiMA」とは ミスミグループ本社は、AIとの対話を通じて設計から部品調達までの業務を支援する新サービス「MISUMI MiMA」を2027年に提供する。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "ミスミのAI対話で設計から部品調達までを効率化する新サービス「MISUMI MiMA」とは",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "8c3429999ab30bc870": {
+      "source_signature": "b50dc825",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "adapt retailingが「coca公式アプリ」に、レコメンドエンジン「ZETA RECOMMEND」を導入 ユーザーの興味・関心や閲覧商品に応じたおすすめ商品や「お気に入り登録ランキング」を表示し、ユーザーの商品選びを支援し、新たな商品との出会いを促進するという fujita-h 2026年12月1日 シェア ポスト はてブ Bl"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "adapt retailingが「coca公式アプリ」に、レコメンドエンジン「ZETA RECOMMEND」を導入",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "bc2825f4fd07293434": {
+      "source_signature": "963dfc32",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "カウシェ、持続可能な物流をめざす配送サービス「まとめてお得便」を提供開始 お買い物アプリ「カウシェ」で始めたのは、対象商品を2つ以上購入するとお得になる配送サービス「まとめてお得便」。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "カウシェ、持続可能な物流をめざす配送サービス「まとめてお得便」を提供開始",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "85f55980e50fae651a": {
+      "source_signature": "68f43cc2",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "価値観の多様化や情報の洪水の中で、人々の記憶に残る体験やメッセージをつくり、届ける難易度はかつてなく高まっている。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "闇バイト求人を「7割の高校生が見抜けない」 ディップ マーケティング本部が主導する「渋谷闇バイトゼロプロジェクト」の真意とは",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "3fcaf5c3ec440b88a6": {
+      "source_signature": "c923922d",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "2026年12月のトレンドワード バーに行く前に自宅でお酒を飲む。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "2026/12/01 2026年12月のトレンドワード 0 0",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.292Z"
+    },
+    "0866591c123fef7eea": {
+      "source_signature": "e0a6e31e",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "システム開発などを手がけるニーズウェルは11月24日、コーポレートサイトを全面リニューアルした。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "ニーズウェル、コーポレートサイトを全面刷新 生成AI時代を見据え情報設計を見直し",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "0b788f230ebedd1d7e": {
+      "source_signature": "1b425054",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ZOZOが不正アクセスで個人情報漏えいの可能性。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "ZOZOが不正アクセスで個人情報漏えいの可能性。EC事業者が明日から見直すべき「4つのセキュリティ盲点」",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "c670f2eb1582cfc79e": {
+      "source_signature": "85b6830a",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ユーザーに嫌がられないセキュリティ強化の頼み方──ハードオフの告知リリースに学ぶ4つの工夫 furukawa 2026年11月30日 単発記事 シェア ポスト はてブ Bluesky 優先するニュース提供元に追加 リユース事業を展開するハードオフコーポレーションは11月25日、ネットサービスを利用するユーザーに向け、セキュリティ設定の強化"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "ユーザーに嫌がられないセキュリティ強化の頼み方──ハードオフの告知リリースに学ぶ4つの工夫",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "82790a7b536f8b6004": {
+      "source_signature": "bebf7b25",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "第一三共ヘルスケアは11月27日、「ルル」の発売75周年を記念したコミュニケーションの一環として、生活者から寄せられたエピソードをもとに制作した屋外広告の掲出およびオリジナルグッズが当たるプレゼントキャンペーンを開始した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "第一三共ヘルスケア「ルル」75周年、生活者のエピソードをもとに屋外広告やグッズを展開",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "d5ea5f4fb57d3f83bd": {
+      "source_signature": "36eef25b",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "眼鏡フレームメーカーのシャルマンは11月27日、ものづくりの姿勢を伝える新ムービーを公開した。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "井浦新が鯖江の工場へ 技術者たちの仕事を間近で見つめ、ものづくりへの想いに触れる シャルマンの新ムービー公開",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "1c807a909ae660fe71": {
+      "source_signature": "e7df6083",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "小学館は11月30日、漫画誌『ビッグコミックスペリオール』発の新たなWeb青年漫画レーベル「スペリオールμ（ミュー）」を立ち上げた。"
+      ],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "小学館が「若年層向けの青年漫画」に着目 新レーベル「スペリオールμ」を立ち上げた理由",
+      "reason": "施策・製品・事業の動向として把握する価値はあるが、現時点で得られる要約から精読の優先度を引き上げる根拠は不足。",
+      "domain": "事業者・製品・キャンペーン告知",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "49ba7ec5e1b26dc89b": {
+      "source_signature": "8ddda5c6",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "7124574f98ec7bebe7": {
+      "source_signature": "23d85860",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "e77ec8e76648df3798": {
+      "source_signature": "48fc3e22",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "c948565fb5da45c714": {
+      "source_signature": "cad7e22a",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "15cdf2f17923f27e42": {
+      "source_signature": "9576dd8b",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "94d2c075b3d76c168f": {
+      "source_signature": "64260fe9",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "698869ac9be986e064": {
+      "source_signature": "9eda11da",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "f1ac8c51b7ed4bfc11": {
+      "source_signature": "210845ac",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "97e8c0841c24c92ed1": {
+      "source_signature": "d8c9c40d",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "adea0c6532b2719a58": {
+      "source_signature": "6ed9a7c5",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "50154a1030de2c6330": {
+      "source_signature": "962cfc95",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "9765d93e72aac93f66": {
+      "source_signature": "ae720b30",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "658d92b71ebbb0982d": {
+      "source_signature": "fd75a930",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "5d1513fa23c6d3a7d2": {
+      "source_signature": "4dd8d04a",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "0e776de5acdbfe2b8c": {
+      "source_signature": "b4c7e251",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "aba582738a7378aeae": {
+      "source_signature": "4495dbc8",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "e943a51aee368d29a8": {
+      "source_signature": "58f166bd",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "158d13992897b9ea82": {
+      "source_signature": "04114c0c",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "7d7d007528a80656c1": {
+      "source_signature": "872a9f59",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "d0e7bf85f36db9a111": {
+      "source_signature": "b87df4f8",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "a4cec5aa1cdab70cd8": {
+      "source_signature": "ae15d79f",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "67bf2e138f1d37d06b": {
+      "source_signature": "83c73fb3",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "67a748ea9386cba7a3": {
+      "source_signature": "cee78546",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "f38517b3213e0a1093": {
+      "source_signature": "0e54399a",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "99b2df21a226e8bdf1": {
+      "source_signature": "5b3c1e50",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "事業者・製品・キャンペーン告知",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "03cb3e7bbf5c40ca1b": {
+      "source_signature": "2dcce6bb",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "販促のたびに売上が跳ねると、販促は効く施策に見えます。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "値引きをやめると売れない商品を、自分たちで作っている ―罠53：値引き依存の自作",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "c16d77220d6b791f3d": {
+      "source_signature": "cf76839d",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "社内で誰もが使えた商品は、誰にでも使えるように見えます。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "「普通に使える」の普通が、社内の人しか指していない ―罠52：「普通」の社内基準",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "7e57c0e775ef6cf62a": {
+      "source_signature": "1b8f8e94",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "LINEギフトの送料込み価格の考え方と、選ばれる価格帯 LINEギフトに出店する際、多くの事業者が最初に悩むのが価格の決め方だ。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "LINEギフトの価格はどう決める？送料込み価格の考え方と、1個より2個セットが効く理由",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "e90d914758d448605d": {
+      "source_signature": "0f0193ce",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "eギフト（ソーシャルギフト）の市場は、ギフト市場全体を大きく上回るペースで伸びている。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "eギフトの決済はどこで行われる？「カート決済型」と「独自決済型」の違いと選び方",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "3e0436eda86b2fffd7": {
+      "source_signature": "a30e6e5b",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "信長は合理的、秀吉はデータ、家康は規律を重視。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "戦国武将がECのCRM担当者だったら？ 信長は合理的、秀吉はデータ、家康は規律を重視。戦国武将に学ぶ現代のECのCRM",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "f9cf1f1221087b8c36": {
+      "source_signature": "ad4085dc",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "商品そのものを良くすれば、顧客は満足するはずだと考えたくなります。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "商品単体を磨いても、体験全体では負けている ―罠51：商品と体験の混同",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "b603018e23909585d7": {
+      "source_signature": "759bbbf5",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "eギフト・ソーシャルギフト・デジタルギフトの違い 相手の住所を知らなくても、URLを送るだけで贈り物ができる。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "eギフト・ソーシャルギフト・デジタルギフトの違いとは？カタログギフトとの関係までEC事業者向けに整理",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "974511ad79bf6cc940": {
+      "source_signature": "99e51ef1",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "eギフトを始める4つの方法と選び方 2026年5月、楽天市場が「楽天ソーシャルギフト」の提供を始めた。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "eギフトを始める4つの方法と選び方 ― モール機能・ギフト専業PF・カートアプリ・外部システムを比較",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "4a9cf4b66ee9d551cd": {
+      "source_signature": "ea2d0b1e",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "選択肢が多いほど、初めての顧客は自分に合うものを見つけやすいように思えます。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "選択肢を増やしたら、購入が減った ―罠50：品揃えと選びやすさの混同",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "afa0876e963e0d5575": {
+      "source_signature": "788b1a78",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "eギフトの超基本から導入・売上拡大までの流れ 相手の住所を知らなくても、LINEやメールでURLを送るだけで贈り物ができる「eギフト」。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "いまさら聞けない、eギフトの超基本から導入・売上拡大までの流れを徹底解説",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "48adbbeb04fa1fb0f8": {
+      "source_signature": "a2db1ce3",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "性能も価格も勝っていれば、顧客は乗り換えるはずだと考えたくなります。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "明らかに良い商品なのに、乗り換えてもらえない ―罠49：乗り換え負担の見落とし",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "eb9c76cbf404709cf8": {
+      "source_signature": "83304c76",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "「人文知」を社会実装する [ 8 / 8 ] 公開日: 2026/12/07 0 哲学者と考える、AI時代の今、「人間にしかできないこと」とは？"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "経営/企業 2026/12/07 哲学者と考える、AI時代の今、「人間にしかできないこと」とは？ 堀越 耀介 , 中町 直太 「人文知」を社会実装する [ 8 / 8 ] 6 0",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "cbfdf9e53937e4334a": {
+      "source_signature": "0c6a4130",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ブランド構築を怠ったとしても、コスト削減にはつながらない。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "ブランド構築を軽視すると売上が損なわれる3つの理由とは",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "7299275f2638dd542d": {
+      "source_signature": "5bcf8bed",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "手間を減らせば、顧客は喜ぶはずだと考えたくなります。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "便利になったのに、選ばれなくなる ―罠48：手間と価値の混同",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "c861e86f4f5d39ccc8": {
+      "source_signature": "7c64489f",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "LINEギフトの超基本から出店・売上拡大までの流れ 誕生日のちょっとしたお礼から母の日の贈り物まで、メッセージアプリ上でギフトを贈る行動は、すっかり日常のものになった。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "いまさら聞けない、LINEギフトの超基本から出店・売上拡大までの流れを徹底解説",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "d81c54207c8475d132": {
+      "source_signature": "f5f259cb",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "顧客の要望に応え続ける会社は、誠実に見えます。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "顧客の要望を全部聞いたら、商品が使いにくくなった ―罠47：要望と目的の混同",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "1eb94e77bd6062b178": {
+      "source_signature": "14549dd1",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "他社にない特徴は、それだけで価値に見えます。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "他社との違いはあるのに、選ぶ理由にならない ―罠46：違いと選ぶ理由の混同",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "a99ac3fef89db5c94d": {
+      "source_signature": "b693e732",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "「2営業日以内に発送します」→「で、土曜日に間に合うんですか？"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "「2営業日以内に発送します」→「で、土曜日に間に合うんですか？」 同じ問い合わせが続く店で見直したいこと【ネッ担まとめ】",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "c1b1b2acc2f926bfd0": {
+      "source_signature": "bf5a632d",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "機能を正確に説明すれば、魅力は伝わるはずだと思いたくなります。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "機能は説明した。それでも商品の魅力が伝わらない ―罠45：機能と便益の混同",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "17e5759d99a621d04d": {
+      "source_signature": "d7d1d9d1",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ECをはじめたいときの選択肢 ― 9つのプラットフォームの特徴と選び方 ECをはじめたい、今のシステムから変えたい、と考えたとき、改めて選択肢の多さに気づくことは多いだろう。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "ECをはじめたい！ときの選択肢 － 9つのプラットフォームの特徴を理解しよう",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "eff53c7ef355197f7c": {
+      "source_signature": "39aed9f0",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "他社にできない技術があると、それを求める市場が必ずあるように思えます。"
+      ],
+      "use": "初歩的・概念的な解説",
+      "gain": "すごい技術なのに、欲しい人がいない ―罠44：技術と課題の混同",
+      "reason": "概念整理・入門・一般論中心。要点把握を優先し、実証や新規の具体的手法は確認できる場合に精読へ。",
+      "domain": "初歩的・概念的な解説",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "66ccafdb14429f34f5": {
+      "source_signature": "c03389c4",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "5c1d76987e53b47a77": {
+      "source_signature": "bd6d17c0",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "3a7e8ec41a778b8814": {
+      "source_signature": "76dceda0",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "a1270dfdea077d2ac2": {
+      "source_signature": "e13212ec",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "e280cc4d1918ef5db0": {
+      "source_signature": "69c082eb",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "661a7657434c1ef424": {
+      "source_signature": "db085e9b",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "1602217e19b30d2e0c": {
+      "source_signature": "9dede6a9",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "a1b58e797657931473": {
+      "source_signature": "8b85b734",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "ceb4a8ac90948b32fa": {
+      "source_signature": "de6ee67e",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "f9ce2721b64fa298cd": {
+      "source_signature": "4821d108",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "6021ade0b342a2ccd8": {
+      "source_signature": "e932294a",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "37f7e6c12a37c5f221": {
+      "source_signature": "fb8829eb",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "8efb138f33b35f8d75": {
+      "source_signature": "d02a5c92",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "bc64c65ebd3e1660ce": {
+      "source_signature": "e4a0f8b6",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "0baea5f8ecd81b2835": {
+      "source_signature": "67b38ff8",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "376e6b303826a042e7": {
+      "source_signature": "c8c92877",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "613a51f0249a6c0a7f": {
+      "source_signature": "d1ca4f6b",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "初歩的・概念的な解説",
+      "gain": "部分本文・要約",
+      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "5530e66adaf2454ccd": {
+      "source_signature": "ad0836cf",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "MMDLabo株式会社が運営するMMD研究所は2026年12月4日、「個人情報のセキュリティ意識に関しての調査」の結果を発表した。"
+      ],
+      "use": "動向の概要把握",
+      "gain": "「個人情報」提供に最も抵抗があるのは「クレジットカード番号・銀行口座番号」 MMD研究所調査",
+      "reason": "具体的な動向は確認できるが、業務への転用効果の検証は未確認。",
+      "domain": "市場動向",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "ed0b472c81cba7b870": {
+      "source_signature": "7c6ae697",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "日比谷花壇の新会員プログラムが「LINEミニアプリ」を採用した理由 日比谷花壇は、主要サービスの会員基盤を統合する新会員プログラム「Bloom Members」を開始した。"
+      ],
+      "use": "動向の概要把握",
+      "gain": "「日常利用」をつくり出す仕掛けとは？ 日比谷花壇の新会員プログラムが「LINEミニアプリ」を採用した理由",
+      "reason": "具体的な動向は確認できるが、業務への転用効果の検証は未確認。",
+      "domain": "市場動向",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "2bee3defdcd4d2ac7c": {
+      "source_signature": "d4769389",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "2026年12月の消費意欲指数は54.0点。"
+      ],
+      "use": "動向の概要把握",
+      "gain": "ボーナスや年末年始に向け､消費意欲指数は女性が牽引し今年最高値なるも､12月としては調査開始以来3番目の低水準に",
+      "reason": "具体的な動向は確認できるが、業務への転用効果の検証は未確認。",
+      "domain": "市場動向",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "50c6884acaae774e42": {
+      "source_signature": "b188552d",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "Amazon Adsは2026年11月19日、Twitch（ツイッチ）向けの新たな広告フォーマット「ショッパブル広告」と「スキップ可能な広告」を発表した。"
+      ],
+      "use": "動向の概要把握",
+      "gain": "Amazon Ads、Twitch向けの新たな広告フォーマットを発表",
+      "reason": "具体的な動向は確認できるが、業務への転用効果の検証は未確認。",
+      "domain": "市場動向",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "a84dccdbc5f688f784": {
+      "source_signature": "29d2645c",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "税金が「闇バイト」の資金源になる恐れ、総務省が自治体に警鐘 生成AIで巧妙化する広告詐欺、不正が多いほど成果が良く見えるワナ",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "8f1af828433192b1a9": {
+      "source_signature": "6b421321",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "横浜DeNAベイスターズ 1万の「声援」を選手にどう届け、どう活かしたか──「選手本人専用サイト」も内製した施策の裏側",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "670b35f379ae05dbdb": {
+      "source_signature": "79d0a2ab",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "川崎重工が「サーモン養殖」!? “新規事業家“が生まれる大企業は、他と何が違うのか",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "e66c73429601112bc4": {
+      "source_signature": "475996b1",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "【専門家に聞く】個人情報の危機 「データ欲しい」マーケ、「チェックリストで対応」IT部門──ここに潜む大問題",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "d07af119a5b65a33dd": {
+      "source_signature": "3ca64050",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "「データを持たない選択」は広がるのか？ 企業は「マーケティングで本当に必要な情報」をどう見極めるべきか",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "87ae0b3fa2f70a4c96": {
+      "source_signature": "b6410ccb",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "くら寿司、純利益半減 キャンペーン中止で4億5400万円の特別損失、「ちいかわ」コラボの途中終了で販売機会も逸失",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "5fca63b11fd4bfd232": {
+      "source_signature": "033a9b2f",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "なぜ、MIXIは「V字回復」できたのか？ 「mixi」「モンスト」の次に見つけた新たな収益源とは",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "10ffa9f3919df434dc": {
+      "source_signature": "8b90d80c",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "「50代ばかりでIT苦手」の総務が成し遂げた――味の素の研究所が「2500の機器・設備をシール管理」から脱却",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "330dc867cbc15f7c60": {
+      "source_signature": "07e46bb9",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "年会費「5万円超」でも20代会員「2年で3倍」に アメックス・ダイナースの牙城を崩した「金属製クレカ」",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "8fff39f3b64f0bbdcc": {
+      "source_signature": "1bcd0e53",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "きっかけは「問い合わせフォーム」 味の素×置き型社食スタートアップが、半年で事業化できたワケ",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "d947ec01d9b3ce4d73": {
+      "source_signature": "1bb13e3a",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "ツルハ・ウエルシア“大連合”、利益率でマツキヨココカラに勝てない3つの理由",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "7e995387ec864133ca": {
+      "source_signature": "dc849b8d",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "「漫画は広告の未来だ！」週刊少年マガジン編集長・副編集長が語った、続きを読ませ、愛され、文化として残る作品のつくり方",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "fa86e163a2c507ed52": {
+      "source_signature": "21d28ece",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "冷凍炒飯の「450g」を疑う。 味の素、年金広報、文化人類学に共通する「人を見る」技術",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "7dc0a7fe38edb56c43": {
+      "source_signature": "12babc24",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "「DMお送りいたしました」 日清 × セブン-イレブン 企業SNSの掛け合いで新商品が話題に 仕掛けの裏側とは",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "aa05c8e34751641652": {
+      "source_signature": "86ea4234",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "宝HDは「ビール事業の失敗」から何を学んだのか 「積小為大」で新規事業を育て、売上高2000億円を目指す",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "c00c1656d23a385e64": {
+      "source_signature": "c959eca9",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "サービスを止めるな！ 「東京アプリ」開発陣が語る、“後悔しない意思決定“のこだわり",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "584cf9b2661752384c": {
+      "source_signature": "e6c153e2",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "数百ページの調査資料を「数分でパワポ化」 矢野経済が「レポート1400冊をAI化」したワケ",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "a4d2baf79a3d5861b0": {
+      "source_signature": "5594aa12",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "昔からのシステムが“足かせ“に マクロミル「システム刷新」、途中で“方針大転換“もうまくいったワケ",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "6717690d0be86c3046": {
+      "source_signature": "9c87ae40",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "c3d0ebb56ee840e65b": {
+      "source_signature": "b4392696",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "ヴァンテージマネジメントが自社データを分析 BDRのコネクト率は業界により3.4倍の差が",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "da3099d3bd800f839d": {
+      "source_signature": "a67ff1d6",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "売り上げ進捗「内勤に電話で確認」も……奈良の日用品メーカーが「営業DX」を成功させた“工夫“の数々は？",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "1cda9ae7f9c1704c66": {
+      "source_signature": "f67e719d",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "サンリオ「なんとなく市場調査」から抜け出せたワケ リサーチャーは「たった2人」、何を変えた？",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "b3ae73551b4c8c611c": {
+      "source_signature": "34fb9fca",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "月4800件の修理「誰かいける人は？」から脱却 UCCグループのコーヒーマシン「出張修理」を変えたアサイン改革",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "c8ebf3fabd3cdf1934": {
+      "source_signature": "1d308035",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "「ECは探す場所、ライブは信頼を積む場所」TikTok Shop初開催のアワードで受賞者が語ったこと",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "a7d4b6d28fbf989b1e": {
+      "source_signature": "91e2b6c2",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "花王キュレル、過去最高売上見込。グローバル展開を強化し2030年までに海外比率50%へ",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "b21f08de59cf219df1": {
+      "source_signature": "ca52ab3e",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "【営業DX事例】正確な顧客データを守るパナソニックEW、AIロープレで新規開拓を伸ばした日野出",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "eed0e98620f293a299": {
+      "source_signature": "c6fb4f04",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "暑すぎてアイスが売れない？ ロッテ「クーリッシュ」が仕掛けた、社会課題解決とブランド想起の両立",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "63787ae1bf246fea49": {
+      "source_signature": "647086f5",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "ハルメク、2026-2027年のシニアトレンドを発表 「はじめて消費」「夫よりAI」など5つ",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "a785df7cc03612d434": {
+      "source_signature": "88146606",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "ゲート・ワン、ファミマTVのクロスチャネル購買効果を検証 他販売チャネルでもリフトアップ確認",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "8c8c182032e109db50": {
+      "source_signature": "7353b2f2",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "日比谷花壇、店舗・EC・サブスクなどの会員基盤を統合する「Bloom Members」を開始",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "45fda65a09260666fd": {
+      "source_signature": "08c85086",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "エンSX、グロースソイルとパートナー契約 ナーチャリングとインサイドセールスを組み合わせ支援",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "e52143c29c36ab53ab": {
+      "source_signature": "3e358100",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "「神戸」が4ヵ国で検索上位に 訪日関心は地方都市や日本製品へ【アウンコンサルティング調査】",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "d468eb9e8fcf7d2fd6": {
+      "source_signature": "279ff34a",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "SixTONESが黒メガネ姿で見せる新たな一面 眼鏡市場の新CM、購入者にはSixTONESのオリジナルメガネ拭きも",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "51241975dd7d5ed62f": {
+      "source_signature": "1565a973",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "「December ’92」の箱 ティファニーがホリデー広告で描いた、贈った後の時間——長く愛されるブランドの、時間の育て方",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "495bcc34d3053e8c7a": {
+      "source_signature": "f9d54cb7",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "パナソニックコネクト、小林製薬、ユナイテッドアローズが語る「AIファースト企業の戦略」と「データ整備・セキュリティ」 12月9日「AIマーケティングカンファレンス」で議論【参加企業募集中】",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "95e02c4f8aae8960ce": {
+      "source_signature": "c499e7d9",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "翔泳社、協働の質を高めるエニアグラム活用ワークショップを12月12日に開催",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "1a8be1d472d04ad08a": {
+      "source_signature": "b2ed4e87",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "ZOZOTOWN、商品選びを相談できる生成AI機能を提供開始 素材やサイズ、類似商品検索に対応",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "82130d32d25be91207": {
+      "source_signature": "dae79c91",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "メルカリ、AIサービスを\"かたち\"にする場「mercari0」始動 トレカ相場など2種",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "2d6b44c669f267c286": {
+      "source_signature": "95d05e6c",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "ゲート・ワン、ファミマTV広告のクロスチャネル購買効果を検証 他販売チャネルでもリフトアップ",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "cbc5829587d1ed37ff": {
+      "source_signature": "d5448f9c",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "電通デジタルと電通総研、ChatGPT上でGDOのゴルフ場を検索・比較できるアプリを開発",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "d34ca657596a5bbf53": {
+      "source_signature": "2d429aea",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "営業担当者の8割超がテレアポに負担／4割強の管理職が「メンバーの疲弊」を課題視【immedio調査】",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "226c4a337ea66722ac": {
+      "source_signature": "813922fb",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "メルカリ、AIサービスを形にする場「mercari0」を始動 第一弾として「Q」「T」を提供開始",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "c62f3a6ad203ca61ae": {
+      "source_signature": "0732700f",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "博報堂、BtoB企業支援のグループ横断プロジェクト発足 AI時代の企業選択調査も実施",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "8655025e678b08deb4": {
+      "source_signature": "a7db860a",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "「まず集客」は悪手だった。アルビオン榊原氏がEC売上の式から学んだ、お客様の捉え方",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "0225d98fed0a81e6ae": {
+      "source_signature": "f8e0f50f",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "エンタープライズ受注を生む「リレーション構築」戦略 IVRy酒井さんに聞く、ゼロから始める接点作り",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "132ede9a012faab56b": {
+      "source_signature": "201af230",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "「かわいくないキウイ」をどう売ったか。10年で売上2倍を実現したゼスプリのキャラクター戦略",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "8a7c23dece09ea35d3": {
+      "source_signature": "3444b336",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "TVerとSMN、地上波テレビ視聴データを活用する「TV×TVerクロスターゲティング」提供へ",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "c0a6b4424e58ab9c44": {
+      "source_signature": "fdbbcfcb",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "ロブロックスが日本市場に懸ける理由 タカラトミーの成功とクリエイターの台頭から読み解く",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "ac3b9a604433e43e49": {
+      "source_signature": "27a1275e",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "社会課題こそ成長のチャンス 博報堂「PROJECT_Vega」が挑戦するビジネスの新たなスケール",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "b3da5fb3c8658ebff0": {
+      "source_signature": "9b11f8a9",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "「アプリブ Best App Award 2026」結果発表 「Claude」など42のアプリを表彰",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "490fb1070e10be4a58": {
+      "source_signature": "63a72101",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "クリエイティブ 2026/12/03 シニアが輝く「銀のマルシェ」とは？ 電通シニアプレイヤープロジェクトチーム , 小磯 達也 , 小柴 尊昭 , 小橋 元樹 , 石田 沙綾子 シニアプレイヤー [ 1 / 1 ] 6",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "b5228212782ece538c": {
+      "source_signature": "c2810259",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "たった1回のライブ配信で1億円超、大規模なPRに頼らず達成 TikTok Shopで成功する企業の共通点 HIKAKINも「記録を作ってみたい」と意欲",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "2d4a658ae2c03441ae": {
+      "source_signature": "ea0d89b6",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "顧客接点は人、AIは裏側 OWNDAYSが描く「0.5歩先」の接客とAI3カ年計画",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "c43c4596a4faa48a12": {
+      "source_signature": "4bd28696",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "【新CMO連載】ドミノ・ピザ ジャパン新CMO杉本美穂氏が取り組む、激戦市場で勝つための「戦略」と新たなブランド醸成",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "3b49dde0197c4059e6": {
+      "source_signature": "5220bb54",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "才流、研究会を会員制フォーラム「BtoB Forum」に刷新",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "c2e06813f20e3ac859": {
+      "source_signature": "69daaafd",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "データ活用を実らせたNTTドコモビジネスとキヤノンMJに聞く、「現実解」と「あえて捨てたもの」",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "c7f675f069cd32f4c0": {
+      "source_signature": "a0ff75a4",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "PeopleX、AIカスタマーサクセス領域に本格参入 2027年1月に2製品を提供へ",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "b62c5eb3d1993ba560": {
+      "source_signature": "65257339",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "役割の線引きを越えて顧客の業務変革に伴走する マネーフォワードが描くAI時代のカスタマーサクセス",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "2357fcdbce8a14fa37": {
+      "source_signature": "db88b67e",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "CriteoとMico、LINE公式アカウントでインテントを反映したレコメンデーションサービスを発表",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "5ec10960bb6c5c0491": {
+      "source_signature": "d7ce8ce0",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "助けてOpenAI！――年1550時間かかる「図面探し」、AIで楽にしたい 福岡の老舗メーカーが挑んだ現場DX",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "f6219baab4cca2ee86": {
+      "source_signature": "e602da97",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "“沈む巨艦“だった日立、なぜ復活できた？ 東原会長「約3兆円売却し、約3兆円の買収をした」そのウラ側",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "e6acb26fe269b07b9e": {
+      "source_signature": "9cf051cb",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "ロイヤル顧客をどう増やし、休眠顧客をいつ呼び戻す？ツルハHDが実践する顧客理解とCRM",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "1d64198a4cbdf43aaf": {
+      "source_signature": "9bff62a5",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "ECの決済エラー経験者、32.0％が同サイトで購入に至らず 85.3％は既存顧客／DGBT調査",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "7aaffe4d46f5c02ef2": {
+      "source_signature": "204462a3",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "Recustomer、ECの注文時に返品送料無料オプションを選べる「Checkout+」を本格開始",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "a56e962bee990dc009": {
+      "source_signature": "09aefc20",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "インフルエンサーと共創した「味の素 純度100％」の食フェス、本気で取り組むファン育成の手応え",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "b7a9c0a8892132da1f": {
+      "source_signature": "ce22779a",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "イングリウッド、梅原龍二氏が取締役に就任 リテールコンシューマ事業本部を管掌",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "ae92c869a9f930b3f9": {
+      "source_signature": "bd52d12f",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "データ・ワン、カインズとデータアライアンスを開始 購買データ付広告IDがホームセンター業態に拡大",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "bfe5040a00cb383ea7": {
+      "source_signature": "ad7290c4",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "DeNA、ファンクラブ基盤「FAM」展開のNagisaを完全子会社化へ",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "0d2e001e8401bafa08": {
+      "source_signature": "7b7bc0bc",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "「界隈別トレンドランキング2026」を発表！若者に共通する4つの傾向／ウィゴー調査",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "60db0f63bc8f0e24be": {
+      "source_signature": "69c25d5e",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "吉岡里帆の“どんぎつね”が美しすぎる冬の新CM 黒いドレス姿でglobeの名曲「DEPARTURES」に乗せて",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "6a8d39a0882caabd5c": {
+      "source_signature": "baeceab3",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "月1000件の請求書を1人で承認……「気付けば半日経過」 長谷工コーポレーション、経理の属人化をどう解消した？",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "1f8a94add8d6164eed": {
+      "source_signature": "3598e7d6",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "“実務で・社員自らの言葉で語られるブランド”は強くなる。事業把握と言語化に使える「価値創造プロセス」",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "78acc4acde5ab65a2d": {
+      "source_signature": "a8fbb41a",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "オリコム、10月の交通広告出稿ランキング発表 1位は「金麦」でビール関連が上位に",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "b45097a078741c8573": {
+      "source_signature": "89fa778c",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "FREEDIAとSALESCOREが協業、導入済みSFAを営業現場とシステムの両面から診断",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "d33c65ffde01e4cc85": {
+      "source_signature": "5fbe710a",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "インターメスティック、目の知識を学ぶゲーム「Zoff EYE Q」提供 結果をCDP・MAに連携",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "11de94680e8141feb9": {
+      "source_signature": "5d4bc2af",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "中小ECの55.2％が決済トラブルを経験。PayPalに聞く、売上を左右する購入体験の設計",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "324ed1564132d8adf2": {
+      "source_signature": "4df281b9",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "宝塚歌劇団演出家 栗田氏と博報堂プロダクツ 藤田氏に聞く、人を本当に夢中にさせるクリエイティブの本質",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "e5b945b9397279b7f7": {
+      "source_signature": "1f2b395e",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "生成AIがBtoB製品の比較ツールに マーケターの36％が「難しくなった」と回答／メディックス調べ",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "c517314e02346a293a": {
+      "source_signature": "ec478ca8",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "アルペン、関東の物流ネットワークを再編 相模原に基幹拠点を開設し2027年2月から順次稼働",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "d5a5387de808858833": {
+      "source_signature": "ab6440ec",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "W2、企業ステートメントとMVVを刷新 Visionは「Retail Unified OS」",
+      "reason": "本文の収録がなく要約・タイトルのみ。一次情報・記事本文で方法や根拠を確認する必要がある。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "94cf35d8d8c8399c57": {
+      "source_signature": "c54039ba",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "ブランドづくりは「鍾乳洞」と同じ アシックスと大栄環境が語る、短期的な成果では測れない広告の価値",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "b640c38f2f19146eee": {
+      "source_signature": "9628b588",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "日本の「二重価格」に外国人は意外と寛容だった 絶対的な拒否感はわずか5％、日本への再訪意向は2年連続首位",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "a5f3f2821c9e1723fa": {
+      "source_signature": "9694859d",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "本文再取得",
+      "gain": "値上げの理由、「コスト上昇」「市場の変化」「品質向上」……顧客離れを一番抑えたのはどれか？",
+      "reason": "収録された部分本文から主題の実施詳細・比較条件・結論を十分に確認できない。残りの本文を取得後に再判断。",
+      "domain": "要補足",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:13:37.293Z"
+    },
+    "014d1036529cc86858": {
+      "source_signature": "a7fd1237",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "genda note編集部 編集長 齋藤 千明 2025/02/18 スタートアップ , EC , 前回の記事: ITバブルに沸くシリコンバレーで"
+      ],
+      "use": "過去記事",
+      "gain": "キャリアに正解なし。外資系日本法人でV字回復に導いた尾澤恭子氏の「数字で見せる」仕事術",
+      "reason": "2025年掲載の再流入；新情報ではない。",
+      "domain": "過去記事",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "8ff1567a1b9ed8b339": {
+      "source_signature": "b2422b83",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "genda note編集部 編集長 齋藤 千明 2025/02/17 スタートアップ , EC , 米国 , 前回の記事: 「Cook Do」を復"
+      ],
+      "use": "過去記事",
+      "gain": "ITバブルに沸くシリコンバレーで起業、外資企業の日本法人で活躍した尾澤恭子氏の「負けたら明日はない」覚悟と実践知",
+      "reason": "2025年掲載の再流入；新情報ではない。",
+      "domain": "過去記事",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "f3199de3a353ebe41a": {
+      "source_signature": "4edfb36d",
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "FDE導入事例",
+      "gain": "第1回 データはあるのに、誰も全体が見えない――A350の工場にFDEが入る",
+      "reason": "収録本文は連載紹介と概要のみ。FDEの行動・結果を確認できない。",
+      "domain": "FDE導入事例",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "fe26bf062d9bde4ede": {
+      "source_signature": "3cb702ed",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "発信を行う組織です。今回は、DDDが実施している「心が動く消費調査」（調査概要は こちら ）を分析。調査結果から得られたインサイトやファインディン"
+      ],
+      "use": "消費者インサイト",
+      "gain": "マーケティング 2026/12/09 Z世代女子のモノづくり、キーワードは「クラフト瞑想」！？ 小野 江理子 DENTSU DESIRE DESIGNが考える、「欲望理論」からのマーケティング再構築 [ 41 / 41 ",
+      "reason": "趣味の特定セグメント調査。要点把握を優先する。",
+      "domain": "消費者インサイト",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "fcb867e81666edaaca": {
+      "source_signature": "7f046402",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "中に、世界のShopify事業者の売上高（※）が前年同期比24％増の181億米ドルに達したことを発表した。 ※2026年のBFCMにおけるShopifyの売上デ"
+      ],
+      "use": "EC市場動向",
+      "gain": "ブラックフライデー・サイバーマンデー期間中の世界売上高は前年比24％増 Shopify調査",
+      "reason": "世界のShopify GMVであり日本市場全体の成長率ではない。",
+      "domain": "EC市場動向",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "66af7d9e948ed7b4ec": {
+      "source_signature": "b53e2816",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "026年10月19日～10月20日 ▷調査対象：全国の20～30代の働く女性500名 ▷調査方法：インターネット調査 ▷調査会社：株式会社ネオマーケティング ◆参"
+      ],
+      "use": "消費者調査",
+      "gain": "働く女性の約6割が「値段が高くても社会貢献している企業の商品」を選択 Qoo10調査",
+      "reason": "特定セグメントの自己申告意向。より大規模な行動・意向比較を優先。",
+      "domain": "消費者調査",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "47f74b09c5026c0d7d": {
+      "source_signature": "cc3318bd",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "い強みもあるのです。今回の「ネッ担まとめ」では、京都の町中華「マルシン飯店」の取り組みから、商売を続けていく上で大切なことを考えます。 お客さまとの関係も、新しい事"
+      ],
+      "use": "CRM",
+      "gain": "20年間毎日メルマガを配信した町中華「マルシン飯店」。マーケティングは「続けること」が武器になる！【ネッ担まとめ】",
+      "reason": "ニュースまとめ。長期メルマガの事例は参考だが新たな比較検証は未確認。",
+      "domain": "CRM",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "59e4a2785227481d76": {
+      "source_signature": "32b6e45b",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "して、大広・読売広告社・オプトの3社を中心とする新事業体の組成に向けた検討を開始したと発表した。 筆者は1981年に現在のADK（当時は旭通信社）に入社し、2"
+      ],
+      "use": "組織再編",
+      "gain": "博報堂DYHD傘下3社の統合 その意味合いを内部者視点を交えて考える【多摩美術大学 名誉教授 佐藤達郎】",
+      "reason": "広告会社の統合検討と歴史的考察が中心。",
+      "domain": "組織再編",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "c6fcfef41bd5dfe572": {
+      "source_signature": "f0f69154",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "、普段どの程度ネット通販を利用しているかを質問。月1回以上、利用している人は67.01%となった。 過去1年以内にネット通販で購入したことがある商品ジャンルを複数回答"
+      ],
+      "use": "EC市場動向",
+      "gain": "EC利用者の半数以上「不安またはトラブル」感じた経験 JEL調査",
+      "reason": "一般的な利用実態の調査。対象業務に特化した根拠は限定的。",
+      "domain": "EC市場動向",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "7d4fcde376b6294a39": {
+      "source_signature": "c33bb708",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "サービスへの不正アクセスで、過去の利用店舗を含む7858店舗の顧客情報が漏えいの対象となった事案もあり、「自社サイトを守っていれば大丈夫」とは言い切れない状況です"
+      ],
+      "use": "EC安全",
+      "gain": "相次ぐ情報漏えいは他人事ではない。EC事業者のセキュリティは「守る」から「守っていると説明できる」状態をつくるへ",
+      "reason": "セキュリティ事故の実務解説。業務学習の主軸とは区別。",
+      "domain": "EC安全",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "0cb11af9b2cbf50ab9": {
+      "source_signature": "460b76e5",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "す。「減っているのはどの訪問なのか」、そして、「その訪問は売上と利益につながっていたのか」、です。 訪問数は、多くのマーケティング組織が目標にしてきた中間指標です。中"
+      ],
+      "use": "検索流入と売上",
+      "gain": "AIO - ウェブでの潜在顧客・新規顧客獲得へのAIの影響と対策",
+      "reason": "中間指標と売上を区別する問いは有効だが収録本文に4対策の詳細がない。",
+      "domain": "検索流入と売上",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "ceb4e93c32f9c454d0": {
+      "source_signature": "9497e724",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "イトやSNSを活用した情報発信に力を入れている。2025年度の発行部数は17万5000部。受験生との重要な接点のひとつだった紙の大学案内を廃止するという大胆な決断を下"
+      ],
+      "use": "メディア戦略",
+      "gain": "まさかの近畿大学がTikTokで受賞 「スマホの世界だけに生きることにいたしました」 17万5000部の大学案内を廃止した大胆な広報戦略",
+      "reason": "紙からデジタルへの転換は参考。受験者獲得の実績検証は未確認。",
+      "domain": "メディア戦略",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "924ea5fdd7eb7de7e3": {
+      "source_signature": "a4a46aa3",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ナノベーション / アジェンダノート 編集部 2025/01/28 マーケティング戦略 , 前回の記事: 「JO1」「INI」などZ世代に人気の"
+      ],
+      "use": "過去記事",
+      "gain": "「ME:I」ら輩出のLAPONE崔信化社長の反対に負けない信念と『LAPOSTA』に込めた狙い",
+      "reason": "2025年の掲載記事で、新規性は低い。",
+      "domain": "過去記事",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "dee604b630ef2b3820": {
+      "source_signature": "3673c56b",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "上がった。 視聴者が自ら作品の話題を広げていく。口コミの仕組み自体は昔から変わらない。ただ、その広がる速度や範囲、参加の仕方が大きく変わった。 そんなテレビドラマ"
+      ],
+      "use": "コンテンツマーケティング",
+      "gain": "『VIVANT』はなぜこんなに話題になるのか？ 放送時間の外へと広がるドラマの世界",
+      "reason": "作品の話題化の仕組みを解説。業務への転用には追加検証が必要。",
+      "domain": "コンテンツマーケティング",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "48f1bfaf2b4ed7fb79": {
+      "source_signature": "98be84aa",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "年、日本で世代を超えて親しまれてきたトミカだが、売上高の90％以上を日本を含む東アジア地域が占めている。2026年には英国とオーストラリアで本格展開を開始するなど、新たな市場の開拓"
+      ],
+      "use": "海外展開",
+      "gain": "日本ではおなじみの「トミカ」、実は売上の9割以上が東アジア 43年ぶりにロゴ刷新、英国・豪州で本格展開",
+      "reason": "主題は玩具の海外展開・新ロゴ発表。",
+      "domain": "海外展開",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "0264f7b768488ff751": {
+      "source_signature": "f6546a7c",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "セールイベント「楽天スーパーSALE」において、合計約500本のライブ配信企画「楽天スーパーSALE ライブスペシャル」を実施することを発表した。"
+      ],
+      "use": "楽天動向",
+      "gain": "楽天、2026年12月4日スタートの「楽天スーパーSALE」にて約500本のライブ配信企画を実施",
+      "reason": "実施予定本数は具体的だが成果未計測、同一企画の重複情報。",
+      "domain": "楽天動向",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "00e630d3b9cfc7e651": {
+      "source_signature": "40b65da6",
+      "verdict": "skip",
+      "confidence": "medium",
+      "evidence": [
+        "（コッタ）」において、10月31日時点で集計した約4カ月間の越境EC実績・購買データを公開した。 ※集計期間：2026年6月24日～10月31日"
+      ],
+      "use": "越境EC",
+      "gain": "cotta、越境EC参入から約4カ月の結果を公開 13カ国・地域から購入",
+      "reason": "主題がリユース・越境EC・シニア・新会社開業等の対象外テーマに該当。業務上の精読対象から除外。",
+      "domain": "越境EC",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "787def17d741664f20": {
+      "source_signature": "b2944f57",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "読み取れます。 ●来年の｢世の中の景気｣予想は､｢悪くなる｣が42.2%と､前回(45.2%)と比べて-3.0ptと減少したものの依然として高水準で推"
+      ],
+      "use": "消費者の景況感と支出配分",
+      "gain": "“2027年 生活気分”・来年の景気予想｢悪くなる｣は42.2%で､依然として高水準で推移・｢来年お金をかけたい｣が｢今年お金をか…",
+      "reason": "毎年の比較設計と支出意向の変化をGTM需要仮説に活用。",
+      "domain": "消費者の景況感と支出配分",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "40840c2b8d79c789d9": {
+      "source_signature": "33938722",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "いて、マーケターが本当に磨くべき力とは何なのか。2冊の書籍を軸に、これからのマーケティングと人材育成のあり方を語り合いました。 The pos"
+      ],
+      "use": "小売とブランド",
+      "gain": "メガヒットなき時代、マーケターは「人間の感情」と「小売の論理」にどう向き合うべきか？",
+      "reason": "対談形式の概念整理。具体的な実証結果とは区別。",
+      "domain": "小売とブランド",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "14001445a61b5eb614": {
+      "source_signature": "2a577623",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "連動。掲載後には新聞社に紙面の購入希望が相次ぎ、Xでは25億インプレッションを超える反響がありました（贈賞式のレポートは こちら ）。 95点ものクリエイティブは、ど"
+      ],
+      "use": "地域別広告のクリエイティブ設計",
+      "gain": "広告 2026/12/02 47の地方紙と描いた「旅の一枚」。新聞広告大賞「FGO」「OVER THE SAME SKY」の舞台裏 多々良 タツキ , 齋藤 陽平 , 山下 高範 地方紙から、社会を変える。 [ 1 / ",
+      "reason": "47紙で地域別ビジュアル、交通広告・SNS連動と反響の報告。売上効果は未確認。",
+      "domain": "地域別広告のクリエイティブ設計",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "9a7325930bb472d169": {
+      "source_signature": "1a8eeebb",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "2027年1～4月の値上げ予定品目数は、現時点で4144品目に上る。 The post なぜ消費減税前に食品の値上げが集中するのか 早くも414"
+      ],
+      "use": "値上げ・物価動向",
+      "gain": "なぜ消費減税前に食品の値上げが集中するのか 早くも4144品目、背景に消費者心理と小売店の事情",
+      "reason": "食品業界のマクロ価格改定予測。3Cへの直接適用には注意。",
+      "domain": "値上げ・物価動向",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.330Z"
+    },
+    "271955f8f6642fd563": {
+      "source_signature": "349c1ab6",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "間帯で24.7％（2025年調査は21.6％）、ゴールデン帯（19時～22時）で32.0％（同31.0％）となり、いずれも前年を上回った。 The post 「字幕付き"
+      ],
+      "use": "テレビ広告実態",
+      "gain": "「字幕付きテレビCM」放送割合はゴールデン帯で32.0％、2022年から全時間帯で放送可能に",
+      "reason": "字幕CMの普及率は参考。広告効果測定と区別。",
+      "domain": "テレビ広告実態",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.331Z"
+    },
+    "906a2368d2572b9ea6": {
+      "source_signature": "f37b2fe1",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "氏にインタビュー。身近な業務での使い始め方から、組織への定着を支えるルールと体制、効率化の成果を顧客への価値につなげる考え方まで聞いた。"
+      ],
+      "use": "EC業務AI",
+      "gain": "AIで効率化した先に、顧客に何を届けるか。ecbeing斉藤氏に聞く、現場定着の鍵と「生み出した時間」で磨くもの",
+      "reason": "ベンダーの定性的なインタビュー。効果の測定結果が確認できない。",
+      "domain": "EC業務AI",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.331Z"
+    },
+    "bf29c587f87ca248cd": {
+      "source_signature": "75ba5304",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "lox（ロブロックス）」。日本市場でも過去1年でデイリーアクティブユーザー（DAU）が131%増、利用時間が140%増と急成長を遂げている。 The post 「ゲームの会社"
+      ],
+      "use": "日本市場のプラットフォーム動向",
+      "gain": "「ゲームの会社」から「世界をつなぐ体験のOS」へ。Roblox CDOに聞く、AIが拓く制作の民主化とブランド・IP共創の最前線",
+      "reason": "プラットフォーム成長の数値は参考だが担当カテゴリとは離れる。",
+      "domain": "日本市場のプラットフォーム動向",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.331Z"
+    },
+    "4e223a776e0cc8b7e3": {
+      "source_signature": "3ec6c2d3",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "きく超える予報の解像度に挑んだ「非連続な発想」、壮大な夢を数字に落とし込みながら一歩ずつ近づいていく姿勢について語り合った。 「使命感」と「遊び心」の共存 ウ"
+      ],
+      "use": "経営対談",
+      "gain": "「遊び心」と「データ」が切り拓くイノベーションとは？ Amazonジャスパー社長とウェザーニューズ石橋社長が対談",
+      "reason": "経営者の考え方を把握する内容。検証と区別。",
+      "domain": "経営対談",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.331Z"
+    },
+    "353a12d8d7c69e8f87": {
+      "source_signature": "429178b7",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "2025-26」のスポンサーを務めており、電通はMリーグで放送されるCM施策を担当しています。 制作の中心となったのは、クリエイティブディレクター兼コピーライタ"
+      ],
+      "use": "特定ファン向け広告",
+      "gain": "マーケティング 2026/11/30 【ソニー損保のMリーグ施策】「ファンだけに伝わるもの」が熱狂を生む 竹田 芳幸 , 月刊CX編集部 月刊CX [ 41 / 41 ] 1 0",
+      "reason": "ファンに合わせた企画の事例。売上への転用検証がない。",
+      "domain": "特定ファン向け広告",
+      "review_version": 41,
+      "two_pass": true,
+      "reviewed_at": "2026-12-12T07:14:21.331Z"
     }
   }
 }
