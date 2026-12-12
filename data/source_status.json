@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:59:01.344886+00:00",
+  "generated_at": "2026-12-12T03:19:06.726401+00:00",
   "expected_sources": 15,
   "successful_sources": 15,
   "failed_sources": [],
@@ -28,7 +28,7 @@
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 175,
+      "coverage_cached_count": 174,
       "coverage_errors": []
     },
     {
@@ -139,12 +139,13 @@
       "coverage_status": "enhanced",
       "coverage_methods": [
         "feed_cache",
-        "new_article_listing",
-        "serialization_listing",
-        "conference_listing"
+        "new_article_listing"
       ],
       "coverage_cached_count": 55,
-      "coverage_errors": []
+      "coverage_errors": [
+        "serialization_listing: HTTPSConnectionPool(host='agenda-note.com', port=443): Read timed out. (read timeout=25)",
+        "conference_listing: HTTPSConnectionPool(host='agenda-note.com', port=443): Read timed out. (read timeout=25)"
+      ]
     },
     {
       "name": "wisdom-evolution.com",
@@ -191,7 +192,7 @@
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 287,
+      "coverage_cached_count": 286,
       "coverage_errors": []
     }
   ],
@@ -226,7 +227,7 @@
     "cold_count": 1733
   },
   "coverage_audit": {
-    "generated_at": "2026-12-12T02:57:46.574452+00:00",
+    "generated_at": "2026-12-12T03:17:23.366055+00:00",
     "retention_days": 45,
     "tracking_start": "2026-08-10",
     "enhanced_count": 2,
