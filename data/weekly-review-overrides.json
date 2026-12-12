@@ -11,9 +11,444 @@
       "gain": "費目別価格転嫁率から人件費・物流費が原材料より転嫁しにくい差を定量化",
       "reason": "調査時点・費目別実測値・倒産定義を確認。定量的比較をEC収益管理の仮説に使える。",
       "domain": "EC収益管理"
+    },
+    "25528e17355214741d": {
+      "source_signature": "41e0220c",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "2019年度の40.4％から43.9ポイント上昇し、2倍以上となった。"
+      ],
+      "use": "团队管理",
+      "gain": "七年员工敬业度变化",
+      "reason": "企业自报；可评估组织管理变化，不断言因果",
+      "domain": "团队管理"
+    },
+    "e5bbe3c03767d4a1cf": {
+      "source_signature": "8dd34720",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "ア ポスト はてブ Bluesky Googleのお気に入りに追加 インテージが発表した「2026年、売れたものランキング」によると、1位は推し活ブームを背景に販売金額を伸ばした「玩具メーカー菓子」だった。"
+      ],
+      "use": "商品需求验证",
+      "gain": "实际商品类销售相对上年增长与下滑差异",
+      "reason": "真实品类销售数据，而非单纯趋势预测",
+      "domain": "消费者研究"
+    },
+    "92c7cd95d5eda8bbc5": {
+      "source_signature": "451bb663",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "2024年の母の日には、当日の流通額が前年比約160%となり、1日の流通額と利用者数がサービス […] The post LINEギフトの母の日"
+      ],
+      "use": "季节营销计划",
+      "gain": "母亲节历年交易和活动时间、商品准备对照",
+      "reason": "平台案例有数据，不能等同通用因果",
+      "domain": "EC运营"
+    },
+    "ab3b5824814ab4218d": {
+      "source_signature": "02e51d32",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "●GOLD賞【家庭プロジェクターの完成形。"
+      ],
+      "use": "消费电子GTM",
+      "gain": "新产品众筹实际规模及AI家电需求",
+      "reason": "众筹表现不是一般市场销量，仍可作新品线索",
+      "domain": "品牌与GTM"
+    },
+    "89e6cc1ac67f703ece": {
+      "source_signature": "8ca1074f",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "調査対象の35.3％が「よく知っている大手サイトで買うようにした」と回答。"
+      ],
+      "use": "自营EC信任与CVR",
+      "gain": "消费者改变购物渠道的比例与信任条件",
+      "reason": "同一Repro调查选较具策略信息的一篇",
+      "domain": "EC运营"
+    },
+    "6c25b6842f3fb49f78": {
+      "source_signature": "f4e768f7",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "26年調査では、デジタル化によって「マイナーな商品を買うことが増えた」人が18.5％なのに対し、むしろ「メジャーな商品を買うことが増えた」という人が20.4％と上回りました。"
+      ],
+      "use": "消费者研究",
+      "gain": "实际数字化背景下主流商品消费与复购的对照",
+      "reason": "长期调查提供反直觉的消费者行为证据",
+      "domain": "消费者研究"
+    },
+    "df72c0f6e09dc35d0d": {
+      "source_signature": "8528185f",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "3ブランドの事例から見えてくるのは、オーガニックや歴史といった特定の要素の有無そのものよりも、「抽象的なこだわりを、購入者が自分の買い物として判断できる情報へ変換している流れ」です。"
+      ],
+      "use": "商品页面设计",
+      "gain": "认证与品牌叙事转译成可比较购买信息的具体框架",
+      "reason": "案例比较而非测试结果，适合页面审查",
+      "domain": "品牌与GTM"
+    },
+    "04c852010e28d11e32": {
+      "source_signature": "af8dfb87",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "次いで「2〜4名」が23.0%と、4名以下で運営するショップが99.0%を占めた。"
+      ],
+      "use": "AI业务流程",
+      "gain": "666家BASE店铺组织规模和AI任务分配",
+      "reason": "特定平台小商家样本；应用于流程假设",
+      "domain": "AI业务流程"
+    },
+    "9448ed0eda026fbea7": {
+      "source_signature": "1b965d11",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "また、企業の協賛や番組提供によるブランドリフトの効果を調べると、協賛・番組提供を知っている人による企業認知は87.2%と、知らない人の59.9%に比べて30ポイント近く高くなった。"
+      ],
+      "use": "赞助媒介选择",
+      "gain": "观赛媒介及赞助认知关联的样本对照",
+      "reason": "自报观察数据，不宣称品牌提升因果",
+      "domain": "广告与CRM"
+    },
+    "f1573f16fd3ebd565f": {
+      "source_signature": "533dabd2",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "この結果は、異なる接点での行動をつなぐだけでなく、状況を把握した上での適切なコミュニケーションを通じて、顧客の次の行動を後押しできる可能性を示しています。"
+      ],
+      "use": "营销归因",
+      "gain": "ATM到门店购买连接的概念验证及可追踪方法",
+      "reason": "PoC验证可连接，不声称长期效果已验证",
+      "domain": "广告与CRM"
+    },
+    "83ca26a56531cbd415": {
+      "source_signature": "7989f48e",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "今後、特にAI技術の進化や搭載が望まれるジャンルでは「生活快適・防犯家電（45.2%）」、「掃除・洗濯・家事サポート家電（38.6%）」、「キッチン・調理家電（36.8%）」といった日常の生活・家事直結分野が上位を占めた。"
+      ],
+      "use": "家电产品定位",
+      "gain": "AI家电支持者细分需求、334人调查",
+      "reason": "Makuake高消费样本不代表整体市场",
+      "domain": "品牌与GTM"
+    },
+    "d53c42c4528e1edb7c": {
+      "source_signature": "8f58f0d9",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "AI利用者全体でも、1時間当たりの問い合わせ解決件数は平均約15％増え、経験の浅い担当者やスキルの低い担当者ほど効果が大きかった。"
+      ],
+      "use": "AI人效及培训",
+      "gain": "已有5000人客服场景研究，平均解决件数与经验差异",
+      "reason": "作者援引研究，非独立复现；可作实施假设",
+      "domain": "AI业务流程"
+    },
+    "1fc936adeaacacf89f": {
+      "source_signature": "eba08810",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "目次 1. 「超PayPay祭」の一環として開催 2. 最大21％の「PayPayポイント」を還元 3. 「あなただけのAIおトクスケジュール」も実施 EC運営のパートナー企業を紹介"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "促销返点不是业务效果",
+      "domain": "行业信息"
+    },
+    "6ebc6d676b01fd2cb4": {
+      "source_signature": "953a8f38",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ユーグレナは11月28日、子育て世代の個人投資家とその子どもを対象としたIRセミナー「親子で体験し、暮らしから企業を知るIR」を開催した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "企业IR活动，无营销增量证据",
+      "domain": "行业信息"
+    },
+    "f0262dce749d6ea1b1": {
+      "source_signature": "09002960",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ミスミ、ECサイト内にオウンドメディア「MISUMIX」を開設――約3000件の技術情報と活用事例を集約 ミスミグループ本社は、ECサイト内にオウンドメディア「MISUMIX」を開設した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "产品内容库新开设，尚无实际成效比较",
+      "domain": "行业信息"
+    },
+    "e8b3db29be32014e37": {
+      "source_signature": "8e1cf227",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "また、EC事業者向けには、AI上での商品情報の見え方を診断・改善する「ureteku AI（うれてくエーアイ）」の提供も開始する。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "新品发布，尚未交付独立比较结果",
+      "domain": "行业信息"
+    },
+    "b71238e87b953e0eba": {
+      "source_signature": "ba310bc0",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "購買額が9月比115倍に急増――小売の客単価も29%上昇した2026年BFCMの実態【Stripe調査】 Stripeの分析によると、BFCM期間中のAIエージェント経由の購買額は9月1日比で115倍に急増した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "节日峰值对单日基线,无基数或可比同季对照；摘要足够",
+      "domain": "行业信息"
+    },
+    "26805e37ce4dd7e55f": {
+      "source_signature": "0f12e323",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "12月14日正午にクーポンの配布開始や「超目玉商品」の事前公開を予定。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "促销档期预告，非实绩",
+      "domain": "行业信息"
+    },
+    "b52104aaca129c667d": {
+      "source_signature": "41805485",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "「10月導入の会員ランク制度」と大型セールが連動 「darkangel」では冬物アイテムを最大60％割引、「モダンデコ」では大型家具などを最大50％割引で販売する。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "折扣活动通知不是转化效果",
+      "domain": "行业信息"
+    },
+    "fd9fe20ecaf8cdd869": {
+      "source_signature": "c658286e",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "furukawa 2026年12月8日 シェア ポスト はてブ Bluesky Googleのお気に入りに追加 ジャパネットホールディングスは12月1日、自社ブランドの開発を担う新会社「株式会社J PRIDE」を設立したと発表した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "新公司成立",
+      "domain": "行业信息"
+    },
+    "298b68d62faddaa2e7": {
+      "source_signature": "cda48734",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "/ アジェンダノート 編集部 2026/12/08 生成AI , 性別・年代ごとに「抵抗感」や「期待する役割」に違い 電通は9月、全国の50～79歳の男女3600人を対象とした「シニア・プレシニア層の商品・サービス購買行動調査」の結果を発表した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "目标群体为老年人",
+      "domain": "行业信息"
+    },
+    "c01c9135254eb9f600": {
+      "source_signature": "044ac68e",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "そのうち約3割が「レンタルなら使いたい」 ラクサス・テクノロジーズが実施した「ブランドバッグとの付き合い方に関する調査」によると、中古ブランドバッグの購入に抵抗がある人の約3割が「レンタルなら使いたい」と回答した matsumura 2026年"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "二手主题",
+      "domain": "行业信息"
+    },
+    "220bebe90900f6d404": {
+      "source_signature": "1383aa8c",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "全回答者1200人の35.3％が「よく知っている大手サイトで買うようにした」と回答した。"
+      ],
+      "use": "消费者信任",
+      "gain": "同一Repro调查已选择更详细报道",
+      "reason": "重复研究，保留原文检索",
+      "domain": "EC运营"
+    },
+    "7fdedccf415065eb18": {
+      "source_signature": "26b4953c",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "リテールメディアやSNS広告などが成長をけん引し、広告費全体に占めるデジタル広告の構成比は初めて70％を超えると予測した。"
+      ],
+      "use": "市场预测摘要",
+      "gain": "2027年广告支出预测，不是观测实绩",
+      "reason": "2027年广告支出预测，不是观测实绩",
+      "domain": "商业分析"
+    },
+    "29cd47cafe4948b5f9": {
+      "source_signature": "37cc66b4",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "アシックスの米国法人は自律飛行型ドローンを導入し、物流センターでの所在不明在庫の回収スピードを約60％迅速化しました。"
+      ],
+      "use": "库存准确性及履约",
+      "gain": "物流无人机定位异常库存回收速度改善；美国案例，非日本直接基准。",
+      "reason": "物流无人机定位异常库存回收速度改善；美国案例，非日本直接基准。",
+      "domain": "商业分析"
+    },
+    "71cfa04b9f2cde6b4b": {
+      "source_signature": "d21dd5da",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "鳥栖 剛 [執筆] 7:30 千趣会は、自社開発した「AIを活用したお客様の潜在ニーズに寄り添う共創型商品開発プラットフォーム」が、Google Cloud主催の「第6回 AIエージェント事例アワード」でファイナリスト（ベスト8）に選出されたと発表した。"
+      ],
+      "use": "AI商品开发",
+      "gain": "奖项提名不代表已经验证效果；方法作为待确认线索。",
+      "reason": "奖项提名不代表已经验证效果；方法作为待确认线索。",
+      "domain": "商业分析"
+    },
+    "e9bf480c5b732ae37d": {
+      "source_signature": "b92115e0",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "「時間を空けて同サイトで再購入」（37.4%）、「別の決済手段に変更して同サイトで購入」（29.0%）と、計66.4%が同サイトで購入を完了していた。"
+      ],
+      "use": "支付失败",
+      "gain": "同一DGBT研究选择另一篇更完整报道，避免重复。",
+      "reason": "同一DGBT研究选择另一篇更完整报道，避免重复。",
+      "domain": "商业分析"
+    },
+    "0de5d1bdb81cbb4d07": {
+      "source_signature": "b0ad0581",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "長年磨いてきた検索エンジンと商品データに生成AIを組み合わせ、用途や条件の自然文入力から商品探索、過去購入品の再検索、必要資材の一括提案までを支援する。"
+      ],
+      "use": "B2B EC搜索",
+      "gain": "自然语言搜寻商品、历史购买及一揽子提案，已部署方式；效果需另验证。",
+      "reason": "自然语言搜寻商品、历史购买及一揽子提案，已部署方式；效果需另验证。",
+      "domain": "商业分析"
+    },
+    "b006146a4c1480a1db": {
+      "source_signature": "a351e28d",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "広告や商品ページなど、個々の施策を改善しているのに、思ったほど成果につながらないケースもあります。"
+      ],
+      "use": "EC整体诊断",
+      "gain": "一般性方法论，与熟悉的漏斗/整体优化重叠。",
+      "reason": "一般性方法论，与熟悉的漏斗/整体优化重叠。",
+      "domain": "商业分析"
+    },
+    "c3901dd5d5407c7c55": {
+      "source_signature": "084b48a4",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "◆調査対象：110社（商品） ※標準的な三段重、または3～4人前サイズの税込価格を基準 ◆出典： 2027年正月シーズン「おせち料理」価格調査（株式会社帝国データバンク） 2027年正月のおせち料理の平均価格は2万9296円となり、前年からの上昇率は+0.7％にとどまった。"
+      ],
+      "use": "行业价格",
+      "gain": "季节食品价格，工作关联弱，摘要即可。",
+      "reason": "季节食品价格，工作关联弱，摘要即可。",
+      "domain": "商业分析"
+    },
+    "e0eb2ba7c6934294a7": {
+      "source_signature": "0289a859",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "あわせて、次世代インフラ構想「Retail Unified OS（RUOS／ルオス）」を打ち出し、具体的な取り組みとなるAIペルソナツール「Persona Lab」も発表した。"
+      ],
+      "use": "行业方案动态",
+      "gain": "新产品及架构设想发布，未验证实际绩效。",
+      "reason": "新产品及架构设想发布，未验证实际绩效。",
+      "domain": "商业分析"
+    },
+    "a3988693ae1ebec5d8": {
+      "source_signature": "0cde10a8",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ECや購買管理システムを利用する中で、記憶に残る良い顧客体験（CX）を得たユーザーはわずか9.8％──。"
+      ],
+      "use": "客户体验",
+      "gain": "同一カウネット研究，选择较完整版本。",
+      "reason": "同一カウネット研究，选择较完整版本。",
+      "domain": "商业分析"
+    },
+    "89f490dd8b66dc9ddc": {
+      "source_signature": "9b06a264",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "DeNAは、ファンクラブプラットフォーム「FAM」を展開するNagisaの全株式を取得し、完全子会社化に向けた株式等譲渡契約を締結すると発表した。"
+      ],
+      "use": "企业并购",
+      "gain": "股权收购及未来渠道计划，非实测营销方法。",
+      "reason": "股权收购及未来渠道计划，非实测营销方法。",
+      "domain": "商业分析"
+    },
+    "dcc62635a49a56481e": {
+      "source_signature": "22836b16",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "その結果、AI相談経験者の使い方は「条件指定型」33.1％、「検索型」31.5％が中心となった。"
+      ],
+      "use": "AI购物路径",
+      "gain": "オンワード调查已收录另一篇较完整报道。",
+      "reason": "オンワード调查已收录另一篇较完整报道。",
+      "domain": "商业分析"
+    },
+    "2c62e4f8cf92142d22": {
+      "source_signature": "ad3a1623",
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "施策ごとに見込めるトラフィック、購入件数、売り上げを積み上げるには、各施策について、ある程度の見立てを持っていなければなりません。"
+      ],
+      "use": "GTM与EC经营框架",
+      "gain": "各渠道流量到订单营收的指标拆解，作为实务方法而非实证。",
+      "reason": "各渠道流量到订单营收的指标拆解，作为实务方法而非实证。",
+      "domain": "商业分析"
+    },
+    "cdaf02595a3298e96b": {
+      "source_signature": "19ce7fff",
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "こうした課題への対策として、Amazonでは2026年7月から、セラーセントラルのすべてのアカウントで「パスキー認証」を利用できるようになりました。"
+      ],
+      "use": "账号安全",
+      "gain": "设置操作说明，摘要存档，不占业务精读优先级。",
+      "reason": "设置操作说明，摘要存档，不占业务精读优先级。",
+      "domain": "商业分析"
     }
   },
-  "pattern_checks": [],
+  "pattern_checks": [
+    "Publisher related-story and ranking/footer text must not count as evidence for the current article.",
+    "Coupon percentages and future promotion dates do not establish realized sales or conversion impact."
+  ],
   "checked": {
     "c6f4ef4d55babe42df": {
       "source_signature": "8d9f9b74",
@@ -126,6 +561,2039 @@
       "reason": "調査時点・費目別実測値・倒産定義を確認。定量的比較をEC収益管理の仮説に使える。",
       "domain": "EC収益管理",
       "reviewed_at": "2026-12-12T06:31:08.302Z"
+    },
+    "f21bf5ed796de752e7": {
+      "source_signature": "fc16163c",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "一番お金をかけたいのは「旅行」と「貯金」 「ふだんの食事」にお金をかけたい割合は、「今年お金をかけた」を9.3ポイント下回った。"
+      ],
+      "use": "消费需求预测",
+      "gain": "消费支出意向与今年实绩意向差异、3900人调查",
+      "reason": "消费意向对比，不当作实际销量",
+      "domain": "消费者研究",
+      "reviewed_at": "2026-12-12T06:39:22.260Z"
+    },
+    "b472b9c4ca4dd93cf4": {
+      "source_signature": "d3b60f84",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "AIが賢くなるほど、人は「人間らしさ」を求める？ 電通が予測する2027年のトレンド「人間 2.0」とは 「11の欲望」では、「無理のない自由への欲望」が前回比58ポイント増、「心身平常運転の欲望」が49ポイント増だった。"
+      ],
+      "use": "品牌需求假设",
+      "gain": "不同欲望指数环比变化",
+      "reason": "趋势预测而非销售结果，保留量化调查",
+      "domain": "消费者研究",
+      "reviewed_at": "2026-12-12T06:39:22.260Z"
+    },
+    "25528e17355214741d": {
+      "source_signature": "41e0220c",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "2019年度の40.4％から43.9ポイント上昇し、2倍以上となった。"
+      ],
+      "use": "团队管理",
+      "gain": "七年员工敬业度变化",
+      "reason": "企业自报；可评估组织管理变化，不断言因果",
+      "domain": "团队管理",
+      "reviewed_at": "2026-12-12T06:39:22.260Z"
+    },
+    "b6078cd836f5726a7b": {
+      "source_signature": "242b6f22",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "国内では月間7500万人以上のログインユーザーがYouTube上でショッピング関連の検索を行い、ショッピング関連動画の視聴時間は前年比50%以上伸びている。"
+      ],
+      "use": "YouTube渠道规划",
+      "gain": "日本购物相关搜索规模与内容消费变化",
+      "reason": "平台方发布及实践案例，区分自报口径",
+      "domain": "广告与GTM",
+      "reviewed_at": "2026-12-12T06:39:22.260Z"
+    },
+    "7ef1c02ba90e37051c": {
+      "source_signature": "e72ce359",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "SNSで見た商品を購入しようとしたことがない」と回答した人を除く、SNSで見た商品を購入しようとしたことがある消費者の回答をみると、「やや不安を感じる」が47.4%で最多だった。"
+      ],
+      "use": "社媒到电商转化",
+      "gain": "官方销售链接的辨识障碍",
+      "reason": "实际受访者的顾虑和确认行为可用于信任设计",
+      "domain": "消费者研究",
+      "reviewed_at": "2026-12-12T06:39:22.260Z"
+    },
+    "e5bbe3c03767d4a1cf": {
+      "source_signature": "8dd34720",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "ア ポスト はてブ Bluesky Googleのお気に入りに追加 インテージが発表した「2026年、売れたものランキング」によると、1位は推し活ブームを背景に販売金額を伸ばした「玩具メーカー菓子」だった。"
+      ],
+      "use": "商品需求验证",
+      "gain": "实际商品类销售相对上年增长与下滑差异",
+      "reason": "真实品类销售数据，而非单纯趋势预测",
+      "domain": "消费者研究",
+      "reviewed_at": "2026-12-12T06:39:22.260Z"
+    },
+    "92c7cd95d5eda8bbc5": {
+      "source_signature": "451bb663",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "2024年の母の日には、当日の流通額が前年比約160%となり、1日の流通額と利用者数がサービス […] The post LINEギフトの母の日"
+      ],
+      "use": "季节营销计划",
+      "gain": "母亲节历年交易和活动时间、商品准备对照",
+      "reason": "平台案例有数据，不能等同通用因果",
+      "domain": "EC运营",
+      "reviewed_at": "2026-12-12T06:39:22.260Z"
+    },
+    "a24c2315a49d90c0f2": {
+      "source_signature": "1caba1fc",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "電通若者研究部（以下、電通ワカモン※）が、Spotifyを利用する大学生500人を対象に実施した調査から、「若者」と「音声」との意外な相性の良さが見えてきました。"
+      ],
+      "use": "音频媒体规划",
+      "gain": "特定用户样本及媒体使用情境",
+      "reason": "样本限定为Spotify大学生，不能泛化全部青年",
+      "domain": "广告与CRM",
+      "reviewed_at": "2026-12-12T06:39:22.260Z"
+    },
+    "ab3b5824814ab4218d": {
+      "source_signature": "02e51d32",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "●GOLD賞【家庭プロジェクターの完成形。"
+      ],
+      "use": "消费电子GTM",
+      "gain": "新产品众筹实际规模及AI家电需求",
+      "reason": "众筹表现不是一般市场销量，仍可作新品线索",
+      "domain": "品牌与GTM",
+      "reviewed_at": "2026-12-12T06:39:22.260Z"
+    },
+    "9cd32b8e7920ae614e": {
+      "source_signature": "8f5a44b1",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "◆調査主体：株式会社大和 ◆調査方法：インターネットアンケート ◆調査対象：全国の20代から50代の男女 ◆調査人数：662名 ◆調査期間：2026年11月10日～11月16日 ◆回答者の年齢構成 ▷20〜24歳（n"
+      ],
+      "use": "线上线下渠道决策",
+      "gain": "年龄分层的购买路径、20-24岁样本仅43",
+      "reason": "样本与购买路径明确但分组小",
+      "domain": "消费者研究",
+      "reviewed_at": "2026-12-12T06:39:22.260Z"
+    },
+    "68eb8c22e17819ca75": {
+      "source_signature": "cc82a5c9",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "自社ECの約半分は「AIの候補」にも入らない現実――進む二極化、AI回答の引用57.4%を上位10社が独占【韓国EC調査】 韓国EC100社の調査で、48社はAI回答に一度も商品ページが表示されず、引用の57.4％は上位10社に集中した。"
+      ],
+      "use": "AI搜索优化",
+      "gain": "100家韩国内EC网站的AI可发现性集中度",
+      "reason": "海外国内市场实证，非跨境电商；日本适用性需验证",
+      "domain": "AI搜索与购买",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "89e6cc1ac67f703ece": {
+      "source_signature": "8ca1074f",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "調査対象の35.3％が「よく知っている大手サイトで買うようにした」と回答。"
+      ],
+      "use": "自营EC信任与CVR",
+      "gain": "消费者改变购物渠道的比例与信任条件",
+      "reason": "同一Repro调查选较具策略信息的一篇",
+      "domain": "EC运营",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "b1247427df8de5bff7": {
+      "source_signature": "bcac076d",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "Agentic Commerce対応企業では、「商品情報・商品コンテンツの整備」が54.1％で最多だった。"
+      ],
+      "use": "AI购物准备",
+      "gain": "企业采取PIM及商品数据整备的优先级",
+      "reason": "调查结果可支持国内EC渠道行动规划",
+      "domain": "AI搜索与购买",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "e3c9a9562368ddb0ae": {
+      "source_signature": "2e968c87",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "さらに2026年からは、ブランディング本部独自の取り組みとして、各ブランドの売上など数値目標とは別に「未来の夢（長期ビジョン）」を目標に掲げ、そこに向けた行動プロセスを評価する仕組みを導入しました。"
+      ],
+      "use": "团队人才培养",
+      "gain": "长期愿景过程考核与短期经营KPI分开",
+      "reason": "具体已采用的管理方法，尚非因果验证",
+      "domain": "团队管理",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "0d65e6698ee0a16d28": {
+      "source_signature": "ae19f440",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "ANAでの検証では、同時期の既存P-MAX実績と比較してROAS1.4倍を記録しました。"
+      ],
+      "use": "广告投放",
+      "gain": "人类假设结合P-MAX探索新客群，报告ROAS相对同期变化",
+      "reason": "单一行业、合作方报告，非独立因果验证",
+      "domain": "广告与CRM",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "6c25b6842f3fb49f78": {
+      "source_signature": "f4e768f7",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "26年調査では、デジタル化によって「マイナーな商品を買うことが増えた」人が18.5％なのに対し、むしろ「メジャーな商品を買うことが増えた」という人が20.4％と上回りました。"
+      ],
+      "use": "消费者研究",
+      "gain": "实际数字化背景下主流商品消费与复购的对照",
+      "reason": "长期调查提供反直觉的消费者行为证据",
+      "domain": "消费者研究",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "df72c0f6e09dc35d0d": {
+      "source_signature": "8528185f",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "3ブランドの事例から見えてくるのは、オーガニックや歴史といった特定の要素の有無そのものよりも、「抽象的なこだわりを、購入者が自分の買い物として判断できる情報へ変換している流れ」です。"
+      ],
+      "use": "商品页面设计",
+      "gain": "认证与品牌叙事转译成可比较购买信息的具体框架",
+      "reason": "案例比较而非测试结果，适合页面审查",
+      "domain": "品牌与GTM",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "04c852010e28d11e32": {
+      "source_signature": "af8dfb87",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "次いで「2〜4名」が23.0%と、4名以下で運営するショップが99.0%を占めた。"
+      ],
+      "use": "AI业务流程",
+      "gain": "666家BASE店铺组织规模和AI任务分配",
+      "reason": "特定平台小商家样本；应用于流程假设",
+      "domain": "AI业务流程",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "635ae20f51d231e434": {
+      "source_signature": "c747cc8d",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "splash/yahdi yasya 同社オリジナルの自動車市場定点調査「China Car Survey 2026」によると、購入過程のいずれかの段階でAIを利用した人の割合は、2025年の31％から2026年には68％となった。"
+      ],
+      "use": "AI购买行为",
+      "gain": "中国汽车消费者AI使用率年度变化及购买阶段分布",
+      "reason": "非日本样本，作为可检验假设而非日本预测",
+      "domain": "AI搜索与购买",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "9448ed0eda026fbea7": {
+      "source_signature": "1b965d11",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "また、企業の協賛や番組提供によるブランドリフトの効果を調べると、協賛・番組提供を知っている人による企業認知は87.2%と、知らない人の59.9%に比べて30ポイント近く高くなった。"
+      ],
+      "use": "赞助媒介选择",
+      "gain": "观赛媒介及赞助认知关联的样本对照",
+      "reason": "自报观察数据，不宣称品牌提升因果",
+      "domain": "广告与CRM",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "f1573f16fd3ebd565f": {
+      "source_signature": "533dabd2",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "この結果は、異なる接点での行動をつなぐだけでなく、状況を把握した上での適切なコミュニケーションを通じて、顧客の次の行動を後押しできる可能性を示しています。"
+      ],
+      "use": "营销归因",
+      "gain": "ATM到门店购买连接的概念验证及可追踪方法",
+      "reason": "PoC验证可连接，不声称长期效果已验证",
+      "domain": "广告与CRM",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "83ca26a56531cbd415": {
+      "source_signature": "7989f48e",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "今後、特にAI技術の進化や搭載が望まれるジャンルでは「生活快適・防犯家電（45.2%）」、「掃除・洗濯・家事サポート家電（38.6%）」、「キッチン・調理家電（36.8%）」といった日常の生活・家事直結分野が上位を占めた。"
+      ],
+      "use": "家电产品定位",
+      "gain": "AI家电支持者细分需求、334人调查",
+      "reason": "Makuake高消费样本不代表整体市场",
+      "domain": "品牌与GTM",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "c1358c8c6df27720d1": {
+      "source_signature": "16825a18",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "消費者の85％が送料無料を重視する一方、41％が節約のためなら遅い配送を選択。"
+      ],
+      "use": "电商物流决策",
+      "gain": "美国消费者速度与运费取舍；1042人调查",
+      "reason": "地区限制及部分正文，结果与样本均可核对",
+      "domain": "EC运营",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "d53c42c4528e1edb7c": {
+      "source_signature": "8f58f0d9",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "AI利用者全体でも、1時間当たりの問い合わせ解決件数は平均約15％増え、経験の浅い担当者やスキルの低い担当者ほど効果が大きかった。"
+      ],
+      "use": "AI人效及培训",
+      "gain": "已有5000人客服场景研究，平均解决件数与经验差异",
+      "reason": "作者援引研究，非独立复现；可作实施假设",
+      "domain": "AI业务流程",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "8f781d8e556d173421": {
+      "source_signature": "ce44480e",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "実際に、Google カレンダーやSlackと連携させてみると、それまで3時間くらいかかっていたミーティング設定が1時間以内に終わるようになりました」 また、日々のタスクを洗い出し、毎晩振り返る際にもAIを活用しているという。"
+      ],
+      "use": "AI工作流",
+      "gain": "Claude连接日程和协作应用的实际耗时对比",
+      "reason": "企业员工自报案例，非普遍绩效证明",
+      "domain": "AI业务流程",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "cec737b63691c3d650": {
+      "source_signature": "292262f2",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ャパン、公式販売チャネル「PUMA JAPAN公式 TikTok Shop」を12月10日オープン――ライブ配信やショート動画で販売 プーマ ジャパンが「TikTok Shop」に公式販売チャネルを開設した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "普通渠道开设通知，缺少实际销售或转化效果",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "90544815efb38f3bc3": {
+      "source_signature": "d33676e8",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "資生堂、「アネッサ」で欧州市場へ本格参入、2027年3月からスペイン・イタリア・フランスで展開 資生堂がサンケアブランド「アネッサ」で欧州市場に本格参入する。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "海外上市计划，不是日本国内市场的实证",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "61f4c78018fe55d51a": {
+      "source_signature": "66533c03",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "スポーツチームが共創する地域の価値 国内外のトップマーケター350人超が集結する日本最高峰のマーケティングカンファレンス「マーケティングアジェンダ2027」（ナノベーション主催）が2027年5月19-21日、沖縄県宜野湾市のラグナガーデンホテルにて開催される。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "活动召集预告，并未交付实战结果",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "6389065dda6b821b11": {
+      "source_signature": "082ffd35",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ホリデーに届ける「結局、愛っス ビームス」 # 広告 前の記事 創業50周年を迎えたビームスは、11月20日から12月25日まで、ホリデーキャンペーン「BEAMS HOLIDAY 2026」を展開している。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "创意发布而非广告效果验证",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "fc7fbce6cca2aa3fcc": {
+      "source_signature": "4de6838a",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ビームスは12月22日、東京・原宿にミルクティー専門店「MILK TEA SERVICE（ミルクティーサービス）」初の単独店舗をオープンする。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "普通门店开业通知",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "6540dc7f488ddee77f": {
+      "source_signature": "6f5735eb",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "楽天証券は12月11日、大規模な顧客情報の漏えいを巡る記者会見を開き、資産や年収に関する情報が漏えいした約271万件の顧客を対象に、お詫びとして1人当たり2000円の現金相当を支払うと発表した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "事件重复报道及赔偿通知",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "1576c1a63d6eb5f728": {
+      "source_signature": "5c668cfc",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "パームヘルスケア株式会社は2026年12月7日、第1類医薬品を含む一般用医薬品（以下、OTC医薬品）をスマートフォンやパソコンからインターネットで購入できる「Ponta薬局オンラインストア」を開設した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "普通新店开设",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "1fc936adeaacacf89f": {
+      "source_signature": "eba08810",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "目次 1. 「超PayPay祭」の一環として開催 2. 最大21％の「PayPayポイント」を還元 3. 「あなただけのAIおトクスケジュール」も実施 EC運営のパートナー企業を紹介"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "促销返点不是业务效果",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "3c7dc5dc2b639f8c0d": {
+      "source_signature": "f130fb0e",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ホンダは10日、四竈真人取締役（49）が2027年4月1日付で社長に昇格する人事を発表した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "常规高层人事通知",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "9be7a827d27db8cd44": {
+      "source_signature": "13145e43",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "積水ハウスは10日、大村泰志取締役専務執行役員（58）が2027年2月1日付で社長に昇格する人事を発表した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "常规高层人事通知",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "34caa0a492181d3def": {
+      "source_signature": "ae1f374e",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "2026年12月4日～2026年12月10日にアクセス数の多かった記事のランキングを発表！ 見逃している人気記事はありませんか？ 藤田遥 8:00 福山通運の年末年始の配送"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "文章合集，不重复推荐",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "6ebc6d676b01fd2cb4": {
+      "source_signature": "953a8f38",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ユーグレナは11月28日、子育て世代の個人投資家とその子どもを対象としたIRセミナー「親子で体験し、暮らしから企業を知るIR」を開催した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "企业IR活动，无营销增量证据",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "d8c1925e6388ef33ea": {
+      "source_signature": "92654a6b",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "厚生労働省「 令和7年 高年齢者雇用状況等報告 」によれば、65歳までの雇用確保措置を講じている企業のうち、65.1％が「継続雇用制度の導入」を選んでいる。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "核心是老年再雇用",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "f0262dce749d6ea1b1": {
+      "source_signature": "09002960",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ミスミ、ECサイト内にオウンドメディア「MISUMIX」を開設――約3000件の技術情報と活用事例を集約 ミスミグループ本社は、ECサイト内にオウンドメディア「MISUMIX」を開設した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "产品内容库新开设，尚无实际成效比较",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "274fbcb9cc2ff0e25a": {
+      "source_signature": "3f290158",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "過去45年超の知見を無料提供、「信頼」の獲得へ ファンケルは10月27日、45年以上にわたって同社に蓄積された研究知識と、100万人以上のカウンセリングで培った知見を結集した肌専門AIサービス「FANCL SKIN MATE」をローンチしたと発表した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "旧服务发布，无新成效",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "32514439de1675cb1d": {
+      "source_signature": "262dc553",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "また、自身の治療経験をもとに、点滴や採血の際に袖をまくらずに済む「ケープパーカー」を企画・販売するブランドも立ち上げました。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "纪念文章而非业务分析",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "e8b3db29be32014e37": {
+      "source_signature": "8e1cf227",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "また、EC事業者向けには、AI上での商品情報の見え方を診断・改善する「ureteku AI（うれてくエーアイ）」の提供も開始する。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "新品发布，尚未交付独立比较结果",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "b71238e87b953e0eba": {
+      "source_signature": "ba310bc0",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "購買額が9月比115倍に急増――小売の客単価も29%上昇した2026年BFCMの実態【Stripe調査】 Stripeの分析によると、BFCM期間中のAIエージェント経由の購買額は9月1日比で115倍に急増した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "节日峰值对单日基线,无基数或可比同季对照；摘要足够",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "26805e37ce4dd7e55f": {
+      "source_signature": "0f12e323",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "12月14日正午にクーポンの配布開始や「超目玉商品」の事前公開を予定。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "促销档期预告，非实绩",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "b52104aaca129c667d": {
+      "source_signature": "41805485",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "「10月導入の会員ランク制度」と大型セールが連動 「darkangel」では冬物アイテムを最大60％割引、「モダンデコ」では大型家具などを最大50％割引で販売する。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "折扣活动通知不是转化效果",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "be0287d9385db5f2ee": {
+      "source_signature": "ce4ef515",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "▼「 2026年総まとめ ChatGPTを“なんとなく”から“フル活用”へ ECのためのチャット型AI活用講座 」（2026年12月17日開催） 講座は、チャット型AIの日々の業務での使い方、商品画像と業務ツールの作り方、スタッフへの広げ方と基本から応用までを2時間で解説する。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "培训活动预告",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "69959723f6fd763000": {
+      "source_signature": "ba4dacd8",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "累計ユーザー数は3,500万人を超えており、ギフト需要を取り込みたいEC事業者に […] The post LINEギフトに出店するには？出店条件・申し込みの流れ・開店までの準備を徹底解説 first appeared on EC業界ニ"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "出店入门而非适合高级从业者的增量",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "f561eb7aac9f076c1e": {
+      "source_signature": "9d0fe37a",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "総務省が2026年9月に発表した人口推計によると、同月時点での65歳以上の高齢者人口は前年より2万人多い3624万人で、人口に占める割合は29.6%と過去最高になった。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "核心是老年人年龄划分",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "bc071044eaa7d7049d": {
+      "source_signature": "eb790363",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "株式会社オンワードホールディングス（以下、オンワード）のコーポレートコミュニケーション室は2026年12月1日、「中古衣料の購入判断と着用実態に関するアンケート調査」の結果を発表した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "二手服装研究",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "6d45f3d9afa9bc7433": {
+      "source_signature": "becead1e",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "Amazonが独立行政法人日本貿易振興機構（JETRO、以下ジェトロ）と連携して運営する、米国・英国への販売支援プログラム「JAPAN STORE」。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "跨境销售",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "a5761cd81524126e68": {
+      "source_signature": "31d82ddf",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "国内の個人間取引市場を開拓した「ヤフオク」に対し、14年遅れで参入した「メルカリ」が2024年に流通総額で逆転した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "二手交易生态比较，非本期兴趣",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "fd9fe20ecaf8cdd869": {
+      "source_signature": "c658286e",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "furukawa 2026年12月8日 シェア ポスト はてブ Bluesky Googleのお気に入りに追加 ジャパネットホールディングスは12月1日、自社ブランドの開発を担う新会社「株式会社J PRIDE」を設立したと発表した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "新公司成立",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "298b68d62faddaa2e7": {
+      "source_signature": "cda48734",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "/ アジェンダノート 編集部 2026/12/08 生成AI , 性別・年代ごとに「抵抗感」や「期待する役割」に違い 電通は9月、全国の50～79歳の男女3600人を対象とした「シニア・プレシニア層の商品・サービス購買行動調査」の結果を発表した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "目标群体为老年人",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "eb28aa3265d03391f7": {
+      "source_signature": "19f58523",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "hima 2026年12月7日 シェア ポスト はてブ Bluesky Googleのお気に入りに追加 イーベイ・ジャパンはこのほど、2026年第3四半期（7〜9月）の期間における日本セラー（販売者）から出品されたアイテムの販売動向を発表した。"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "跨境卖家表现",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "c01c9135254eb9f600": {
+      "source_signature": "044ac68e",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "そのうち約3割が「レンタルなら使いたい」 ラクサス・テクノロジーズが実施した「ブランドバッグとの付き合い方に関する調査」によると、中古ブランドバッグの購入に抵抗がある人の約3割が「レンタルなら使いたい」と回答した matsumura 2026年"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "二手主题",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "e60ed6488300d087a0": {
+      "source_signature": "a7916581",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "そんな声に応えるべく、12月9日開催の『ECのミカタ CONFERENCE 2026-2027』では、注目企業によるパネルディ"
+      ],
+      "use": "了解行业消息",
+      "gain": "仅保留摘要，非精读",
+      "reason": "报名活动而非实战交付",
+      "domain": "行业信息",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "220bebe90900f6d404": {
+      "source_signature": "1383aa8c",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "全回答者1200人の35.3％が「よく知っている大手サイトで買うようにした」と回答した。"
+      ],
+      "use": "消费者信任",
+      "gain": "同一Repro调查已选择更详细报道",
+      "reason": "重复研究，保留原文检索",
+      "domain": "EC运营",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "33c608f6ce1242c036": {
+      "source_signature": "e2a31465",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "35112f8125a05c7cd7": {
+      "source_signature": "0760bf49",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "69ab59ff2403dd129e": {
+      "source_signature": "4c98087e",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "db9877008f06b775f8": {
+      "source_signature": "2e1893ff",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "bd263159814bf838b7": {
+      "source_signature": "9afba48d",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "3001136590935956af": {
+      "source_signature": "ddd6a602",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "3cd7ffb67ae76ab021": {
+      "source_signature": "b251a0e7",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "5ad5cf6f0f046304cf": {
+      "source_signature": "7db67791",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "d1b4b632c17b76daed": {
+      "source_signature": "6b266347",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "9d0fb9e852cce057c7": {
+      "source_signature": "c42097d8",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "1f677697a46527f051": {
+      "source_signature": "597c7152",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "bb8c91432747d3f439": {
+      "source_signature": "4a32cb78",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "15891bcaf59766c119": {
+      "source_signature": "06165fb0",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "906ee482d3855b5832": {
+      "source_signature": "3ce8fe55",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "ab9bcf1c5cda1c1e10": {
+      "source_signature": "0965c0d7",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "cfaafde3563dcbcc40": {
+      "source_signature": "cb1713ad",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "b0a51ebe30510544bd": {
+      "source_signature": "89994451",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "6d9d270d828142dd06": {
+      "source_signature": "0ebff5a9",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "c0573478206779e41f": {
+      "source_signature": "87362a3f",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "b3e57eb10e55266556": {
+      "source_signature": "ed393985",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "2b0841dac8c79622f0": {
+      "source_signature": "2a473d64",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "2861f826ac09d39e1c": {
+      "source_signature": "c6cbb5f1",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "0717db04c12e815451": {
+      "source_signature": "c26d1ce4",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "6115d996fa81a2a0fe": {
+      "source_signature": "761a67f4",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "e15a86a472c3a56e50": {
+      "source_signature": "982d960f",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "401bbc78214f20b53b": {
+      "source_signature": "d67764e2",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "6e36e083fbacf6cbe6": {
+      "source_signature": "735c9f6c",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "590c0c09e722deee80": {
+      "source_signature": "deafadc4",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "ceb2c01eef82312ee7": {
+      "source_signature": "4569954b",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "894aac25b40943782c": {
+      "source_signature": "68a4dc76",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "f05bf2b487b6156e31": {
+      "source_signature": "9de1ca95",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "86a7385e94623fcc14": {
+      "source_signature": "1a603bdd",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "566b0d7d901863b708": {
+      "source_signature": "e375b80c",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "47392d4301b8d51fd7": {
+      "source_signature": "234e07f2",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "02eef59c38fa94ac44": {
+      "source_signature": "24f297aa",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "a658d475eada03c898": {
+      "source_signature": "2140ae15",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "59b7f22f2bc777e54b": {
+      "source_signature": "96aa2587",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "31c4858877907cefc9": {
+      "source_signature": "95cb23cb",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "cb1c8466d66cc7bba3": {
+      "source_signature": "691448dc",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "16be2a4a208f170ed9": {
+      "source_signature": "e541c9f5",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "96d2fea0264c8e6b17": {
+      "source_signature": "cd87fd61",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "895541ab08bcad983c": {
+      "source_signature": "61f66695",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "1908e07fb71bfbfbd9": {
+      "source_signature": "54cb00c7",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "de64dfbd70700ce10f": {
+      "source_signature": "3b357b8a",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "4132f19c83a913753c": {
+      "source_signature": "56e922cc",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "6e65597e68e5ba4b5a": {
+      "source_signature": "81760178",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "83c8c970631b9e7101": {
+      "source_signature": "4a090700",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "86f1a9609f4814d0a9": {
+      "source_signature": "7e6a4510",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "8fb8f091b4c55fdf54": {
+      "source_signature": "1ebdaf4c",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "6f0d83f418d10c4dfc": {
+      "source_signature": "1f99bf57",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "0dd5d783896fb258ca": {
+      "source_signature": "44444fcb",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "8737de316d4ebae9dd": {
+      "source_signature": "0f59d91c",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "cb360feaa520627b51": {
+      "source_signature": "5e8a9e51",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存仅有公开摘要，正文缺失，无法完整核对方法与结论",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "9d6c97fa1dde6d75e8": {
+      "source_signature": "f5cef064",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "e37c126b1439534d9c": {
+      "source_signature": "fff9db64",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "ba7175e86a2ff4b727": {
+      "source_signature": "1ec134f6",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "",
+      "gain": "",
+      "reason": "缓存摘要与正文均缺失，标题不足以完成证据复核",
+      "domain": "待核验",
+      "reviewed_at": "2026-12-12T06:39:22.261Z"
+    },
+    "7fdedccf415065eb18": {
+      "source_signature": "26b4953c",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "リテールメディアやSNS広告などが成長をけん引し、広告費全体に占めるデジタル広告の構成比は初めて70％を超えると予測した。"
+      ],
+      "use": "市场预测摘要",
+      "gain": "2027年广告支出预测，不是观测实绩",
+      "reason": "2027年广告支出预测，不是观测实绩",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "73c8afe90b12cf6d40": {
+      "source_signature": "96efab0e",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "一方、日本では、自分の業務に即してAIツールが導入されていると強く感じる従業員はわずか3％で、グローバル平均の19％を大きく下回った。"
+      ],
+      "use": "AI导入员工管理",
+      "gain": "日本员工感受与全球均值对比。",
+      "reason": "日本员工感受与全球均值对比。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "712fcde957f0e17529": {
+      "source_signature": "01f9dd75",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "エフ・ディ・シィ・プロダクツでは、ジュエリーブランド「４℃」などの公式ECサイトで導入しているAI検索型ヘルプサイトの閲覧後購入率が、非閲覧時の約3.4倍になった。"
+      ],
+      "use": "EC支持页与转化",
+      "gain": "閲覧组3.4倍购买率；自选择偏差，不证明因果。",
+      "reason": "閲覧组3.4倍购买率；自选择偏差，不证明因果。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "03ed8c4e92aaf61a0b": {
+      "source_signature": "5a2ce287",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "GMOペイメントゲートウェイの調査によると、ECで普段利用するポイントサービスは楽天ポイントが約6割、PayPayポイントが約5割、Amazonポイントが約4割だった。"
+      ],
+      "use": "EC支付方式选择",
+      "gain": "日本EC用户各积分体系使用占比，评估支付接入优先级。",
+      "reason": "日本EC用户各积分体系使用占比，评估支付接入优先级。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "00ccc77603dd3c70af": {
+      "source_signature": "fb937d2c",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "日本の購入者数は34％増、AI経由の注文数も世界で6.6倍に伸び、年末商戦におけるECとAI活用の広がりを示した。"
+      ],
+      "use": "电商旺季AI转化",
+      "gain": "日本购买人数增长、全球AI经由下单增长；分开口径。",
+      "reason": "日本购买人数增长、全球AI经由下单增长；分开口径。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "29cd47cafe4948b5f9": {
+      "source_signature": "37cc66b4",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "アシックスの米国法人は自律飛行型ドローンを導入し、物流センターでの所在不明在庫の回収スピードを約60％迅速化しました。"
+      ],
+      "use": "库存准确性及履约",
+      "gain": "物流无人机定位异常库存回收速度改善；美国案例，非日本直接基准。",
+      "reason": "物流无人机定位异常库存回收速度改善；美国案例，非日本直接基准。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "71cfa04b9f2cde6b4b": {
+      "source_signature": "d21dd5da",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "鳥栖 剛 [執筆] 7:30 千趣会は、自社開発した「AIを活用したお客様の潜在ニーズに寄り添う共創型商品開発プラットフォーム」が、Google Cloud主催の「第6回 AIエージェント事例アワード」でファイナリスト（ベスト8）に選出されたと発表した。"
+      ],
+      "use": "AI商品开发",
+      "gain": "奖项提名不代表已经验证效果；方法作为待确认线索。",
+      "reason": "奖项提名不代表已经验证效果；方法作为待确认线索。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "2e607aa542698e21a2": {
+      "source_signature": "626af275",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "ポーラ・オルビスホールディングス 財務経理統括室 阪野有子氏（筆者撮影） 2024年に経理業務効率化サービスを活用した請求書・領収書の自動照合の仕組みを導入し、毎月約300時間の作業時間を減らすことに成功。"
+      ],
+      "use": "AI工作流改造",
+      "gain": "每月节约300小时，但自动承认率仍有瓶颈；分阶段评估。",
+      "reason": "每月节约300小时，但自动承认率仍有瓶颈；分阶段评估。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "e9bf480c5b732ae37d": {
+      "source_signature": "b92115e0",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "「時間を空けて同サイトで再購入」（37.4%）、「別の決済手段に変更して同サイトで購入」（29.0%）と、計66.4%が同サイトで購入を完了していた。"
+      ],
+      "use": "支付失败",
+      "gain": "同一DGBT研究选择另一篇更完整报道，避免重复。",
+      "reason": "同一DGBT研究选择另一篇更完整报道，避免重复。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "09801d4bccf7bb65c3": {
+      "source_signature": "afaf9d0e",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "最も多かったのは「4割以上6割未満」で40.5%となった。"
+      ],
+      "use": "EC团队资源配置",
+      "gain": "调查显示运营时间分配和希望占比存在差距，评估工作重构。",
+      "reason": "调查显示运营时间分配和希望占比存在差距，评估工作重构。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "14b767e43f444eca71": {
+      "source_signature": "1f5fdef8",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "KEEN株式会社が2026年10月6日に公表した分析（X上の美容関連公開投稿232,426件・期間2025年9月～2026年9月、および美容クリエイター24名へのアンケートをもとにした独自分析）では、X上の「乾燥肌界隈」106,288投稿を対象に、界隈内の投稿のうち対象キーワードを含む割合（言及率）の推移を比較しています。"
+      ],
+      "use": "社媒趋势调研",
+      "gain": "用大量公开贴文及创作者调研细分界隈，适合竞品及需求假设。",
+      "reason": "用大量公开贴文及创作者调研细分界隈，适合竞品及需求假设。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "5dddfa4fe859059b8a": {
+      "source_signature": "ca6e2573",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "「楽天スーパーSALE」では、ショップ買いまわりなどでポイント最大47.5倍となる。"
+      ],
+      "use": "商促日程",
+      "gain": "积分倍数及优惠为促销通知，非效益。",
+      "reason": "积分倍数及优惠为促销通知，非效益。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "0de5d1bdb81cbb4d07": {
+      "source_signature": "b0ad0581",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "長年磨いてきた検索エンジンと商品データに生成AIを組み合わせ、用途や条件の自然文入力から商品探索、過去購入品の再検索、必要資材の一括提案までを支援する。"
+      ],
+      "use": "B2B EC搜索",
+      "gain": "自然语言搜寻商品、历史购买及一揽子提案，已部署方式；效果需另验证。",
+      "reason": "自然语言搜寻商品、历史购买及一揽子提案，已部署方式；效果需另验证。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "b006146a4c1480a1db": {
+      "source_signature": "a351e28d",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "広告や商品ページなど、個々の施策を改善しているのに、思ったほど成果につながらないケースもあります。"
+      ],
+      "use": "EC整体诊断",
+      "gain": "一般性方法论，与熟悉的漏斗/整体优化重叠。",
+      "reason": "一般性方法论，与熟悉的漏斗/整体优化重叠。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "c3901dd5d5407c7c55": {
+      "source_signature": "084b48a4",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "◆調査対象：110社（商品） ※標準的な三段重、または3～4人前サイズの税込価格を基準 ◆出典： 2027年正月シーズン「おせち料理」価格調査（株式会社帝国データバンク） 2027年正月のおせち料理の平均価格は2万9296円となり、前年からの上昇率は+0.7％にとどまった。"
+      ],
+      "use": "行业价格",
+      "gain": "季节食品价格，工作关联弱，摘要即可。",
+      "reason": "季节食品价格，工作关联弱，摘要即可。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "15b44657fd26c79028": {
+      "source_signature": "4c44ba93",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "2025年度の営業損益が判明した740社のうち、赤字となった企業は32.3％、減益は27.4％で、合わせて59.7％が業績悪化となった。"
+      ],
+      "use": "渠道利润压力",
+      "gain": "740家超市赤字和减益分布，观察价格竞争风险。",
+      "reason": "740家超市赤字和减益分布，观察价格竞争风险。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "abd54c574deb5f0e4a": {
+      "source_signature": "77a272b3",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "一方、日常的に購入する商品を生成AIが代わりに購入することを信頼すると回答した人は20％にとどまった。"
+      ],
+      "use": "AI购物接受度",
+      "gain": "日本消费者对AI代买信任比例及隐私障碍。",
+      "reason": "日本消费者对AI代买信任比例及隐私障碍。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "e0eb2ba7c6934294a7": {
+      "source_signature": "0289a859",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "あわせて、次世代インフラ構想「Retail Unified OS（RUOS／ルオス）」を打ち出し、具体的な取り組みとなるAIペルソナツール「Persona Lab」も発表した。"
+      ],
+      "use": "行业方案动态",
+      "gain": "新产品及架构设想发布，未验证实际绩效。",
+      "reason": "新产品及架构设想发布，未验证实际绩效。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "aa9fd5b7c16fd28cd2": {
+      "source_signature": "bddfdeba",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "食料品減税、「2年後にまた元へ戻る負担」最大の懸念 STORES調査 最終更新日： 2026/12/01 ECのミカタ編集部 Tweet STORES株式会社（以下、ストアーズ）は2026年11月25日、2027年4月から予定されている食料品の消費税率の引き下げ（以下、食料品減税）（※）に関する意識や対応状況を調査した結果を発表した。"
+      ],
+      "use": "税率政策调查",
+      "gain": "特定食品零售政策适用性有限。",
+      "reason": "特定食品零售政策适用性有限。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "a3988693ae1ebec5d8": {
+      "source_signature": "0cde10a8",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "ECや購買管理システムを利用する中で、記憶に残る良い顧客体験（CX）を得たユーザーはわずか9.8％──。"
+      ],
+      "use": "客户体验",
+      "gain": "同一カウネット研究，选择较完整版本。",
+      "reason": "同一カウネット研究，选择较完整版本。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "5ad5664c08b2d6d1ad": {
+      "source_signature": "d08ecece",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "AI利用でやめた行動は「検索エンジンで商品や情報を検索」が59.0％で最多だった。"
+      ],
+      "use": "AI购物路径",
+      "gain": "消费者停止使用传统搜索的比例及行为类型，调查样本限定。",
+      "reason": "消费者停止使用传统搜索的比例及行为类型，调查样本限定。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "89f490dd8b66dc9ddc": {
+      "source_signature": "9b06a264",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "DeNAは、ファンクラブプラットフォーム「FAM」を展開するNagisaの全株式を取得し、完全子会社化に向けた株式等譲渡契約を締結すると発表した。"
+      ],
+      "use": "企业并购",
+      "gain": "股权收购及未来渠道计划，非实测营销方法。",
+      "reason": "股权收购及未来渠道计划，非实测营销方法。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "382cea854c01fffc3c": {
+      "source_signature": "1ff7715b",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "グミ剤型のサプリメントで、 錠剤・カプセル形状に抵抗感のあるサプリメント未利用層、若年層との接点を築く 。"
+      ],
+      "use": "新品上市",
+      "gain": "产品剂型与目标人群计划，尚无实际成果。",
+      "reason": "产品剂型与目标人群计划，尚无实际成果。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "7394d2f43d34fe90c3": {
+      "source_signature": "b5bdd433",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "カウネットのCX調査で、ECや購買管理システムの利用で「記憶に残る良い体験」がある人は9.8%にとどまることがわかった。"
+      ],
+      "use": "B2B与EC客户体验",
+      "gain": "仅约一成有记忆深刻的CX，区分B2B及B2C情境。",
+      "reason": "仅约一成有记忆深刻的CX，区分B2B及B2C情境。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "1dc9572754f4b62b7b": {
+      "source_signature": "02e09c29",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "◆調査方法：インターネット調査 ◆調査期間：2026年10月21日 ◆調査対象：全国の15歳～31歳の男女 ◆集計サンプル数：1000名（男性389名、女性611名） ◆出典： Z世代の購買に関するアンケート（株式会社MERY） 食品や日用品などの値上げを「かなり実感している」「ある程度実感している」と回答した人は、女性で60.3％、男性で52.2％だった。"
+      ],
+      "use": "年轻消费者需求",
+      "gain": "1000人样本中不同性别物价上升感知与消费取舍。",
+      "reason": "1000人样本中不同性别物价上升感知与消费取舍。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "dcc62635a49a56481e": {
+      "source_signature": "22836b16",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "その結果、AI相談経験者の使い方は「条件指定型」33.1％、「検索型」31.5％が中心となった。"
+      ],
+      "use": "AI购物路径",
+      "gain": "オンワード调查已收录另一篇较完整报道。",
+      "reason": "オンワード调查已收录另一篇较完整报道。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "8998a33d5f6e6b4cac": {
+      "source_signature": "7dda9f27",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "DGBTの調査によると、EC利用者の30.9％が直近1年以内に決済エラーを経験し、そのうち32.0％が購入を断念していた。"
+      ],
+      "use": "EC支付转化",
+      "gain": "错误发生率、放弃率、既有顾客占比，识别实际CVR损失。",
+      "reason": "错误发生率、放弃率、既有顾客占比，识别实际CVR损失。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "2c62e4f8cf92142d22": {
+      "source_signature": "ad3a1623",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "施策ごとに見込めるトラフィック、購入件数、売り上げを積み上げるには、各施策について、ある程度の見立てを持っていなければなりません。"
+      ],
+      "use": "GTM与EC经营框架",
+      "gain": "各渠道流量到订单营收的指标拆解，作为实务方法而非实证。",
+      "reason": "各渠道流量到订单营收的指标拆解，作为实务方法而非实证。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "814582660f22431ae8": {
+      "source_signature": "115e12b3",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "鳥栖 剛 [執筆] 7:30 ABCマートは11月20日、ECサイト「ABC-MARTオンラインストア」に対し、外部で不正に取得されたとみられるID・パスワードを使った「パスワードリスト攻撃」による不正アクセスが発生し、一部の会員アカウントに不正ログインされたことが判明したと発表した。"
+      ],
+      "use": "行业安全",
+      "gain": "单个安全事件通知，不能用其他报道的结果替代证据。",
+      "reason": "单个安全事件通知，不能用其他报道的结果替代证据。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
+    },
+    "cdaf02595a3298e96b": {
+      "source_signature": "19ce7fff",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "こうした課題への対策として、Amazonでは2026年7月から、セラーセントラルのすべてのアカウントで「パスキー認証」を利用できるようになりました。"
+      ],
+      "use": "账号安全",
+      "gain": "设置操作说明，摘要存档，不占业务精读优先级。",
+      "reason": "设置操作说明，摘要存档，不占业务精读优先级。",
+      "domain": "商业分析",
+      "reviewed_at": "2026-12-12T06:40:18.305Z"
     }
   }
 }
