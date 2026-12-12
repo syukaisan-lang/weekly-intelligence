@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T03:19:06.726401+00:00",
+  "generated_at": "2026-12-12T06:28:25.162850+00:00",
   "expected_sources": 15,
   "successful_sources": 15,
   "failed_sources": [],
   "raw_new_count": 3,
   "deduped_count": 0,
-  "deep_read_count": 1,
+  "deep_read_count": 2,
   "sources": [
     {
       "name": "ECデータラボ | 株式会社Nint (ニント)",
@@ -28,7 +28,7 @@
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 174,
+      "coverage_cached_count": 172,
       "coverage_errors": []
     },
     {
@@ -52,7 +52,7 @@
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 363,
+      "coverage_cached_count": 359,
       "coverage_errors": []
     },
     {
@@ -139,13 +139,12 @@
       "coverage_status": "enhanced",
       "coverage_methods": [
         "feed_cache",
-        "new_article_listing"
+        "new_article_listing",
+        "serialization_listing",
+        "conference_listing"
       ],
       "coverage_cached_count": 55,
-      "coverage_errors": [
-        "serialization_listing: HTTPSConnectionPool(host='agenda-note.com', port=443): Read timed out. (read timeout=25)",
-        "conference_listing: HTTPSConnectionPool(host='agenda-note.com', port=443): Read timed out. (read timeout=25)"
-      ]
+      "coverage_errors": []
     },
     {
       "name": "wisdom-evolution.com",
@@ -203,7 +202,7 @@
   "dedupe_version": "url+title-v1",
   "semantic_model_family": "multilingual-e5",
   "semantic_rescored_count": 3107,
-  "semantic_deep_read_count": 0,
+  "semantic_deep_read_count": 1,
   "adaptive_source_control": {
     "enabled": true,
     "window_days": 56,
@@ -227,7 +226,7 @@
     "cold_count": 1733
   },
   "coverage_audit": {
-    "generated_at": "2026-12-12T03:17:23.366055+00:00",
+    "generated_at": "2026-12-12T06:27:09.608781+00:00",
     "retention_days": 45,
     "tracking_start": "2026-08-10",
     "enhanced_count": 2,
