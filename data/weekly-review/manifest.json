@@ -11,17 +11,17 @@
     "missing_or_unknown": 113
   },
   "review_progress": {
-    "reviewed": 91,
-    "evidence_blocked": 60,
-    "pending": 365
+    "reviewed": 330,
+    "evidence_blocked": 186,
+    "pending": 0
   },
   "latest_seen": "2026-12-12T02:39:19.726Z",
   "decisions": {
-    "待核验": 369,
-    "值得阅读": 21,
-    "跳过": 46,
-    "摘要足够": 49,
-    "值得精读": 31
+    "待核验": 357,
+    "值得阅读": 33,
+    "跳过": 48,
+    "摘要足够": 55,
+    "值得精读": 23
   },
   "batches": [
     {
