@@ -35,7 +35,16 @@
     if(/(?:eBay|Amazon).{0,45}(?:日本セラー|JAPAN STORE)/i.test(title)&&/米国|英国|海外|越境|輸出|日本セラー/.test(title+' '+clean(a?.summary).slice(0,500)))return '跨境EC';
     return null;
   }
-  function sourceText(a){return {head:clean(a.title+' '+(a.summary||'')),body:clean(a.content_excerpt).split(/この記事の続きは有料会員限定|有料会員限定です|ログインして続きを読む/)[0].trim()};}
+  function sourceText(a){
+    function mainText(value){
+      const text=clean(value);
+      // Publisher footers and suggested-story headlines are not article evidence.
+      const markers=/(?:関連記事|関連リンク|次の記事|この記事をシェアしてほしい|Copyright ©|こちらの記事も読まれています|記事ランキング|最新のニュース)/g;
+      let m;while((m=markers.exec(text))!==null){if(m.index>=180)return text.slice(0,m.index).trim();}
+      return text;
+    }
+    return {head:clean(a.title+' '+mainText(a.summary)),body:mainText(a.content_excerpt).split(/この記事の続きは有料会員限定|有料会員限定です|ログインして続きを読む/)[0].trim()};
+  }
   function sentences(text){return text.split(/(?<=[。！？])|\n+/).map(x=>x.trim()).filter(x=>x.length>=24);}
   const EVENT=/オンラインセミナー|ウェビナー|参加募集|参加企業募集中|申込|申し込み|開催日時|参加費|本講演|今回の講演|紹介される予定|登壇決定/i;
   const RECAP=/開催レポート|講演レポート|イベントレポート|講演録|セミナーレポート|カンファレンスレポート/i;
@@ -166,7 +175,7 @@
       const summary=clean(a.summary),rows=sentences(summary.replace(TEASER,'').trim());
       const outcomes=rows.filter(s=>METRIC.test(s)&&NUMBER.test(s)&&OUTCOME.test(s)&&!FUTURE.test(s)&&!EVENT.test(s));
       const implementations=rows.filter(s=>EXECUTION.test(s)&&OBJECT.test(s)&&s.length>=40&&!EVENT.test(s)&&!FUTURE.test(s));
-      const cleanSource=summary.length>=100&&summary.length<=900&&!/新着一覧|最新の投稿|フォロワー|今すぐフォロー|優先するニュース提供元/.test(summary);
+      const cleanSource=summary.length>=100&&summary.length<=900&&!/新着一覧|最新の投稿|フォロワー|今すぐフォロー|優先するニュース提供元/.test(summary)&&!(/本連載/.test(summary)&&/参考[:：]/.test(summary));
       const pair=outcomes.flatMap(x=>implementations.filter(y=>x!==y).map(y=>[x,y]))[0];
       const strategic=rows.filter(s=>STRATEGIC.test(s)&&s.length>=35&&!EVENT.test(s)&&!FUTURE.test(s));
       const implications=rows.filter(s=>IMPLICATION.test(s)&&s.length>=35&&!EVENT.test(s)&&!FUTURE.test(s));
