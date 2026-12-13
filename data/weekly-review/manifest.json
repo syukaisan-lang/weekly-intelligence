@@ -3,15 +3,15 @@
   "review_version": 41,
   "window_days": 14,
   "formal_report_window_days": 7,
-  "total": 515,
-  "rule_screened": 515,
+  "total": 514,
+  "rule_screened": 514,
   "evidence_coverage": {
-    "full": 262,
+    "full": 261,
     "partial": 140,
     "missing_or_unknown": 113
   },
   "review_progress": {
-    "reviewed": 327,
+    "reviewed": 326,
     "evidence_blocked": 184,
     "pending": 4
   },
@@ -20,7 +20,7 @@
     "跳过": 49,
     "待核验": 355,
     "值得阅读": 33,
-    "摘要足够": 55,
+    "摘要足够": 54,
     "值得精读": 23
   },
   "batches": [
@@ -282,7 +282,7 @@
     },
     {
       "file": "batch-065.json",
-      "articles": 3
+      "articles": 2
     }
   ]
 }
