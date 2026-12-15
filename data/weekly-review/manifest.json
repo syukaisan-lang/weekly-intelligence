@@ -3,25 +3,25 @@
   "review_version": 41,
   "window_days": 14,
   "formal_report_window_days": 7,
-  "total": 479,
-  "rule_screened": 479,
+  "total": 526,
+  "rule_screened": 526,
   "evidence_coverage": {
-    "full": 246,
-    "partial": 130,
-    "missing_or_unknown": 103
+    "full": 273,
+    "partial": 142,
+    "missing_or_unknown": 111
   },
   "review_progress": {
     "reviewed": 269,
     "evidence_blocked": 154,
-    "pending": 56
+    "pending": 103
   },
-  "latest_seen": "2026-12-14T14:34:16.215Z",
+  "latest_seen": "2026-12-15T19:43:53.617Z",
   "decisions": {
-    "待核验": 330,
-    "摘要足够": 48,
-    "值得精读": 22,
-    "值得阅读": 32,
-    "跳过": 47
+    "待核验": 357,
+    "值得精读": 27,
+    "摘要足够": 57,
+    "跳过": 52,
+    "值得阅读": 33
   },
   "batches": [
     {
@@ -262,7 +262,31 @@
     },
     {
       "file": "batch-060.json",
-      "articles": 7
+      "articles": 8
+    },
+    {
+      "file": "batch-061.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-062.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-063.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-064.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-065.json",
+      "articles": 8
+    },
+    {
+      "file": "batch-066.json",
+      "articles": 6
     }
   ]
 }
