@@ -5759,17 +5759,20 @@
       "reviewed_at": "2026-12-12T07:13:37.293Z"
     },
     "15cdf2f17923f27e42": {
-      "source_signature": "9576dd8b",
-      "verdict": "uncertain",
-      "confidence": "low",
-      "evidence": [],
-      "use": "事業者・製品・キャンペーン告知",
-      "gain": "部分本文・要約",
-      "reason": "部分本文では方法・比較・成果の詳細が確認できず、精読価値の結論を保留。",
-      "domain": "要補足",
+      "source_signature": "0a812e00",
       "review_version": 41,
       "two_pass": true,
-      "reviewed_at": "2026-12-12T07:13:37.293Z"
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "大きな方針を探るときには意思決定者と少人数で話すことを重視する",
+        "依頼の背景を聞き、今ある仕組みのどこに無理があるのかを確かめる。"
+      ],
+      "use": "品牌项目立项时与决策者共同界定问题",
+      "gain": "将设计需求从广告素材扩展至产品和交付方式，并以小范围决策者访谈识别组织问题",
+      "reason": "案例与访谈提供可复用的需求定义方法，但当前仅第一页，缺少效果对照与后续案例，摘要足够，不宜升级精读。",
+      "domain": "品牌营销与设计管理",
+      "reviewed_at": "2026-12-17T05:56:15Z"
     },
     "94d2c075b3d76c168f": {
       "source_signature": "64260fe9",
