@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Notion / 情報収集と整理",
-    "snapshot_at": "2026-12-12T02:50:41.546505+00:00",
+    "snapshot_at": "2026-12-18T15:57:30.434928+00:00",
     "schema_version": 5,
     "encrypted_full_data": true,
     "item_count": 160,
@@ -32,7 +32,7 @@
     "stock": 160,
     "rejected": 511,
     "undecided": 0,
-    "added_30d": 1,
+    "added_30d": 0,
     "added_90d": 6
   },
   "categories": [
