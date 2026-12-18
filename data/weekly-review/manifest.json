@@ -6,9 +6,9 @@
   "total": 558,
   "rule_screened": 558,
   "evidence_coverage": {
-    "full": 281,
+    "full": 282,
     "partial": 156,
-    "missing_or_unknown": 121
+    "missing_or_unknown": 120
   },
   "review_progress": {
     "reviewed": 192,
