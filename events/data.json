@@ -15068,6 +15068,12 @@
           "type": "schedule_update",
           "url": "https://www.machihack.com/tickets/c9eab8ae-6f41-47b8-a257-fa1ca8e37578",
           "note": "11/21核对正式票务，原定12/14结束延长至12/27；12/16起周二、周四休息。此日期为核验日。"
+        },
+        {
+          "date": "2026-12-19",
+          "type": "ticket_update",
+          "url": "https://www.machihack.com/tickets/c9eab8ae-6f41-47b8-a257-fa1ca8e37578",
+          "note": "实时核实周末票12/20、26、27余票少量，12/26三场各1张，库存仅为核验时点。"
         }
       ],
       "recommendation": 87,
@@ -15079,9 +15085,9 @@
       ],
       "why": "扮演百货员工执行潜入任务，场景行动、角色互动与解谜结合，参与方式明确。",
       "drawback": "仅限20岁以上；需要理解日语指令，热门场次余票须即时确认。",
-      "ticket_note": "平日4000、周末及节假日4500日元，约70分钟，最多4人一组，仅限20岁以上。官方总览再次确认延长至12/27；此前票务公布12/16起周二、周四休息。需智能手机，实时余票待核。",
+      "ticket_note": "平日4000、周末及节假日4500日元，约70分钟，最多4人一组，仅限20岁以上。延长至12/27；12/16起周二、周四休息，需智能手机，提前10分钟集合。12/19约15时正式票务显示12/20、26、27少量可预约；12/26 13:20、13:40、14:00各余1张；即时库存会变动。",
       "source_url": "https://prtimes.jp/main/html/rd/p/000000083.000067263.html",
-      "ticket_url": "https://www.machihack.com/tickets/750d297d-cfef-4ea4-b359-1ee306507a38",
+      "ticket_url": "https://www.machihack.com/tickets/c9eab8ae-6f41-47b8-a257-fa1ca8e37578",
       "learning_features": {
         "subjects": [
           "间谍",
@@ -22248,13 +22254,13 @@
       "end_date": "2026-12-27",
       "venue": "TBS赤坂ACTシアター",
       "area": "赤坂",
-      "price_min": null,
-      "price_max": null,
+      "price_min": 7000,
+      "price_max": 22000,
       "ticket_status": "unknown",
       "ticket_sale_start": "2026-06-21",
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2026-12-19",
       "first_seen_at": "2026-11-07",
       "backfilled_from_archive": true,
       "release_history": [
@@ -22269,6 +22275,12 @@
           "type": "final_performance",
           "url": "https://horipro-stage.jp/special/hpcc20251119/",
           "note": "主办方确认2026年12月27日为东京最终场。"
+        },
+        {
+          "date": "2026-12-19",
+          "type": "ticket_update",
+          "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2669042",
+          "note": "ぴあ12月一般售票已到预计枚数上限；其他渠道仍待核。官方公演页公布指定席价格。"
         }
       ],
       "recommendation": 87,
@@ -22280,7 +22292,7 @@
       ],
       "why": "以舞台幻术、场景与现场表演延续19年后的故事，是持续演出的叙事舞台候选。",
       "drawback": "日语演出、座位和演员场次影响体验；余票与演出时长须购票前确认。",
-      "ticket_note": "12/27最终场。剧场窗口不售当日券，若仍有余票则ホリプロステージ线上销售至每场开演；实时余票待核。",
+      "ticket_note": "12/27最终场。普通指定座一般7,000–22,000日元，特别Golden Snitch票5,000日元。演出约3小时40分。12/19 15时段核实：ぴあ12月一般销售予定枚数終了；ホリプロ需登录核库存，尚未确认其他渠道余票。剧场窗口不售当日券；若仍有余票可经ホリプロ线上购买。",
       "source_url": "https://www.tohostage.com/harrypotteronstage/",
       "ticket_url": "https://www.harrypotter-stage.jp/schedule-tickets",
       "learning_features": {
@@ -31244,6 +31256,12 @@
             "checked_at": "2026-12-19T05:58:56.273Z",
             "status": "failed",
             "missing_or_failure_reason": "入口无可用正文；替代搜索或官方详情仍有待核。"
+          },
+          {
+            "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2669042",
+            "checked_at": "2026-12-19T06:01:17.515Z",
+            "status": "partial",
+            "missing_or_failure_reason": "实际核验哈利波特12月一般销售予定枚数終了；目录全量仍待核。"
           }
         ]
       },
@@ -32361,6 +32379,19 @@
         "added_count": 3,
         "missing_count": null,
         "notes": "额外74个入口实际尝试，部分入口无正文或指向旧页；本轮对6个可读目录做进一步逐项比对，新入库3项；其他目录尚未完成全量核对。"
+      },
+      {
+        "source": "临近结束演出与体验票务补核",
+        "url": "https://www.machihack.com/tickets/c9eab8ae-6f41-47b8-a257-fa1ca8e37578",
+        "checked_at": "2026-12-19T06:01:17.515Z",
+        "status": "partial",
+        "pages_checked": 3,
+        "oldest_date_seen": null,
+        "inventory_count": 2,
+        "already_present_count": 2,
+        "added_count": 0,
+        "missing_count": null,
+        "notes": "潜入百货店正式票务有少量余票；哈利波特主办方价格已明确、ぴあ一般销售完毕，其他渠道库存未核实。"
       }
     ],
     "coverage_audit_history": [
@@ -49722,7 +49753,7 @@
     "backfill_status": "partial",
     "feedback_learning_audit": {
       "status": "complete",
-      "checked_at": "2026-12-19T05:58:56.273Z",
+      "checked_at": "2026-12-19T06:01:34.051Z",
       "source_updated_at": "2026-12-13 11:20:57.587+00",
       "record_count": 237,
       "matched_count": 237,
@@ -50133,20 +50164,20 @@
         "vik-muniz-waste-land-top-2026"
       ],
       "retained_due": 280,
-      "retained_verified": 140,
-      "retained_pending": 140,
+      "retained_verified": 141,
+      "retained_pending": 139,
       "status": "partial",
       "notes": "已核新候选与可读既有活动；逐源完整分页、四入口和部分留存活动仍待核。 追加复查74入口，补录江户博及写真美术馆3项。"
     },
     "retained_refresh_audit": {
-      "checked_at": "2026-12-19T05:58:56.273Z",
+      "checked_at": "2026-12-19T06:01:34.051Z",
       "status": "partial",
       "due_count": 280,
-      "core_source_checked_count": 140,
-      "pending_count": 140,
+      "core_source_checked_count": 141,
+      "pending_count": 139,
       "source_urls_attempted": 264,
       "ticket_pages_attempted": 75,
-      "notes": "先重试上轮7项，再核查到期活动独立入口。核心比对包含名称、会场、日期及已知价；仅HTTP可读不算成功；动态库存、完整场次仍须复核。未确认保留上次核验日。；追加替代入口复核FF、李曰鐘、潜入百货店及新进作家；潜入百货店动态余票仍待核。",
+      "notes": "先重试上轮7项，再核查到期活动独立入口。核心比对包含名称、会场、日期及已知价；仅HTTP可读不算成功；动态库存、完整场次仍须复核。未确认保留上次核验日。；追加替代入口复核FF、李曰鐘、潜入百货店及新进作家；潜入百货店动态余票仍待核。 通过官方公演页面与ぴあ正式售票页面确认哈利波特会期/价格及ぴあ配额结束；其他实时库存待核。",
       "pending": [
         {
           "id": "tokyo-atlas-2026",
@@ -50569,10 +50600,6 @@
           "reason": "官方正文比对未完成：会期。保留原核验日。"
         },
         {
-          "id": "harry-potter-cursed-child-tokyo-longrun",
-          "reason": "官方正文比对未完成：会期。保留原核验日。"
-        },
-        {
           "id": "tsukista-10th-beyond-harvest-moon-2027",
           "reason": "官方正文比对未完成：名称。保留原核验日。"
         },
@@ -50720,7 +50747,13 @@
           "awt-koji-kamoji-everyday-2026",
           "awt-julianknxx-space-un-2026"
         ]
-      }
+      },
+      "ticket_pending": [
+        {
+          "id": "harry-potter-cursed-child-tokyo-longrun",
+          "reason": "ぴあ一般销售预计枚数结束；ホリプロ须登录核实时库存，其他渠道仍待核。"
+        }
+      ]
     },
     "last_manual_refresh_at": "2026-10-31",
     "additional_collection_runs": [
