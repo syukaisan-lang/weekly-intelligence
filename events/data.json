@@ -1333,43 +1333,69 @@
       "ticket_deadline": null,
       "announcement_date": null,
       "backfilled_from_archive": true,
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2026-12-19",
       "recommendation": 81,
       "tags": [
         "摄影",
-        "当代艺术",
-        "新锐艺术家",
-        "恵比寿"
+        "生成AI",
+        "CG",
+        "定格动画",
+        "新锐艺术家"
       ],
-      "why": "新锐日本艺术家的摄影/影像表达，价格低、恵比寿交通方便；作为半天文化活动有性价比，但不是你最强兴趣方向。",
-      "drawback": "题材和作者知名度不像大型特展那样一眼就有吸引力，因此更适合作为扩展候选而非首选。",
-      "ticket_note": "9/30开展，一般¥700；部分特定日期有免费或夜间优惠。",
+      "why": "五位日本新锐创作者以生成AI、摄影、CG和自制定格动画装置探讨真实、记忆和图像重构，桥本麦会期中公开制作。",
+      "drawback": "主要为艺术作品鉴赏，公开制作具体时段需核实。",
+      "ticket_note": "一般700日元；可在线购买时间指定票；周一及12/28–1/1休馆，1/2、1/3免费。桥本麦会期中进行定格动画公开制作，具体日期见馆方新闻。",
       "source_url": "https://topmuseum.jp/exhibition/5423/",
       "ticket_url": "https://topmuseum.jp/exhibition/5423/",
       "learning_features": {
         "subjects": [
           "摄影",
-          "当代艺术",
-          "日本新锐作家"
+          "生成AI",
+          "CG",
+          "定格动画",
+          "记忆与图像"
         ],
         "formats": [
-          "摄影美术馆群展"
+          "摄影美术馆群展",
+          "影像装置",
+          "公开制作"
         ],
         "experiences": [
-          "作品发现",
-          "摄影鉴赏"
+          "摄影鉴赏",
+          "观看创作过程"
         ],
         "signals": [
           "低票价",
           "长期展期"
         ],
         "content_profile": {
-          "art_regions": [],
-          "countries": [],
-          "periods": [],
-          "media": [],
-          "art_traditions": [],
-          "content_focus": []
+          "art_regions": [
+            "日本视觉文化",
+            "日本当代艺术"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "periods": [
+            "当代"
+          ],
+          "media": [
+            "摄影",
+            "版画",
+            "装置",
+            "影像",
+            "动画"
+          ],
+          "art_traditions": [
+            "当代艺术",
+            "摄影艺术",
+            "数字艺术"
+          ],
+          "content_focus": [
+            "新锐艺术家",
+            "制作幕后",
+            "图像重构"
+          ]
         }
       },
       "release_history": [
@@ -1377,6 +1403,12 @@
           "date": "2026-09-30",
           "type": "exhibition_open",
           "note": "开展"
+        },
+        {
+          "date": "2026-12-19",
+          "type": "verification",
+          "url": "https://topmuseum.jp/exhibition/5423/",
+          "note": "核实五位艺术家的具体技法及公开制作，补足内容画像。"
         }
       ]
     },
@@ -2085,10 +2117,10 @@
       ],
       "why": "游戏历史、音乐与体验内容结合，并与东博文化财联动；属于你应提前知道的游戏×现场体验候选。",
       "drawback": "IP兴趣会影响体验；部分体感内容的细节尚待公布。",
-      "ticket_note": "第1期早割普通3200日元保留；第2、3期早割日付指定票已于11/12 9:30开始一般销售，具体价及各期日期以正式票务页为准。联动作品前期1/8–2/14共8件，后期2/16–4/4保留原8件再加5件，总13件。联动为当代新作/印制与传统技法结合，不代表所依据国宝原作均在展。",
+      "ticket_note": "一般早割日付指定3,200日元，1/7 23:59截止；第2、3期早割已于11/12开售。全日按日期、上午/下午分段指定先到先得，东博正门售票处不售本展票，须预购。普通票价待核。前期1/8–2/14联动8件，后期2/16–4/4追加5件。联动作品为新作或印制作品与传统技法结合。",
       "source_url": "https://www.tv-tokyo.co.jp/information/202611/5922.html",
       "ticket_url": "https://www.jp.square-enix.com/ff40th/exhibition/tickets/",
-      "last_verified_at": "2026-11-14",
+      "last_verified_at": "2026-12-19",
       "announcement_date": "2026-09-10",
       "learning_features": {
         "subjects": [
@@ -2134,6 +2166,12 @@
           "type": "update",
           "url": "https://www.tv-tokyo.co.jp/information/202611/5922.html",
           "note": "第2、3期早割一般销售启动；联动艺术前期8件、后期追加5件。"
+        },
+        {
+          "date": "2026-12-19",
+          "type": "ticket_update",
+          "url": "https://www.jp.square-enix.com/ff40th/exhibition/tickets/",
+          "note": "正式票务确认早割截止节点及入场规则。"
         }
       ]
     },
@@ -3808,9 +3846,9 @@
       "venue": "東京都江戸東京博物館",
       "area": "两国",
       "recommendation": 85,
-      "price_min": null,
-      "price_max": null,
-      "ticket_status": "票务待确认",
+      "price_min": 2100,
+      "price_max": 2100,
+      "ticket_status": "on_sale",
       "why": "以大乘寺障壁画等作品观察绘画与空间的关系，较一般传统美术展多一层空间视角。",
       "drawback": "传统日本美术为主，票价与购票状态待补核。",
       "source_url": "https://okyo2026-27.jp/",
@@ -3820,11 +3858,11 @@
         "空间",
         "艺术史"
       ],
-      "ticket_note": "会期已公布，票务待核。",
+      "ticket_note": "一般当日特展票2,100日元，特展+常设展2,740日元；11/27前售前売。每周一（1/4、1/11开放）、12/25–1/1、1/12休馆；前期至12/24，后期1/2–1/24。馆方线上Webket、ARTPASS、Asoview及售票处。",
       "bucket": "now",
       "category": "日本传统美术展览",
-      "ticket_url": null,
-      "ticket_sale_start": null,
+      "ticket_url": "https://www.edo-tokyo-museum.or.jp/information/guide/",
+      "ticket_sale_start": "2026-10-06",
       "ticket_deadline": null,
       "last_verified_at": "2026-12-19",
       "learning_features": {
@@ -3855,7 +3893,15 @@
             "艺术史"
           ]
         }
-      }
+      },
+      "release_history": [
+        {
+          "date": "2026-12-19",
+          "type": "ticket_update",
+          "url": "https://www.edo-tokyo-museum.or.jp/information/guide/",
+          "note": "馆方票务页核实当日票价与前后期、休馆。"
+        }
+      ]
     },
     {
       "id": "tcc2026-admuseum",
@@ -14037,7 +14083,7 @@
       "area": "原宿",
       "price_min": 1000,
       "price_max": 1000,
-      "ticket_status": "upcoming",
+      "ticket_status": "on_sale",
       "ticket_sale_start": null,
       "ticket_deadline": null,
       "announcement_date": null,
@@ -14059,7 +14105,7 @@
       ],
       "why": "从水野廬朝、五郷、歌川国虎等被遗忘的画师切入，策展角度清楚，作为年度全量盘点补录。",
       "drawback": "内容是纯日本浮世绘，你的既有反馈不足以支持高优先。",
-      "ticket_note": "12/24–1/5休馆；成人1000日元。",
+      "ticket_note": "12/24–1/5休馆；成人1000日元。馆方确认已开幕，具体购票方式按馆方。",
       "source_url": "https://www.ukiyoe-ota-muse.jp/schedule/",
       "ticket_url": null,
       "learning_features": {
@@ -15008,7 +15054,7 @@
       "ticket_sale_start": "2026-10-22",
       "ticket_deadline": null,
       "announcement_date": "2026-10-22",
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2026-12-19",
       "backfilled_from_archive": true,
       "release_history": [
         {
@@ -15033,7 +15079,7 @@
       ],
       "why": "扮演百货员工执行潜入任务，场景行动、角色互动与解谜结合，参与方式明确。",
       "drawback": "仅限20岁以上；需要理解日语指令，热门场次余票须即时确认。",
-      "ticket_note": "平日4000、周末及节假日4500日元，约70分钟，最多4人一组，仅限20岁以上。原公告至12/14，正式票务显示延长至12/27；逢周二休息，12/16起周二、周四休息。需智能手机，实时余票待核。",
+      "ticket_note": "平日4000、周末及节假日4500日元，约70分钟，最多4人一组，仅限20岁以上。官方总览再次确认延长至12/27；此前票务公布12/16起周二、周四休息。需智能手机，实时余票待核。",
       "source_url": "https://prtimes.jp/main/html/rd/p/000000083.000067263.html",
       "ticket_url": "https://www.machihack.com/tickets/750d297d-cfef-4ea4-b359-1ee306507a38",
       "learning_features": {
@@ -25096,7 +25142,7 @@
       "ticket_sale_start": null,
       "ticket_deadline": null,
       "announcement_date": "2026-11-05",
-      "last_verified_at": "2026-11-28",
+      "last_verified_at": "2026-12-19",
       "backfilled_from_archive": true,
       "release_history": [
         {
@@ -25104,6 +25150,12 @@
           "type": "official_announcement",
           "url": "https://prtimes.jp/main/html/rd/p/000000014.000141116.html",
           "note": "主办方发布原画及光、声音与动态影像展览详情。"
+        },
+        {
+          "date": "2026-12-19",
+          "type": "verification",
+          "url": "https://prtimes.jp/a/?c=141116&f=d141116-14-dab6d189333786818ad6a7f3027b0d1f.pdf&r=14#page=1",
+          "note": "通过主办方新闻稿PDF及年末休馆公告复核；票价免费。"
         }
       ],
       "recommendation": 72,
@@ -25113,9 +25165,9 @@
         "数字影像",
         "免费"
       ],
-      "why": "以济州岛日常为主题，展出画家李曰鐘原画，并将画面转化为结合光与声音的媒体影像。",
+      "why": "以济州岛日常为主题，展出7件原画，并将作品图像转化为光、音、动态影像的空间投影。",
       "drawback": "影像互动机制及身体参与深度未核实；开放日期以主办方为准。",
-      "ticket_note": "10–17时，周日、节假日、12/27–1/4及3/1休馆。免费信息待复核。",
+      "ticket_note": "10–17时；周日、节假日、12/27–1/4及3/1休馆；免费。官方新闻稿确认7件原画及光、音、动态影像投影。",
       "source_url": "https://www.koreanculture.jp/info_news_view.php?number=8597",
       "ticket_url": null,
       "learning_features": {
@@ -30107,6 +30159,236 @@
           ]
         }
       }
+    },
+    {
+      "id": "edohaku-wedding-furnishings-2026",
+      "title": "婚礼道具",
+      "bucket": "now",
+      "category": "日本工艺/生活文化",
+      "start_date": "2026-11-10",
+      "end_date": "2027-01-11",
+      "venue": "東京都江戸東京博物館 6階常設展示室内",
+      "area": "两国",
+      "price_min": 800,
+      "price_max": 800,
+      "ticket_status": "on_sale",
+      "ticket_sale_start": null,
+      "ticket_deadline": null,
+      "announcement_date": null,
+      "last_verified_at": "2026-12-19",
+      "backfilled_from_archive": true,
+      "release_history": [
+        {
+          "date": "2026-12-19",
+          "type": "verification",
+          "url": "https://www.edo-tokyo-museum.or.jp/s-exhibition/trousseau.html",
+          "note": "本轮从馆方当前清单发现，核对会期、会场、具体内容及票务。"
+        }
+      ],
+      "recommendation": 58,
+      "tags": [
+        "江户",
+        "婚礼",
+        "德川家",
+        "工艺"
+      ],
+      "why": "以德川家相关婚礼陈设为核心，展出饮食器、文具、化妆用具及漆器。",
+      "drawback": "规模为常设展内的专题角落。",
+      "ticket_note": "一般常设展800日元；周一休馆（1/4、1/11开放），12/25–1/1休馆；9:30–17:30，周六至19:30。",
+      "source_url": "https://www.edo-tokyo-museum.or.jp/s-exhibition/trousseau.html",
+      "ticket_url": "https://www.edo-tokyo-museum.or.jp/information/guide/",
+      "learning_features": {
+        "subjects": [
+          "武家婚礼",
+          "德川家",
+          "婚礼器具"
+        ],
+        "formats": [
+          "博物馆专题展示"
+        ],
+        "experiences": [
+          "器物鉴赏"
+        ],
+        "signals": [],
+        "content_profile": {
+          "art_regions": [
+            "日本传统艺术"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "periods": [
+            "江户"
+          ],
+          "media": [
+            "工艺",
+            "漆器",
+            "陶瓷"
+          ],
+          "art_traditions": [
+            "日本传统工艺"
+          ],
+          "content_focus": [
+            "馆藏精选",
+            "婚礼文化",
+            "生活文化史"
+          ]
+        }
+      }
+    },
+    {
+      "id": "edohaku-chushingura-ukiyoe-2026",
+      "title": "忠義のかたち―浮世絵に見る忠臣蔵―",
+      "bucket": "now",
+      "category": "浮世绘",
+      "start_date": "2026-11-25",
+      "end_date": "2026-12-20",
+      "venue": "東京都江戸東京博物館 5階常設展示室内",
+      "area": "两国",
+      "price_min": 800,
+      "price_max": 800,
+      "ticket_status": "on_sale",
+      "ticket_sale_start": null,
+      "ticket_deadline": null,
+      "announcement_date": null,
+      "last_verified_at": "2026-12-19",
+      "backfilled_from_archive": true,
+      "release_history": [
+        {
+          "date": "2026-12-19",
+          "type": "verification",
+          "url": "https://www.edo-tokyo-museum.or.jp/s-exhibition/chushingura.html",
+          "note": "本轮从馆方当前清单发现，核对会期、会场、具体内容及票务。"
+        }
+      ],
+      "recommendation": 58,
+      "tags": [
+        "江户",
+        "浮世绘",
+        "忠臣藏",
+        "歌川广重",
+        "歌川国芳"
+      ],
+      "why": "歌川广重与国芳等浮世绘表现《假名手本忠臣藏》复仇故事及江户时代的流行文化。",
+      "drawback": "展期仅剩2天；常设展内小型专题。",
+      "ticket_note": "一般常设展800日元；周一休馆，9:30–17:30，周六至19:30。",
+      "source_url": "https://www.edo-tokyo-museum.or.jp/s-exhibition/chushingura.html",
+      "ticket_url": "https://www.edo-tokyo-museum.or.jp/information/guide/",
+      "learning_features": {
+        "subjects": [
+          "忠臣藏",
+          "江户流行文化",
+          "复仇叙事"
+        ],
+        "formats": [
+          "博物馆专题展示"
+        ],
+        "experiences": [
+          "版画鉴赏"
+        ],
+        "signals": [],
+        "content_profile": {
+          "art_regions": [
+            "日本艺术"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "periods": [
+            "江户",
+            "19世纪"
+          ],
+          "media": [
+            "浮世绘",
+            "版画"
+          ],
+          "art_traditions": [
+            "浮世绘",
+            "日本传统美术"
+          ],
+          "content_focus": [
+            "馆藏精选",
+            "故事与图像"
+          ]
+        }
+      }
+    },
+    {
+      "id": "vik-muniz-waste-land-top-2026",
+      "title": "ヴィック・ムニーズ / ごみアートの奇跡",
+      "bucket": "now",
+      "category": "纪录片特别上映",
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-27",
+      "venue": "東京都写真美術館 1Fホール",
+      "area": "恵比寿",
+      "price_min": 1700,
+      "price_max": 1700,
+      "ticket_status": "on_sale",
+      "ticket_sale_start": "2026-12-12",
+      "ticket_deadline": null,
+      "announcement_date": null,
+      "last_verified_at": "2026-12-19",
+      "backfilled_from_archive": false,
+      "release_history": [
+        {
+          "date": "2026-12-19",
+          "type": "verification",
+          "url": "https://topmuseum.jp/movie/13329/",
+          "note": "本轮从馆方当前清单发现，核对会期、会场、具体内容及票务。"
+        }
+      ],
+      "recommendation": 64,
+      "tags": [
+        "艺术纪录片",
+        "巴西",
+        "垃圾回收",
+        "社会实践"
+      ],
+      "why": "纪录艺术家维克·穆尼兹在里约垃圾处理场与回收工人共同创作大型肖像的过程。",
+      "drawback": "98分钟固定座位电影观看，需留意场次和字幕。",
+      "ticket_note": "12/21休映；一般1,700日元。部分座位可在上映日前3天10时至前日23:59网上预约，另有当日票。全席指定。",
+      "source_url": "https://topmuseum.jp/movie/13329/",
+      "ticket_url": "https://topmuseum.jp/movie/13329/",
+      "learning_features": {
+        "subjects": [
+          "艺术创作",
+          "垃圾回收",
+          "社会实践"
+        ],
+        "formats": [
+          "纪录片放映"
+        ],
+        "experiences": [
+          "制作过程",
+          "观影"
+        ],
+        "signals": [],
+        "content_profile": {
+          "art_regions": [
+            "巴西当代艺术"
+          ],
+          "countries": [
+            "巴西"
+          ],
+          "periods": [
+            "当代"
+          ],
+          "media": [
+            "电影",
+            "摄影",
+            "混合材料"
+          ],
+          "art_traditions": [
+            "当代艺术"
+          ],
+          "content_focus": [
+            "艺术家专题",
+            "创作幕后",
+            "社会实践"
+          ]
+        }
+      }
     }
   ],
   "meta": {
@@ -30181,27 +30463,75 @@
         "url": "https://topmuseum.jp/schedule/",
         "checked_at": "2026-12-19T05:53:41.141Z",
         "status": "partial",
-        "inventory_count": null,
-        "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "inventory_count": 4,
+        "added_count": 1,
+        "missing_or_failure_reason": "当前展览及上映4项已逐项比对（12/1–11短片已结束，排除）；下一期与新闻仍未全量。",
+        "additional_checks": [
+          {
+            "url": "https://topmuseum.jp/annual_passport/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://topmuseum.jp/about/eyes/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://topmuseum.jp/current/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "アーティゾン美術館",
         "url": "https://www.artizon.museum/exhibition/",
         "checked_at": "2026-12-19T05:53:41.141Z",
         "status": "partial",
-        "inventory_count": null,
+        "inventory_count": 7,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "2027年度表7项均已匹配既有ID；新闻档案分页仍不全。",
+        "additional_checks": [
+          {
+            "url": "https://www.artizon.museum/exhibition/schedule",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.artizon.museum/news/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "森美術館",
         "url": "https://www.mori.art.museum/jp/exhibitions/",
         "checked_at": "2026-12-19T05:53:41.141Z",
         "status": "partial",
-        "inventory_count": null,
+        "inventory_count": 5,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "当前、子项目及未来展共5项匹配既有ID，新闻全量仍待核。",
+        "additional_checks": [
+          {
+            "url": "https://www.mori.art.museum/jp/exhibitions/index.html",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.mori.art.museum/jp/news/index.html",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "東京都現代美術館",
@@ -30210,7 +30540,33 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口无可用正文；定向官方/新闻或票务替代检索未覆盖全量。"
+        "missing_or_failure_reason": "本轮入口无可用正文；定向官方/新闻或票务替代检索未覆盖全量。",
+        "additional_checks": [
+          {
+            "url": "https://www.mot-art-museum.jp/exhibitions/motlineup_2026.pdf",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "failed",
+            "missing_or_failure_reason": "入口无可用正文；替代搜索或官方详情仍有待核。"
+          },
+          {
+            "url": "https://www.mot-art-museum.jp/events/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "failed",
+            "missing_or_failure_reason": "入口无可用正文；替代搜索或官方详情仍有待核。"
+          },
+          {
+            "url": "https://www.mot-art-museum.jp/news/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "failed",
+            "missing_or_failure_reason": "入口无可用正文；替代搜索或官方详情仍有待核。"
+          },
+          {
+            "url": "https://www.mot-art-museum.jp/press/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "failed",
+            "missing_or_failure_reason": "入口无可用正文；替代搜索或官方详情仍有待核。"
+          }
+        ]
       },
       {
         "name": "国立西洋美術館",
@@ -30237,7 +30593,21 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.nact.jp/exhibition_special/2027/diva2027/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.nact.jp/exhibition_special/2026/louvre2026/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "東京都美術館",
@@ -30264,7 +30634,21 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.sompo-museum.org/news/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.sompo-museum.org/press/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "三菱一号館美術館",
@@ -30273,7 +30657,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 1,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://mimt.jp/small-gallery/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "世田谷文学館",
@@ -30289,9 +30681,35 @@
         "url": "https://www.edo-tokyo-museum.or.jp/",
         "checked_at": "2026-12-19T05:53:41.141Z",
         "status": "partial",
-        "inventory_count": null,
-        "added_count": 1,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "inventory_count": 5,
+        "added_count": 3,
+        "missing_or_failure_reason": "当前及已列近期5项逐项比对；新增婚礼道具、忠臣藏及篤姫。年度后续和新闻仍未全量。",
+        "additional_checks": [
+          {
+            "url": "https://www.edo-tokyo-museum.or.jp/s-exhibition/schedule/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.edo-tokyo-museum.or.jp/s-exhibition/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.edo-tokyo-museum.or.jp/news/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.edo-tokyo-museum.or.jp/s-exhibition/okyo/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "アドミュージアム東京",
@@ -30300,7 +30718,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.admt.jp/communication/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "CREATIVE MUSEUM TOKYO",
@@ -30318,7 +30744,27 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=1255",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.tnm.jp/modules/r_db/index.php?controller=list&t=publication_news",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.tnm.jp/modules/r_press/index.php?controller=top",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "21_21 DESIGN SIGHT",
@@ -30336,7 +30782,21 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.azabudai-hills.com/azabudaihillsgallery/exhibition.html",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.azabudai-hills.com/azabudaihillsgallery/news.html",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "国立科学博物館",
@@ -30345,7 +30805,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.kahaku.go.jp/info/index.html",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "東京国立近代美術館",
@@ -30354,7 +30822,33 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口无可用正文；定向官方/新闻或票务替代检索未覆盖全量。"
+        "missing_or_failure_reason": "本轮入口无可用正文；定向官方/新闻或票务替代检索未覆盖全量。",
+        "additional_checks": [
+          {
+            "url": "https://www.momat.go.jp/exhibitions/572",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "failed",
+            "missing_or_failure_reason": "入口无可用正文；替代搜索或官方详情仍有待核。"
+          },
+          {
+            "url": "https://www.momat.go.jp/social-media",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "failed",
+            "missing_or_failure_reason": "入口无可用正文；替代搜索或官方详情仍有待核。"
+          },
+          {
+            "url": "https://www.momat.go.jp/press",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "failed",
+            "missing_or_failure_reason": "入口无可用正文；替代搜索或官方详情仍有待核。"
+          },
+          {
+            "url": "https://www.momat.go.jp/exhibitions/570",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "failed",
+            "missing_or_failure_reason": "入口无可用正文；替代搜索或官方详情仍有待核。"
+          }
+        ]
       },
       {
         "name": "NTT ICC",
@@ -30363,7 +30857,33 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.ntticc.or.jp/ja/exhibitions/theater/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.ntticc.or.jp/ja/exhibitions/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.ntticc.or.jp/ja/news/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.ntticc.or.jp/ja/press/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "WHAT MUSEUM",
@@ -30372,7 +30892,21 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口无可用正文；定向官方/新闻或票务替代检索未覆盖全量。"
+        "missing_or_failure_reason": "本轮入口无可用正文；定向官方/新闻或票务替代检索未覆盖全量。",
+        "additional_checks": [
+          {
+            "url": "https://what.warehouseofart.org/news_list",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "failed",
+            "missing_or_failure_reason": "入口无可用正文；替代搜索或官方详情仍有待核。"
+          },
+          {
+            "url": "https://what.warehouseofart.org/exhibitions_events_list",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "failed",
+            "missing_or_failure_reason": "入口无可用正文；替代搜索或官方详情仍有待核。"
+          }
+        ]
       },
       {
         "name": "六本木アートナイト",
@@ -30399,16 +30933,50 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.museum.or.jp/schedule",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.museum.or.jp/news",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "東京都庭園美術館",
         "url": "https://www.teien-art-museum.ne.jp/",
         "checked_at": "2026-12-19T05:53:41.141Z",
         "status": "partial",
-        "inventory_count": null,
+        "inventory_count": 5,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "当前及正式公布未来5项均匹配既有ID，新闻分页仍待核。",
+        "additional_checks": [
+          {
+            "url": "https://www.teien-art-museum.ne.jp/visit/passport/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.teien-art-museum.ne.jp/exhibition/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.teien-art-museum.ne.jp/news/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "六本木森官方",
@@ -30417,7 +30985,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.mori.art.museum/jp/news/2026/12/9192/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "TOKYO NODE",
@@ -30435,7 +31011,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://nexushall.chanel.com/news/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "上野の森美術館",
@@ -30444,16 +31028,44 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.ueno-mori.org/dr_pr/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.ueno-mori.org/exhibitions/article.cgi?id=12651051",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "太田記念美術館",
         "url": "https://www.ukiyoe-ota-muse.jp/schedule/",
         "checked_at": "2026-12-19T05:53:41.141Z",
         "status": "partial",
-        "inventory_count": null,
+        "inventory_count": 2,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "年度表仍有效2项均匹配既有ID，旧链接指向2016展，需下轮修复入口。",
+        "additional_checks": [
+          {
+            "url": "https://www.ukiyoe-ota-muse.jp/exhibition/schedule",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.ukiyoe-ota-muse.jp/exhibition",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "東京オペラシティ アートギャラリー",
@@ -30462,7 +31074,33 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 1,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.operacity.jp/ag/exh/upcoming_exhibitions/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.operacity.jp/topics?tag=4",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.operacity.jp/ag/press/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.operacity.jp/ag/exh/current_exhibitions/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "練馬区立美術館",
@@ -30471,7 +31109,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.neribun.or.jp/tomonokai/museum_m.html",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "ARTE TOKYO",
@@ -30489,7 +31135,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://panasonic.co.jp/ew/museum/exhibition/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "根津美術館",
@@ -30498,7 +31152,21 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.nezu-muse.or.jp/jp/events/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.nezu-muse.or.jp/jp/exhibitions/current/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "剧团四季",
@@ -30552,7 +31220,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://eplus.jp/sf/guide/eplusapp",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "ぴあ",
@@ -30561,7 +31237,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口无可用正文；定向官方/新闻或票务替代检索未覆盖全量。"
+        "missing_or_failure_reason": "本轮入口无可用正文；定向官方/新闻或票务替代检索未覆盖全量。",
+        "additional_checks": [
+          {
+            "url": "https://t.pia.jp/info/info-210304.jsp",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "failed",
+            "missing_or_failure_reason": "入口无可用正文；替代搜索或官方详情仍有待核。"
+          }
+        ]
       },
       {
         "name": "Asoview",
@@ -30597,7 +31281,21 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.enjoytokyo.jp/info/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.enjoytokyo.jp/form/press/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "Walkerplus",
@@ -30606,7 +31304,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.walkerplus.com/article_list/ar0313/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "森アーツセンターギャラリー",
@@ -30615,7 +31321,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://macg.roppongihills.com/news/index.html",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "failed",
+            "missing_or_failure_reason": "入口无可用正文；替代搜索或官方详情仍有待核。"
+          }
+        ]
       },
       {
         "name": "東京シティビュー",
@@ -30624,7 +31338,21 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://tcv.roppongihills.com/passport/index.html",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "failed",
+            "missing_or_failure_reason": "入口无可用正文；替代搜索或官方详情仍有待核。"
+          },
+          {
+            "url": "https://tcv.roppongihills.com/news/index.html",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "failed",
+            "missing_or_failure_reason": "入口无可用正文；替代搜索或官方详情仍有待核。"
+          }
+        ]
       },
       {
         "name": "劇団四季售票",
@@ -30633,7 +31361,21 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.shiki.jp/stage_schedule/lists/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          },
+          {
+            "url": "https://www.shiki.jp/navi/news/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "TAB最新",
@@ -30642,7 +31384,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.tokyoartbeat.com/articles/top",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "TAB新闻",
@@ -30651,7 +31401,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.tokyoartbeat.com/articles/categorySlug/tab-news",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "美術手帖",
@@ -30660,7 +31418,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://bijutsutecho.com/magazine/news",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "AnimeJapan",
@@ -30669,7 +31435,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.anime-japan.jp/news/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "東京ゲームショウ",
@@ -30678,7 +31452,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://tgs.cesa.or.jp/2026/news",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "東京文化",
@@ -30687,7 +31469,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.rekibun.or.jp/arts-report/",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "TAB展览",
@@ -30696,7 +31486,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.tokyoartbeat.com/articles/categorySlug/news",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "東京ビッグサイト",
@@ -30705,7 +31503,15 @@
         "status": "partial",
         "inventory_count": null,
         "added_count": 0,
-        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。"
+        "missing_or_failure_reason": "本轮入口正文可读；当前/未来、年度计划与新闻或完整分页尚未逐项全部比对。",
+        "additional_checks": [
+          {
+            "url": "https://www.bigsight.jp/visitor/event/search.php?page=2",
+            "checked_at": "2026-12-19T05:58:56.273Z",
+            "status": "partial",
+            "missing_or_failure_reason": "入口可读；未完成该入口所有条目及分页核对。"
+          }
+        ]
       },
       {
         "name": "サントリー美術館（已公布未来展）",
@@ -31542,6 +32348,19 @@
         "missing_information": "结束日期及可执行场次时间未公布；1/1开始予定，票务待发布。",
         "last_announcement_date": "2026-12-10",
         "notes": "；继承待查线索，本轮未确认有实质新公告。"
+      },
+      {
+        "source": "补充固定源入口与目录逐项比对",
+        "url": "https://www.edo-tokyo-museum.or.jp/s-exhibition/",
+        "checked_at": "2026-12-19T05:58:56.273Z",
+        "pages_checked": 74,
+        "oldest_date_seen": null,
+        "status": "partial",
+        "inventory_count": null,
+        "already_present_count": null,
+        "added_count": 3,
+        "missing_count": null,
+        "notes": "额外74个入口实际尝试，部分入口无正文或指向旧页；本轮对6个可读目录做进一步逐项比对，新入库3项；其他目录尚未完成全量核对。"
       }
     ],
     "coverage_audit_history": [
@@ -48903,7 +49722,7 @@
     "backfill_status": "partial",
     "feedback_learning_audit": {
       "status": "complete",
-      "checked_at": "2026-12-19T05:53:52.666Z",
+      "checked_at": "2026-12-19T05:58:56.273Z",
       "source_updated_at": "2026-12-13 11:20:57.587+00",
       "record_count": 237,
       "matched_count": 237,
@@ -49278,10 +50097,10 @@
     "last_run_summary": {
       "date": "2026-12-19",
       "original_count": 400,
-      "added_count": 26,
-      "added_now": 13,
+      "added_count": 29,
+      "added_now": 16,
       "added_future": 13,
-      "backfilled_count": 15,
+      "backfilled_count": 17,
       "added_ids": [
         "uo10-yurakucho-2026",
         "ai-for-all-komaba-2026",
@@ -49308,23 +50127,26 @@
         "wangshu-luwen-yu-watarium-2026",
         "kiriko-suntory-2027",
         "shiba-kokan-suntory-2027",
-        "urban-living-suntory-2027"
+        "urban-living-suntory-2027",
+        "edohaku-wedding-furnishings-2026",
+        "edohaku-chushingura-ukiyoe-2026",
+        "vik-muniz-waste-land-top-2026"
       ],
       "retained_due": 280,
-      "retained_verified": 136,
-      "retained_pending": 144,
+      "retained_verified": 140,
+      "retained_pending": 140,
       "status": "partial",
-      "notes": "已核新候选与可读既有活动；逐源完整分页、四入口和部分留存活动仍待核。"
+      "notes": "已核新候选与可读既有活动；逐源完整分页、四入口和部分留存活动仍待核。 追加复查74入口，补录江户博及写真美术馆3项。"
     },
     "retained_refresh_audit": {
-      "checked_at": "2026-12-19T05:53:41.141Z",
+      "checked_at": "2026-12-19T05:58:56.273Z",
       "status": "partial",
       "due_count": 280,
-      "core_source_checked_count": 136,
-      "pending_count": 144,
+      "core_source_checked_count": 140,
+      "pending_count": 140,
       "source_urls_attempted": 264,
       "ticket_pages_attempted": 75,
-      "notes": "先重试上轮7项，再核查到期活动独立入口。核心比对包含名称、会场、日期及已知价；仅HTTP可读不算成功；动态库存、完整场次仍须复核。未确认保留上次核验日。",
+      "notes": "先重试上轮7项，再核查到期活动独立入口。核心比对包含名称、会场、日期及已知价；仅HTTP可读不算成功；动态库存、完整场次仍须复核。未确认保留上次核验日。；追加替代入口复核FF、李曰鐘、潜入百货店及新进作家；潜入百货店动态余票仍待核。",
       "pending": [
         {
           "id": "tokyo-atlas-2026",
@@ -49335,16 +50157,8 @@
           "reason": "官方正文比对未完成：会场。保留原核验日。"
         },
         {
-          "id": "new-artists-vol23-topmuseum-2026",
-          "reason": "官方正文比对未完成：会场。保留原核验日。"
-        },
-        {
           "id": "uketsu-world-2026",
           "reason": "官方正文比对未完成：会场。保留原核验日。"
-        },
-        {
-          "id": "ff40th-2027",
-          "reason": "官方正文比对未完成：票价。保留原核验日。"
         },
         {
           "id": "gilbert-george-2027",
@@ -49623,10 +50437,6 @@
           "reason": "官方正文比对未完成：名称、会期。保留原核验日。"
         },
         {
-          "id": "sennyu-hyakkaten-asakusa-2026",
-          "reason": "原官方活动入口未返回可用正文；本轮日历/新闻替代未逐项确认"
-        },
-        {
           "id": "ccbt-daily-tous-les-jours-2026",
           "reason": "官方正文比对未完成：会场。保留原核验日。"
         },
@@ -49807,10 +50617,6 @@
           "reason": "官方正文比对未完成：会场。保留原核验日。"
         },
         {
-          "id": "lee-wal-jong-light-kcc-2026",
-          "reason": "官方正文比对未完成：名称、会场、票价。保留原核验日。"
-        },
-        {
           "id": "heliocentric-light-tennozu-2026",
           "reason": "原官方活动入口未返回可用正文；本轮日历/新闻替代未逐项确认"
         },
@@ -49910,11 +50716,9 @@
           "awt-the-quiet-kyobashi-2026"
         ],
         "still_pending_ids": [
-          "ff40th-2027",
           "awt-nobuko-tsuchiya-ace-2026",
           "awt-koji-kamoji-everyday-2026",
-          "awt-julianknxx-space-un-2026",
-          "lee-wal-jong-light-kcc-2026"
+          "awt-julianknxx-space-un-2026"
         ]
       }
     },
