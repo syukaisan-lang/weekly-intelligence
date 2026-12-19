@@ -1,4 +1,4 @@
-// Weekly v24: select current filtered articles and set reading status in bulk.
+// Weekly v24: explicit per-article multi-selection; never select unseen articles.
 (() => {
   const TRUSTED_STATUS_ORIGIN='human_v10';
   const DIRTY_SINCE_KEY='weekly_intelligence_dirty_since_v1';
@@ -20,18 +20,23 @@
     const id=card?.dataset?.bulkArticleId;if(id)return allRows().find(a=>String(a.id)===id)||null;
     const link=card?.querySelector('.article-title');if(!link)return null;
     const href=link.getAttribute('href'),title=link.textContent.trim();
-    return allRows().find(a=>a.url===href||a.title===title)||null;
+    return allRows().find(a=>a.url===href)||allRows().find(a=>a.title===title)||null;
   }
 
   function ensureStyle(){
     if(document.getElementById('weeklyBulkStatusStyle'))return;
     const style=document.createElement('style');style.id='weeklyBulkStatusStyle';style.textContent=`
       .bulk-status-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 14px;padding:10px 12px;border:1px solid var(--border,#d9dde5);border-radius:12px;background:var(--card,#fff)}
-      .bulk-select-all{display:inline-flex;align-items:center;gap:7px;font-weight:650;cursor:pointer}.bulk-select-all input,.bulk-card-check input{width:17px;height:17px;accent-color:currentColor}
+      .bulk-card-check input{width:20px;height:20px;accent-color:var(--accent,currentColor);margin:0;cursor:pointer}
       .bulk-status-bar select{min-height:34px;border:1px solid var(--border,#d9dde5);border-radius:8px;padding:4px 28px 4px 9px;background:inherit;color:inherit}
       .bulk-status-count{min-width:72px}.bulk-status-note{flex-basis:100%}
-      .bulk-card-check{display:inline-flex;align-items:center;justify-content:center;margin-right:8px;cursor:pointer;flex:0 0 auto}.article.bulk-selected{outline:2px solid rgba(79,70,229,.28);outline-offset:1px}
-      @media(max-width:700px){.bulk-status-bar{gap:8px}.bulk-status-bar .btn{min-height:34px}.bulk-status-note{font-size:11px}.bulk-card-check{margin-right:5px}}
+      body.weekly-priority-mode .bulk-card-check,.bulk-card-check{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;margin:-7px 2px -5px -7px;cursor:pointer;flex:0 0 auto}.article.bulk-selected{outline:2px solid var(--accent,#4f46e5);outline-offset:1px}
+      #weeklyBulkStatusBar{grid-template-columns:auto minmax(145px,1fr) auto auto!important;background:var(--panel,#fff)}
+      body.weekly-priority-mode:not(.weekly-bulk-open):not(.weekly-bulk-has-selection) #weeklyBulkStatusBar{display:none!important}
+      body.weekly-bulk-has-selection #weeklyBulkStatusBar{display:grid!important;position:fixed;bottom:12px;left:50%;transform:translateX(-50%);width:min(calc(100% - 24px),820px);box-sizing:border-box;z-index:10001;margin:0;box-shadow:0 5px 24px #0003}
+      body.weekly-bulk-has-selection #weeklyStickyStatus{display:none!important}
+      body.weekly-bulk-has-selection{padding-bottom:160px}
+      @media(max-width:700px){#weeklyBulkStatusBar{grid-template-columns:1fr 1fr!important}.bulk-status-bar .btn{min-height:40px}.bulk-status-note{font-size:11px}#weeklyBulkStatusBar select{grid-column:1/-1}#weeklyBulkStatusBar .bulk-status-count{grid-column:1/-1}body.weekly-bulk-has-selection #weeklyBulkStatusBar{bottom:max(8px,env(safe-area-inset-bottom))}}
     `;document.head.appendChild(style);
   }
 
@@ -41,8 +46,7 @@
     ensureStyle();
     bar=document.createElement('div');bar.id='weeklyBulkStatusBar';bar.className='bulk-status-bar';
     bar.innerHTML=`
-      <label class="bulk-select-all"><input id="bulkSelectCurrent" type="checkbox"><span id="bulkSelectCurrentLabel">全选当前文章</span></label>
-      <span id="bulkSelectedCount" class="pill bulk-status-count">已选 0</span>
+      <span id="bulkSelectedCount" class="pill bulk-status-count" aria-live="polite">已选 0 篇</span>
       <select id="bulkStatusTarget" aria-label="批量设定状态">
         <option value="read">设为：已读</option>
         <option value="later">设为：稍后看</option>
@@ -52,30 +56,21 @@
       </select>
       <button id="bulkApplyStatus" class="btn" type="button">应用到已选</button>
       <button id="bulkClearSelection" class="btn secondary" type="button">取消选择</button>
-      <span class="muted small bulk-status-note">“全选当前文章”包含当前视图和筛选条件命中的全部文章，即使尚未点“加载更多”。“保存状态”只修改阅读状态，不会批量写入 Notion。</span>
+      <span class="muted small bulk-status-note">逐篇勾选，可同时选择多篇。只修改已勾选的文章；未勾选的不变。“保存状态”不会批量写入 Notion。</span>
     `;
     list.insertAdjacentElement('beforebegin',bar);
 
-    const selectAll=bar.querySelector('#bulkSelectCurrent');
-    selectAll.addEventListener('change',()=>{
-      const ids=currentIds();
-      if(selectAll.checked)ids.forEach(id=>selected.add(id));else ids.forEach(id=>selected.delete(id));
-      annotateCards();updateBar();
-    });
     bar.querySelector('#bulkClearSelection').addEventListener('click',()=>{selected.clear();annotateCards();updateBar();});
     bar.querySelector('#bulkApplyStatus').addEventListener('click',applyBulkStatus);
     return bar;
   }
 
-  function updateBar(){
+  function updateBar(prune=true){
     const bar=ensureBar();if(!bar)return;
-    const ids=currentIds(),idSet=new Set(ids);
-    for(const id of [...selected])if(!idSet.has(id))selected.delete(id);
-    const n=ids.filter(id=>selected.has(id)).length;
-    const all=bar.querySelector('#bulkSelectCurrent');
-    all.checked=ids.length>0&&n===ids.length;all.indeterminate=n>0&&n<ids.length;all.disabled=!ids.length;
-    bar.querySelector('#bulkSelectCurrentLabel').textContent=`全选当前文章（${ids.length}）`;
-    bar.querySelector('#bulkSelectedCount').textContent=`已选 ${n}`;
+    if(prune&&selected.size){const idSet=new Set(currentIds());for(const id of [...selected])if(!idSet.has(id))selected.delete(id);}
+    const n=selected.size;
+    document.body.classList.toggle('weekly-bulk-has-selection',n>0);
+    bar.querySelector('#bulkSelectedCount').textContent=`已选 ${n} 篇`;
     bar.querySelector('#bulkApplyStatus').disabled=n===0;
     bar.querySelector('#bulkClearSelection').disabled=n===0;
   }
@@ -90,10 +85,10 @@
         const top=card.querySelector('.article-top');if(top)top.insertAdjacentElement('afterbegin',label);else card.insertAdjacentElement('afterbegin',label);
         label.querySelector('input').addEventListener('change',e=>{
           if(e.currentTarget.checked)selected.add(id);else selected.delete(id);
-          card.classList.toggle('bulk-selected',selected.has(id));updateBar();
+          card.classList.toggle('bulk-selected',selected.has(id));updateBar(false);
         });
       }
-      const input=label.querySelector('input');input.checked=selected.has(id);card.classList.toggle('bulk-selected',selected.has(id));
+      const input=label.querySelector('input');input.setAttribute('aria-label',`选择文章：${a.title||id}`);input.checked=selected.has(id);card.classList.toggle('bulk-selected',selected.has(id));
     });
   }
 
@@ -103,7 +98,7 @@
   }
 
   function applyBulkStatus(){
-    const ids=currentIds().filter(id=>selected.has(id));if(!ids.length)return;
+    const ids=currentIds().filter(id=>selected.has(id));if(ids.length!==selected.size){updateBar();annotateCards();toast('当前视图已变化，请确认剩余已勾选文章后再应用。');return;}if(!ids.length)return;
     const bar=ensureBar(),target=bar?.querySelector('#bulkStatusTarget')?.value||'read',label=STATUS_LABELS[target]||target;
     if(ids.length>=25&&!confirm(`把当前选中的 ${ids.length} 篇文章批量设为“${label}”？`))return;
     const now=Date.now();
@@ -126,11 +121,11 @@
 
   if(typeof renderArticles==='function'){
     const previousRender=renderArticles;
-    renderArticles=function(){const out=previousRender();annotateCards();updateBar();return out;};
+    renderArticles=function(){const out=previousRender();updateBar();annotateCards();return out;};
   }
 
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>{ensureBar();annotateCards();updateBar();});
-  else {ensureBar();annotateCards();updateBar();}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>{ensureBar();updateBar();annotateCards();});
+  else {ensureBar();updateBar();annotateCards();}
 
   window.weeklyBulkStatusV24={currentRows,selected,updateBar};
 })();
