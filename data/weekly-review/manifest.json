@@ -6,9 +6,9 @@
   "total": 566,
   "rule_screened": 566,
   "evidence_coverage": {
-    "full": 284,
+    "full": 285,
     "partial": 153,
-    "missing_or_unknown": 129
+    "missing_or_unknown": 128
   },
   "review_progress": {
     "reviewed": 157,
@@ -17,8 +17,8 @@
   },
   "latest_seen": "2026-12-21T05:58:15.730Z",
   "decisions": {
-    "摘要足够": 53,
-    "待核验": 403,
+    "摘要足够": 54,
+    "待核验": 402,
     "值得精读": 45,
     "跳过": 44,
     "值得阅读": 21
