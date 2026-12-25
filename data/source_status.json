@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T16:46:05.613156+00:00",
+  "generated_at": "2026-12-25T17:01:20.664514+00:00",
   "expected_sources": 15,
   "successful_sources": 15,
   "failed_sources": [],
-  "raw_new_count": 13,
-  "deduped_count": 11,
-  "deep_read_count": 10,
+  "raw_new_count": 2,
+  "deduped_count": 0,
+  "deep_read_count": 4,
   "sources": [
     {
       "name": "ECデータラボ | 株式会社Nint (ニント)",
@@ -22,7 +22,7 @@
     {
       "name": "ECのミカタ",
       "status": "ok",
-      "new_count": 1,
+      "new_count": 0,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
@@ -46,7 +46,7 @@
     {
       "name": "AdverTimes.（アドタイ） by 宣伝会議",
       "status": "ok",
-      "new_count": 7,
+      "new_count": 0,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
@@ -118,7 +118,7 @@
     {
       "name": "MarkeZine:新着一覧",
       "status": "ok",
-      "new_count": 3,
+      "new_count": 0,
       "error": null,
       "coverage_status": "partial",
       "coverage_methods": [
@@ -226,7 +226,7 @@
     "cold_count": 2296
   },
   "coverage_audit": {
-    "generated_at": "2026-12-25T16:44:55.037832+00:00",
+    "generated_at": "2026-12-25T16:59:40.372817+00:00",
     "retention_days": 45,
     "tracking_start": "2026-08-10",
     "enhanced_count": 2,
