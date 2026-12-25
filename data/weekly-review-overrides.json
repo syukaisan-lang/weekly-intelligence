@@ -8098,6 +8098,52 @@
       "review_version": 41,
       "two_pass": true,
       "reviewed_at": "2026-12-12T07:14:21.331Z"
+    },
+    "5356276813e270c9a6": {
+      "source_signature": "11718ecc",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "high",
+      "evidence": [
+        "今回新設されたコンテンツ「トレンドキーワード」では、今年注目された「うるツヤ」「Kビューティー」「頭皮ケア」などのトレンドワードから、おすすめの受賞アイテムが紹介されている。"
+      ],
+      "use": "美妆平台选品参考",
+      "gain": "新增趋势词与获奖名单",
+      "reason": "奖项公布而非销量或营销效果；反查正文无可迁移的对照或量化市场数据。",
+      "domain": "国内EC",
+      "reviewed_at": "2026-12-25T08:05:07Z"
+    },
+    "46b66ff5675bb433b5": {
+      "source_signature": "67f9ce60",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "high",
+      "evidence": [
+        "調査対象：unisize導入ECサイトでサイズレコメンドを利用したユーザー",
+        "合わせて69％（1057人）が、購入をためらうと回答している。"
+      ],
+      "use": "设计退货政策与商品详情页测试",
+      "gain": "1524份调查量化退货运费顾虑及渠道选择",
+      "reason": "原始调查核实；反查显示样本限尺码工具用户，属于意向而非实际转化，不能直接外推其他品类。",
+      "domain": "消费者研究",
+      "reviewed_at": "2026-12-25T08:05:07Z"
+    },
+    "64edfe9c145641581f": {
+      "source_signature": "9bfb75a6",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "skip",
+      "confidence": "high",
+      "evidence": [
+        "主催するナノベーションからは新たに公式セッションに登壇するスピーカーと、「伝説のマーケター」の登場が発表された。"
+      ],
+      "use": "无直接决策用途",
+      "gain": "旧活动嘉宾名单",
+      "reason": "正文为2024年活动预告，反查只有履历与预期议题，无实际演讲方法或实证。",
+      "domain": "营销活动",
+      "reviewed_at": "2026-12-25T08:05:07Z"
     }
   }
 }
