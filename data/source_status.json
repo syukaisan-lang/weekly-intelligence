@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T17:01:20.664514+00:00",
+  "generated_at": "2026-12-25T17:22:39.780063+00:00",
   "expected_sources": 15,
   "successful_sources": 15,
   "failed_sources": [],
   "raw_new_count": 2,
   "deduped_count": 0,
-  "deep_read_count": 4,
+  "deep_read_count": 2,
   "sources": [
     {
       "name": "ECデータラボ | 株式会社Nint (ニント)",
@@ -202,7 +202,7 @@
   "dedupe_version": "url+title-v1",
   "semantic_model_family": "multilingual-e5",
   "semantic_rescored_count": 3225,
-  "semantic_deep_read_count": 4,
+  "semantic_deep_read_count": 2,
   "adaptive_source_control": {
     "enabled": true,
     "window_days": 56,
@@ -226,7 +226,7 @@
     "cold_count": 2296
   },
   "coverage_audit": {
-    "generated_at": "2026-12-25T16:59:40.372817+00:00",
+    "generated_at": "2026-12-25T17:21:28.045845+00:00",
     "retention_days": 45,
     "tracking_start": "2026-08-10",
     "enhanced_count": 2,
