@@ -1,6 +1,6 @@
 {
   "meta": {
-    "snapshot_at": "2026-12-18T15:50:16.462737+00:00",
+    "snapshot_at": "2026-12-25T16:40:28.538171+00:00",
     "schema_version": 1,
     "encrypted_full_data": true,
     "source_count": 3,
@@ -8,7 +8,7 @@
     "rule_count": 0,
     "synthesis": "deterministic_candidates",
     "taxonomy_version": 4,
-    "classification_updated_at": "2026-12-18T15:50:16.788184+00:00"
+    "classification_updated_at": "2026-12-25T16:40:28.909686+00:00"
   },
   "sources": [
     {
@@ -73,7 +73,7 @@
     }
   ],
   "source_hashes": {
-    "19gBiQuP8kjMRkzhuNRXXKKZS7Cn-yKJUZdADPOYJDos": "ec645bd84f39015dd641c4bb52340002d0a0ec3f5ec8cf755773adbc33e074ee",
+    "19gBiQuP8kjMRkzhuNRXXKKZS7Cn-yKJUZdADPOYJDos": "4422db0139287bd7784a2cd2b8842c408233cbf2aeae292b37bf9684b682e511",
     "13nPr94W9YHfZi_SkFk1i38WAHdO8pdEq": "e5a45ffa2531e8a2260946bdd1b5f40a027bb53ffa29483650e9877538ccec6f",
     "1bBVlTpIodFbSLK8l2CsukALFdSq9m5hpxLHMK7liaug": "f5d6ba31a1dce80507fdae07c74e2f8b936c35228ee507b138415c688bbb6fd2"
   },
