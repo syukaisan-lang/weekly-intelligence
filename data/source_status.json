@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T06:16:23.789731+00:00",
+  "generated_at": "2026-12-26T13:30:28.277663+00:00",
   "expected_sources": 15,
   "successful_sources": 15,
   "failed_sources": [],
-  "raw_new_count": 13,
-  "deduped_count": 11,
-  "deep_read_count": 11,
+  "raw_new_count": 3,
+  "deduped_count": 1,
+  "deep_read_count": 2,
   "sources": [
     {
       "name": "ECデータラボ | 株式会社Nint (ニント)",
@@ -28,7 +28,7 @@
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 190,
+      "coverage_cached_count": 189,
       "coverage_errors": []
     },
     {
@@ -46,13 +46,13 @@
     {
       "name": "AdverTimes.（アドタイ） by 宣伝会議",
       "status": "ok",
-      "new_count": 6,
+      "new_count": 1,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 379,
+      "coverage_cached_count": 375,
       "coverage_errors": []
     },
     {
@@ -185,7 +185,7 @@
     {
       "name": "ITmedia ビジネスオンライン 最新記事一覧",
       "status": "ok",
-      "new_count": 7,
+      "new_count": 2,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
@@ -201,8 +201,8 @@
   },
   "dedupe_version": "url+title-v1",
   "semantic_model_family": "multilingual-e5",
-  "semantic_rescored_count": 3236,
-  "semantic_deep_read_count": 5,
+  "semantic_rescored_count": 3233,
+  "semantic_deep_read_count": 1,
   "adaptive_source_control": {
     "enabled": true,
     "window_days": 56,
@@ -222,11 +222,11 @@
   },
   "storage_lifecycle": {
     "hot_retention_days": 90,
-    "hot_count": 3317,
-    "cold_count": 2301
+    "hot_count": 3316,
+    "cold_count": 2303
   },
   "coverage_audit": {
-    "generated_at": "2026-12-26T06:14:52.565147+00:00",
+    "generated_at": "2026-12-26T13:29:04.143024+00:00",
     "retention_days": 45,
     "tracking_start": "2026-08-10",
     "enhanced_count": 2,
