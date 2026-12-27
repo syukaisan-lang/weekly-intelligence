@@ -8144,6 +8144,32 @@
       "reason": "正文为2024年活动预告，反查只有履历与预期议题，无实际演讲方法或实证。",
       "domain": "营销活动",
       "reviewed_at": "2026-12-25T08:05:07Z"
+    },
+    "7157c0c6bc86db934e": {
+      "source_signature": "957d1645",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "国内ECギフト施策検討",
+      "gain": "未確認",
+      "reason": "摘要仅说明平台功能推出，缓存正文是相关文章列表，缺少三平台适用商品、期限和订单流程的实际比较。已查楽天官方指南，外部资料尚未进入缓存。",
+      "domain": "国内EC",
+      "reviewed_at": "2026-12-27T06:02:40Z"
+    },
+    "df0d9dfa25ec8bdea0": {
+      "source_signature": "326292b8",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "uncertain",
+      "confidence": "low",
+      "evidence": [],
+      "use": "国内ECギフト施策検討",
+      "gain": "未確認",
+      "reason": "摘要调查数字被截断，正文为相关文章列表，缺少早割与当日需求的对照、样本及执行时间表；公开搜索未补足本文缓存证据。",
+      "domain": "国内EC",
+      "reviewed_at": "2026-12-27T06:02:40Z"
     }
   }
 }
