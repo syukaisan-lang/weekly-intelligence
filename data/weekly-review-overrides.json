@@ -8170,6 +8170,36 @@
       "reason": "摘要调查数字被截断，正文为相关文章列表，缺少早割与当日需求的对照、样本及执行时间表；公开搜索未补足本文缓存证据。",
       "domain": "国内EC",
       "reviewed_at": "2026-12-27T06:02:40Z"
+    },
+    "f8658b18dfba989e63": {
+      "source_signature": "e4699de6",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "medium",
+      "evidence": [
+        "※荷物追跡サイトに掲載された3600以上の配送業者、Trustpilot上の約1200件の被害者レビューなどを調査し、関連性は証拠に応じた確度で評価。"
+      ],
+      "use": "品牌防伪与客服风险提示",
+      "gain": "海外虚假物流调查提供风险线索",
+      "reason": "有调查范围和案例，但无日本发生率或防范成效，摘要足够",
+      "domain": "EC风险",
+      "reviewed_at": "2026-12-28T05:59:05Z"
+    },
+    "b6d7b7e65ed1642cb3": {
+      "source_signature": "1fac4a4a",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "recommend",
+      "confidence": "medium",
+      "evidence": [
+        "ブラックフライデー当日の購買額は、前週金曜日比でほぼ倍増（95%増）。取引件数は71%増、利用者数は49%増となった。"
+      ],
+      "use": "AI购物渠道测试与促销监测",
+      "gain": "实际交易额、件数及用户增长对照",
+      "reason": "Link实际交易而非搜索意向；仅限该钱包，不能推断日本整体市场或因果",
+      "domain": "AI与EC",
+      "reviewed_at": "2026-12-28T05:59:05Z"
     }
   }
 }
