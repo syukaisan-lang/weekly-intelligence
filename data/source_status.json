@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:18:27.086621+00:00",
+  "generated_at": "2027-01-01T17:39:14.113772+00:00",
   "expected_sources": 15,
   "successful_sources": 14,
   "failed_sources": [
@@ -8,9 +8,9 @@
       "error": "504 Server Error: Gateway Timeout for url: https://www.campaignjapan.com:443/RSS/rss.ashx?type=Category&ID=1019"
     }
   ],
-  "raw_new_count": 19,
-  "deduped_count": 17,
-  "deep_read_count": 18,
+  "raw_new_count": 3,
+  "deduped_count": 1,
+  "deep_read_count": 5,
   "sources": [
     {
       "name": "ECデータラボ | 株式会社Nint (ニント)",
@@ -51,13 +51,13 @@
     {
       "name": "AdverTimes.（アドタイ） by 宣伝会議",
       "status": "ok",
-      "new_count": 11,
+      "new_count": 0,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 370,
+      "coverage_cached_count": 368,
       "coverage_errors": []
     },
     {
@@ -99,13 +99,13 @@
     {
       "name": "EC業界ニュース・まとめ・コラム「eコマースコンバージョンラボ」",
       "status": "ok",
-      "new_count": 0,
+      "new_count": 1,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 40,
+      "coverage_cached_count": 41,
       "coverage_errors": []
     },
     {
@@ -130,7 +130,7 @@
         "feed_cache",
         "markezine_feeder"
       ],
-      "coverage_cached_count": 312,
+      "coverage_cached_count": 310,
       "coverage_errors": [
         "article_listing: 403 Client Error: Forbidden for url: https://markezine.jp/article",
         "column_listing: 403 Client Error: Forbidden for url: https://markezine.jp/article/t/%E3%82%B3%E3%83%A9%E3%83%A0"
@@ -139,7 +139,7 @@
     {
       "name": "Agenda note (アジェンダノート)",
       "status": "ok",
-      "new_count": 3,
+      "new_count": 0,
       "error": null,
       "coverage_status": "enhanced",
       "coverage_methods": [
@@ -148,7 +148,7 @@
         "serialization_listing",
         "conference_listing"
       ],
-      "coverage_cached_count": 54,
+      "coverage_cached_count": 53,
       "coverage_errors": []
     },
     {
@@ -190,13 +190,13 @@
     {
       "name": "ITmedia ビジネスオンライン 最新記事一覧",
       "status": "ok",
-      "new_count": 5,
+      "new_count": 2,
       "error": null,
       "coverage_status": "cached",
       "coverage_methods": [
         "feed_cache"
       ],
-      "coverage_cached_count": 299,
+      "coverage_cached_count": 298,
       "coverage_errors": []
     }
   ],
@@ -206,8 +206,8 @@
   },
   "dedupe_version": "url+title-v1",
   "semantic_model_family": "multilingual-e5",
-  "semantic_rescored_count": 3044,
-  "semantic_deep_read_count": 5,
+  "semantic_rescored_count": 3045,
+  "semantic_deep_read_count": 4,
   "adaptive_source_control": {
     "enabled": true,
     "window_days": 56,
@@ -227,11 +227,11 @@
   },
   "storage_lifecycle": {
     "hot_retention_days": 90,
-    "hot_count": 3044,
+    "hot_count": 3045,
     "cold_count": 2684
   },
   "coverage_audit": {
-    "generated_at": "2027-01-01T07:16:47.318845+00:00",
+    "generated_at": "2027-01-01T17:37:34.689685+00:00",
     "retention_days": 45,
     "tracking_start": "2026-08-10",
     "enhanced_count": 2,
