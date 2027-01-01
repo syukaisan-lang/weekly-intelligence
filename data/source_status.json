@@ -1,16 +1,16 @@
 {
-  "generated_at": "2027-01-01T18:01:37.564274+00:00",
+  "generated_at": "2027-01-01T20:06:25.608604+00:00",
   "expected_sources": 15,
   "successful_sources": 14,
   "failed_sources": [
     {
       "name": "Campaign Japan 日本 - 深層",
-      "error": "504 Server Error: Gateway Timeout for url: https://www.campaignjapan.com:443/RSS/rss.ashx?type=Category&ID=1019"
+      "error": "503 Server Error: Service Unavailable for url: https://www.campaignjapan.com:443/RSS/rss.ashx?type=Category&ID=1019"
     }
   ],
   "raw_new_count": 2,
   "deduped_count": 0,
-  "deep_read_count": 2,
+  "deep_read_count": 3,
   "sources": [
     {
       "name": "ECデータラボ | 株式会社Nint (ニント)",
@@ -64,12 +64,12 @@
       "name": "Campaign Japan 日本 - 深層",
       "status": "failed",
       "new_count": 0,
-      "error": "504 Server Error: Gateway Timeout for url: https://www.campaignjapan.com:443/RSS/rss.ashx?type=Category&ID=1019",
+      "error": "503 Server Error: Service Unavailable for url: https://www.campaignjapan.com:443/RSS/rss.ashx?type=Category&ID=1019",
       "coverage_status": "partial",
       "coverage_methods": [],
       "coverage_cached_count": 0,
       "coverage_errors": [
-        "feed_cache: 503 Server Error: Service Unavailable for url: https://www.campaignjapan.com:443/RSS/rss.ashx?type=Category&ID=1019"
+        "feed_cache: 504 Server Error: Gateway Timeout for url: https://www.campaignjapan.com:443/RSS/rss.ashx?type=Category&ID=1019"
       ]
     },
     {
@@ -207,7 +207,7 @@
   "dedupe_version": "url+title-v1",
   "semantic_model_family": "multilingual-e5",
   "semantic_rescored_count": 3045,
-  "semantic_deep_read_count": 2,
+  "semantic_deep_read_count": 3,
   "adaptive_source_control": {
     "enabled": true,
     "window_days": 56,
@@ -231,7 +231,7 @@
     "cold_count": 2684
   },
   "coverage_audit": {
-    "generated_at": "2027-01-01T18:00:03.669808+00:00",
+    "generated_at": "2027-01-01T20:05:02.885946+00:00",
     "retention_days": 45,
     "tracking_start": "2026-08-10",
     "enhanced_count": 2,
