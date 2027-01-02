@@ -221,7 +221,7 @@
       "why": "虽然演出在明年，但已经开售；这种高制作规模、强现场感的项目应该提前进入关注池，而不是等到活动周才发现。",
       "drawback": "价格明显高于普通展览，且台场从东京西侧出发时间较长；座位选择会显著影响体验。",
       "ticket_note": "追加场（2027/4/27–6/20）一般销售12/5 10:00开始；普通场次余票以正式售票页为准。",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000037.000018172.html",
+      "source_url": "https://www.cirque-japan.jp/",
       "ticket_url": "https://l-tike.com/event/kooza/tokyo/",
       "learning_features": {
         "subjects": [
@@ -249,7 +249,7 @@
           "content_focus": []
         }
       },
-      "last_verified_at": "2026-12-19",
+      "last_verified_at": "2027-01-02",
       "release_history": [
         {
           "date": "2026-10-31",
@@ -2887,7 +2887,7 @@
       "ticket_note": "会期已公布，票务待确认。",
       "source_url": "https://www.ejrcf.or.jp/gallery/exhibition.html",
       "ticket_url": null,
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "announcement_date": null,
       "learning_features": {
         "subjects": [
@@ -3734,7 +3734,7 @@
       "price_min": null,
       "price_max": null,
       "ticket_status": "票务待确认",
-      "why": "意大利风景画与日本早期洋画的关系，适合西方艺术与文化交流方向。",
+      "why": "意大利风景画与日本早期洋画的关系，适合西方艺术与文化交流方向。；同期小企画展包含《四月》《雲》与日本近代洋画。",
       "drawback": "普通票价和开售状态待补核。",
       "source_url": "https://mimt.jp/ex_sp/fontanesi/teaser/",
       "tags": [
@@ -3743,7 +3743,7 @@
         "风景画",
         "文化交流"
       ],
-      "ticket_note": "会期已公布，普通票务待本轮补核；不要沿用已结束展览的票务。",
+      "ticket_note": "会期已公布，普通票务待本轮补核；不要沿用已结束展览的票务。；馆方小企画展为特別章，详情：https://mimt.jp/small-gallery/",
       "bucket": "now",
       "category": "西方艺术展览",
       "ticket_url": null,
@@ -6414,7 +6414,7 @@
       "ticket_sale_start": null,
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": true,
       "release_history": [
         {
@@ -6432,7 +6432,7 @@
       "why": "野口英世与感染症研究，连接科学史和当代公共卫生。",
       "drawback": "科学史资料为主，未核实互动项目。",
       "ticket_note": "成人常设展入馆料630；特企观看方式与预约另核。",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000001270.000047048.html",
+      "source_url": "https://www.kahaku.go.jp/tenji-event/nid00003997.html",
       "ticket_url": null,
       "learning_features": {
         "subjects": [
@@ -6545,7 +6545,7 @@
       "ticket_sale_start": "2026-10-03",
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": true,
       "release_history": [
         {
@@ -6828,7 +6828,7 @@
       "ticket_sale_start": null,
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": true,
       "release_history": [
         {
@@ -7511,7 +7511,7 @@
       "ticket_sale_start": "2026-10-05",
       "ticket_deadline": "2027-03-31",
       "announcement_date": "2026-10-05",
-      "last_verified_at": "2026-12-26",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": false,
       "release_history": [
         {
@@ -7699,7 +7699,7 @@
       "ticket_sale_start": null,
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": true,
       "release_history": [
         {
@@ -7718,7 +7718,7 @@
       "why": "官方当前清单确认梵高与雷诺阿作品的保存修复主题展示。",
       "drawback": "小型馆藏展示；专项费用和首次公告日期未核。",
       "ticket_note": "官方当前展页确认2026-06-30至2027-01-11；价格待核。",
-      "source_url": "https://www.nmwa.go.jp/en/exhibitions/",
+      "source_url": "https://www.nmwa.go.jp/jp/exhibitions/2026showa100.html",
       "ticket_url": null,
       "learning_features": {
         "subjects": [
@@ -12023,7 +12023,7 @@
       "ticket_sale_start": null,
       "ticket_deadline": null,
       "announcement_date": "2026-10-05",
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": true,
       "release_history": [
         {
@@ -12044,7 +12044,7 @@
       "why": "传统视觉作品与光、布、镜面装置并置，重点是时间与观看空间。",
       "drawback": "具体作品、休馆日及票务细则请在决定前查看官方。",
       "ticket_note": "免费；周一及12/21–1/11休馆；周二至六11–19，周日祝日11–18。",
-      "source_url": "https://gallery.shiseido.com/jp/exhibition/tag_exhibition/future/",
+      "source_url": "https://gallery.shiseido.com/jp/exhibition/10043/",
       "ticket_url": null,
       "learning_features": {
         "subjects": [
@@ -12913,7 +12913,7 @@
       "ticket_sale_start": null,
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": false,
       "release_history": [
         {
@@ -12933,7 +12933,7 @@
       "why": "与森万里子特展同馆的独立项目，保留内容画像与关联关系。",
       "drawback": "具体作品、休馆日及票务细则请在决定前查看官方。",
       "ticket_note": "须持当日有效森美术馆门票；一般在线/现场、平日/假日2600–3000，特价或前售另核。",
-      "source_url": "https://www.mori.art.museum/jp/exhibitions/moricaf2026/index.html",
+      "source_url": "https://www.mori.art.museum/jp/exhibitions/moricaf2026/",
       "ticket_url": null,
       "learning_features": {
         "subjects": [
@@ -13198,7 +13198,7 @@
       "ticket_sale_start": null,
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": false,
       "release_history": [
         {
@@ -13223,7 +13223,7 @@
       "why": "已公布东京巡演进入未来池，不因尚未一般销售排除。",
       "drawback": "具体作品、休馆日及票务细则请在决定前查看官方。",
       "ticket_note": "1/9 13时开演、12:15开场，成人A席5000/S席7000。RISURU官方列11/2 10时一般销售、首日仅电话；四季渠道旧记录10/31尚未重新核得，不把渠道日期合并成统一开售日。",
-      "source_url": "https://www.shiki.jp/release_list/",
+      "source_url": "https://www.shiki.jp/applause/roba/ticket_schedule/",
       "ticket_url": "https://risuru.hall-info.jp/event/zaidan.html",
       "learning_features": {
         "subjects": [
@@ -13265,7 +13265,7 @@
       "ticket_sale_start": "2026-12-05",
       "ticket_deadline": null,
       "announcement_date": "2026-09-30",
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": true,
       "release_history": [
         {
@@ -13303,7 +13303,7 @@
       "why": "机器人教师与学生相处的故事，以现场音乐剧呈现。",
       "drawback": "具体作品、休馆日及票务细则请在决定前查看官方。",
       "ticket_note": "约2小时。成人一般8000日元，四季之会7000日元。会员11/28先行，一般12/5开售，余票按场次确认。",
-      "source_url": "https://www.shiki.jp/applause/elcos/ticket_schedule/",
+      "source_url": "https://www.shiki.jp/applause/elcos/",
       "ticket_url": null,
       "learning_features": {
         "subjects": [
@@ -15974,7 +15974,7 @@
       "ticket_sale_start": "2026-07-25",
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": false,
       "release_history": [
         {
@@ -15994,8 +15994,8 @@
       ],
       "why": "机器人、家庭、旅途；以音乐剧、现场演出呈现，具体内容与形式已由正式来源确认。",
       "drawback": "日语对白与歌曲理解影响体验；喜欢音乐剧形式并不等于喜欢本剧题材。",
-      "ticket_note": "一般销售7/25已开始；会员先行为7/18，非同一销售阶段。成人座位价格和具体余票需按场次确认。常规场至2/12，2/13为千秋乐。",
-      "source_url": "https://www.shiki.jp/applause/robot/",
+      "ticket_note": "一般销售7/25已开始；会员先行为7/18，非同一销售阶段。成人座位价格和具体余票需按场次确认。常规场至2/12，2/13为千秋乐。；自由劇場2/13千秋乐，官方目前说明2/12公演分前售；千秋乐票务另核。",
+      "source_url": "https://cms.shiki.jp/applause/robot/",
       "ticket_url": "https://www.shiki.jp/applause/robot/",
       "learning_features": {
         "subjects": [
@@ -17078,7 +17078,7 @@
       "ticket_sale_start": "2026-10-08",
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": false,
       "release_history": [
         {
@@ -17097,7 +17097,7 @@
       "why": "小王子、文学与插画；以文学展览呈现，具体内容与形式已由正式来源确认。",
       "drawback": "文学叙事、展览与景观体验结合；不可据此推定身体互动。",
       "ticket_note": "线上2200、现场2400日元；双人3000日元方案至12/25，另有饮品套票。10–22时，末次21:30；含展望区。",
-      "source_url": "https://tcv.roppongihills.com/jp/exhibitions/hoshinooujisama/index.html",
+      "source_url": "https://tcv.roppongihills.com/jp/exhibitions/hoshinooujisama/06/index.html",
       "ticket_url": null,
       "learning_features": {
         "subjects": [
@@ -17150,7 +17150,7 @@
       "ticket_sale_start": null,
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": false,
       "release_history": [
         {
@@ -17230,7 +17230,7 @@
       "ticket_sale_start": null,
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": false,
       "release_history": [
         {
@@ -17249,7 +17249,7 @@
       "why": "雏人形、源氏绘；以美术馆特展呈现，具体内容与形式已由正式来源确认。",
       "drawback": "题材匹配度因人而异；出发前确认开放日与预约要求。",
       "ticket_note": "会期、场馆及核心内容已明确；价格或销售状态尚未核实。",
-      "source_url": "https://www.seikado.or.jp/exhibition/schedule/",
+      "source_url": "https://www.seikado.or.jp/xo_event/%E3%81%8A%E3%81%B2%E3%81%AA%E3%81%95%E3%81%BE%E3%81%A8%E6%B5%AE%E4%B8%96%E7%B5%B5%E3%81%AE%E6%BA%90%E6%B0%8F%E7%B5%B5/",
       "ticket_url": null,
       "learning_features": {
         "subjects": [
@@ -20208,7 +20208,7 @@
       "ticket_sale_start": null,
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-11-07",
+      "last_verified_at": "2027-01-02",
       "first_seen_at": "2026-11-07",
       "backfilled_from_archive": true,
       "release_history": [
@@ -20229,7 +20229,7 @@
       "why": "绘画、素描与井的装置连接迁移、战争记忆与日常生存。",
       "drawback": "安静、概念性的观看方式，作品规模有限。",
       "ticket_note": "11–19时，日月及节假日休；AWT时段另确认。",
-      "source_url": "https://www.takeninagawa.com/en/exhibitions/15242/",
+      "source_url": "https://www.takeninagawa.com/exhibitions/15283/",
       "ticket_url": null,
       "learning_features": {
         "subjects": [
@@ -20499,7 +20499,7 @@
       "title": "Julianknxx How Much Light Must I Consume?",
       "bucket": "now",
       "category": "画廊展览",
-      "start_date": "2026-11-05",
+      "start_date": "2026-11-04",
       "end_date": "2027-01-24",
       "venue": "space Un",
       "area": "南青山",
@@ -20509,7 +20509,7 @@
       "ticket_sale_start": null,
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-11-14",
+      "last_verified_at": "2027-01-02",
       "first_seen_at": "2026-11-07",
       "backfilled_from_archive": true,
       "release_history": [
@@ -20518,6 +20518,12 @@
           "type": "verification",
           "url": "https://spaceun.tokyo/exhibition_event/708/",
           "note": "补充收集：官方或正式票务明确会期、东京会场、公众参与方式及核心内容后入库；核验日不推定首次公告日。"
+        },
+        {
+          "date": "2027-01-02",
+          "type": "date_correction",
+          "source_url": "https://spaceun.tokyo/en/",
+          "note": "官方会场确认11/4开幕"
         }
       ],
       "recommendation": 82,
@@ -20529,7 +20535,7 @@
       "why": "通过歌声、诗与影像传递口述历史，明确以声音作为文化记忆的媒介。",
       "drawback": "以影像聆听为主；11/6相关现场演出已经结束。",
       "ticket_note": "馆方当前页标11/5开展，优先于媒体11/4含开幕活动的写法；水–日12–19，月火休。",
-      "source_url": "https://spaceun.tokyo/exhibition_event/708/",
+      "source_url": "https://spaceun.tokyo/en/",
       "ticket_url": null,
       "learning_features": {
         "subjects": [
@@ -20725,7 +20731,7 @@
       "ticket_sale_start": "2027-01-04",
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "first_seen_at": "2026-11-07",
       "backfilled_from_archive": false,
       "release_history": [
@@ -20751,8 +20757,8 @@
       ],
       "why": "出版社、艺术家与画廊直接交流，围绕艺术书、ZINE及出版文化。",
       "drawback": "展售性质较强；不是1/21–31连续开放。",
-      "ticket_note": "1/4中午计划开售，指定时段预约，1100日元另收165日元手续费，不可退改。1/21–24及1/29–31，两期首日12–19时，其余11–18时。",
-      "source_url": "https://www.mot-art-museum.jp/exhibitions/tokyo-art-book-fair-2026/",
+      "ticket_note": "1/4中午计划开售，指定时段预约，1100日元另收165日元手续费，不可退改。1/21–24及1/29–31，两期首日12–19时，其余11–18时。；实际开放为1/21–24及1/29–31两周末，1/25–28不按会期连续开放。",
+      "source_url": "https://tokyoartbookfair.com/news/16103/",
       "ticket_url": null,
       "learning_features": {
         "subjects": [
@@ -21845,7 +21851,7 @@
       "ticket_sale_start": "2026-11-25",
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-12-19",
+      "last_verified_at": "2027-01-02",
       "first_seen_at": "2026-11-07",
       "backfilled_from_archive": false,
       "release_history": [
@@ -21865,7 +21871,7 @@
       "why": "演员与不同日期嘉宾组成的剧场音乐会，适合对演唱者和音乐剧歌曲有兴趣时选择。",
       "drawback": "日语演出、座位和演员场次影响体验；余票与演出时长须购票前确认。",
       "ticket_note": "全席13000；11/25一般销售。先行抽选/先着仅TOHO-ONE Premium会员，普通一般销售与先行分开。休演与嘉宾看日历。",
-      "source_url": "https://www.tohostage.com/ever_after/",
+      "source_url": "https://naotokaiho.com/contents/1094777",
       "ticket_url": null,
       "learning_features": {
         "subjects": [
@@ -21905,7 +21911,7 @@
       "ticket_sale_start": "2027-01-16",
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-12-19",
+      "last_verified_at": "2027-01-02",
       "first_seen_at": "2026-11-07",
       "backfilled_from_archive": false,
       "release_history": [
@@ -24890,7 +24896,7 @@
       "ticket_deadline": null,
       "backfilled_from_archive": false,
       "announcement_date": "2026-11-19",
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "id": "dig-shibuya-2027",
       "title": "DIG SHIBUYA 2027",
       "category": "科技×城市艺术",
@@ -24911,7 +24917,7 @@
       "why": "包含跨屏幕城市数字艺术、户外现场演出及AR导览，各项目参与方式不同。",
       "drawback": "具体项目时段、会场及预约条件各异，部分尚待公布；午夜屏幕展交通需提前确认。",
       "ticket_note": "总项目价格与预约规则不统一；以具体项目官方公告为准。",
-      "source_url": "https://prtimes.jp/main/html/rd/p/000000021.000131142.html",
+      "source_url": "https://digshibuya.com/",
       "ticket_url": null,
       "release_history": [
         {
@@ -27584,7 +27590,9 @@
       "learning_features": {
         "subjects": [
           "身体自主",
-          "医疗与技术"
+          "医疗与技术",
+          "精神健康与照护",
+          "细胞培养"
         ],
         "formats": [
           "群展"
@@ -27602,14 +27610,18 @@
             "当代"
           ],
           "media": [
-            "跨媒体"
+            "影像装置",
+            "装置",
+            "生物艺术"
           ],
           "art_traditions": [
             "媒体艺术"
           ],
           "content_focus": [
             "身体自主",
-            "医疗与技术"
+            "医疗与技术",
+            "照护制度",
+            "身体伦理"
           ]
         }
       }
@@ -27847,7 +27859,7 @@
       "ticket_sale_start": null,
       "ticket_deadline": null,
       "announcement_date": null,
-      "last_verified_at": "2026-12-19",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": false,
       "release_history": [
         {
@@ -28064,7 +28076,7 @@
       "ticket_sale_start": null,
       "ticket_deadline": null,
       "announcement_date": "2026-12-09",
-      "last_verified_at": "2026-12-12",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": false,
       "release_history": [
         {
@@ -28082,12 +28094,14 @@
       "why": "以人物自然神态和日常风景为线索回顾川岛小鸟的摄影。",
       "drawback": "年度计划尚未列出完整作品清单。",
       "ticket_note": "票价与开售时间待核。",
-      "source_url": "https://www.operacity.jp/ag/press/pdf/261209_2027sch.pdf",
+      "source_url": "https://www.operacity.jp/ag/press/pdf/261209_2027sch.pdf#page=2",
       "ticket_url": null,
       "learning_features": {
         "subjects": [
           "人像",
-          "日常风景"
+          "日常风景",
+          "肖像摄影",
+          "生活摄影"
         ],
         "formats": [
           "艺术家个展"
@@ -28098,7 +28112,7 @@
         "signals": [],
         "content_profile": {
           "art_regions": [
-            "日本艺术"
+            "日本摄影"
           ],
           "countries": [
             "日本"
@@ -29822,7 +29836,7 @@
       "ticket_sale_start": null,
       "ticket_deadline": null,
       "announcement_date": "2025-12-05",
-      "last_verified_at": "2026-12-19",
+      "last_verified_at": "2027-01-02",
       "backfilled_from_archive": true,
       "release_history": [
         {
@@ -29847,7 +29861,7 @@
       "why": "北欧功能主义设计，观察战后日常器皿的形态、材料与普适性。",
       "drawback": "主要为实体设计实物欣赏。",
       "ticket_note": "年度计划已核；本轮未核实完整票价及开售。",
-      "source_url": "https://www.operacity.jp/ag/press/pdf/251205_2026sch.pdf",
+      "source_url": "https://www.operacity.jp/ag/exh306/j/visitus.php",
       "ticket_url": null,
       "learning_features": {
         "subjects": [
@@ -31156,10 +31170,10 @@
         "signals": [],
         "content_profile": {
           "art_regions": [
-            "日本艺术"
+            "当代摄影",
+            "苏格兰视觉文化"
           ],
           "countries": [
-            "日本",
             "英国"
           ],
           "periods": [
@@ -31172,7 +31186,8 @@
             "当代摄影"
           ],
           "content_focus": [
-            "艺术家专题"
+            "艺术家专题",
+            "自然与人的关系"
           ]
         }
       }
@@ -32897,6 +32912,307 @@
           ]
         }
       }
+    },
+    {
+      "id": "mimt-kyoto-seasons-2027",
+      "title": "京都国立近代美術館所蔵作品にみる 京（みやこ）のくらし――二十四節気を愉しむ",
+      "bucket": "future",
+      "category": "艺术展览",
+      "start_date": "2027-06-18",
+      "end_date": "2027-09-12",
+      "venue": "三菱一号館美術館",
+      "area": "丸の内",
+      "price_min": null,
+      "price_max": null,
+      "ticket_status": "unconfirmed",
+      "ticket_sale_start": null,
+      "ticket_deadline": null,
+      "announcement_date": "2026-06-11",
+      "last_verified_at": "2027-01-02",
+      "first_seen_at": "2027-01-02",
+      "backfilled_from_archive": true,
+      "release_history": [
+        {
+          "date": "2026-06-11",
+          "type": "announcement",
+          "source_url": "https://mimt.jp/blog/museum/19770/"
+        }
+      ],
+      "recommendation": 70,
+      "tags": [
+        "京都生活文化",
+        "二十四节气",
+        "自然与艺术"
+      ],
+      "why": "通过京都国立近代美术馆馆藏中关于自然、草花、节庆和生活的作品呈现二十四节气；馆藏专题首次在东京介绍。",
+      "drawback": "前后期换展，票务、完整作品清单待公布。",
+      "ticket_note": "前期至8/1、后期自8/4；成人门票和开售日待公布。",
+      "source_url": "https://mimt.jp/blog/museum/19770/",
+      "ticket_url": null,
+      "learning_features": {
+        "subjects": [
+          "京都生活文化",
+          "二十四节气",
+          "自然与艺术"
+        ],
+        "formats": [
+          "美术馆特展"
+        ],
+        "experiences": [
+          "馆藏精选"
+        ],
+        "signals": [],
+        "content_profile": {
+          "art_regions": [
+            "日本艺术"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "periods": [
+            "近代",
+            "20世纪"
+          ],
+          "media": [
+            "绘画",
+            "陶艺",
+            "工艺"
+          ],
+          "art_traditions": [
+            "日本近代美术",
+            "日本工艺"
+          ],
+          "content_focus": [
+            "馆藏精选",
+            "四季与生活"
+          ]
+        }
+      }
+    },
+    {
+      "id": "momat-collection-2027-spring",
+      "title": "MOMATコレクション（2027.2.9–5.9）",
+      "bucket": "future",
+      "category": "艺术展览",
+      "start_date": "2027-02-09",
+      "end_date": "2027-05-09",
+      "venue": "東京国立近代美術館",
+      "area": "竹橋",
+      "price_min": 1000,
+      "price_max": 1000,
+      "ticket_status": "unconfirmed",
+      "ticket_sale_start": null,
+      "ticket_deadline": null,
+      "announcement_date": null,
+      "last_verified_at": "2027-01-02",
+      "first_seen_at": "2027-01-02",
+      "backfilled_from_archive": true,
+      "release_history": [
+        {
+          "date": "2027-01-02",
+          "type": "archive_verification",
+          "announcement_month": "2026-10",
+          "source_url": "https://www.momat.go.jp/wp-content/uploads/2026/10/MOMAT_2027schedule_release_1020.pdf"
+        }
+      ],
+      "recommendation": 69,
+      "tags": [
+        "日本近现代美术",
+        "春季馆藏"
+      ],
+      "why": "从馆藏中轮换选作，新会期并计划以日・韩美术史共同研究专题呈现巴黎双年展档案。",
+      "drawback": "具体展出作品有轮换，完整作品表待公布。",
+      "ticket_note": "官方年度计划明确2/9起所藏作品展成人1000日元，大学生500日元；票务销售情况待核。",
+      "source_url": "https://www.momat.go.jp/wp-content/uploads/2026/10/MOMAT_2027schedule_release_1020.pdf",
+      "ticket_url": null,
+      "learning_features": {
+        "subjects": [
+          "日本近现代美术",
+          "春季馆藏"
+        ],
+        "formats": [
+          "馆藏展"
+        ],
+        "experiences": [
+          "馆藏精选"
+        ],
+        "signals": [],
+        "content_profile": {
+          "art_regions": [
+            "日本艺术"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "periods": [
+            "近代",
+            "20世纪",
+            "当代"
+          ],
+          "media": [],
+          "art_traditions": [
+            "日本近现代美术"
+          ],
+          "content_focus": [
+            "馆藏精选",
+            "艺术史"
+          ]
+        }
+      }
+    },
+    {
+      "id": "momat-japan-korea-paris-biennale-2027",
+      "title": "日韓共同リサーチ・プロジェクト―パリ・ビエンナーレ・アーカイヴからひも解く日韓美術史（仮）",
+      "bucket": "future",
+      "category": "艺术展览",
+      "start_date": "2027-02-09",
+      "end_date": "2027-05-09",
+      "venue": "東京国立近代美術館",
+      "area": "竹橋",
+      "price_min": 1000,
+      "price_max": 1000,
+      "ticket_status": "unconfirmed",
+      "ticket_sale_start": null,
+      "ticket_deadline": null,
+      "announcement_date": null,
+      "last_verified_at": "2027-01-02",
+      "first_seen_at": "2027-01-02",
+      "backfilled_from_archive": true,
+      "release_history": [
+        {
+          "date": "2027-01-02",
+          "type": "archive_verification",
+          "announcement_month": "2026-10",
+          "source_url": "https://www.momat.go.jp/wp-content/uploads/2026/10/MOMAT_2027schedule_release_1020.pdf"
+        }
+      ],
+      "recommendation": 67,
+      "tags": [
+        "日韓美术史",
+        "巴黎双年展",
+        "档案研究"
+      ],
+      "why": "以巴黎双年展档案为切入口，呈现日韩美术史的跨国研究，属于春季藏品展小企画。",
+      "drawback": "展示作品详单待公布。",
+      "ticket_note": "属MOMATコレクション同期小企画，馆藏展成人1000日元；具体票务待核。",
+      "source_url": "https://www.momat.go.jp/wp-content/uploads/2026/10/MOMAT_2027schedule_release_1020.pdf",
+      "ticket_url": null,
+      "learning_features": {
+        "subjects": [
+          "日韓美术史",
+          "巴黎双年展",
+          "档案研究"
+        ],
+        "formats": [
+          "馆藏小企画"
+        ],
+        "experiences": [
+          "档案观看"
+        ],
+        "signals": [],
+        "content_profile": {
+          "art_regions": [
+            "日本艺术",
+            "东亚艺术",
+            "韩国艺术"
+          ],
+          "countries": [
+            "日本",
+            "韩国",
+            "法国"
+          ],
+          "periods": [],
+          "media": [
+            "档案资料"
+          ],
+          "art_traditions": [
+            "日本近现代美术",
+            "韩国近现代美术"
+          ],
+          "content_focus": [
+            "艺术史",
+            "档案研究"
+          ]
+        }
+      },
+      "parent_event_id": "momat-collection-2027-spring"
+    },
+    {
+      "id": "ichikawa-kei-hauntology00-2026",
+      "title": "市川慧 個展「HAUNTOLOGY 00」",
+      "bucket": "now",
+      "category": "艺术展览",
+      "start_date": "2026-12-26",
+      "end_date": "2027-01-24",
+      "venue": "GALLERY ROOM・A（KAIKA 東京）",
+      "area": "本所・浅草",
+      "price_min": 0,
+      "price_max": 0,
+      "ticket_status": "no_ticket",
+      "ticket_sale_start": null,
+      "ticket_deadline": null,
+      "announcement_date": "2026-11-25",
+      "last_verified_at": "2027-01-02",
+      "first_seen_at": "2027-01-02",
+      "backfilled_from_archive": true,
+      "release_history": [
+        {
+          "date": "2026-11-25",
+          "type": "announcement",
+          "source_url": "https://prtimes.jp/main/html/rd/p/000000465.000038948.html"
+        }
+      ],
+      "recommendation": 72,
+      "tags": [
+        "酒店空间记忆",
+        "现实与虚构",
+        "绘画与二次元"
+      ],
+      "why": "将写实绘画与二次元角色并置，以酒店客房遗留的陌生人时间与记忆为题，展出原创画作。",
+      "drawback": "商业画廊亦售作品；观看型展览。",
+      "ticket_note": "8:00–23:00，期间无休，官方确认免费参观，1/15闭幕派对。",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000465.000038948.html",
+      "ticket_url": "https://artsticker.app/events/171602",
+      "learning_features": {
+        "subjects": [
+          "酒店空间记忆",
+          "现实与虚构",
+          "绘画与二次元"
+        ],
+        "formats": [
+          "画廊个展"
+        ],
+        "experiences": [
+          "绘画观赏"
+        ],
+        "signals": [
+          "商业画廊"
+        ],
+        "content_profile": {
+          "art_regions": [
+            "日本视觉文化",
+            "国际当代艺术"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "periods": [
+            "当代"
+          ],
+          "media": [
+            "绘画",
+            "拼贴",
+            "混合媒介"
+          ],
+          "art_traditions": [
+            "当代艺术"
+          ],
+          "content_focus": [
+            "艺术家专题",
+            "酒店与时间"
+          ]
+        }
+      }
     }
   ],
   "meta": {
@@ -33278,8 +33594,8 @@
         "name": "三菱一号館美術館",
         "url": "https://mimt.jp/exhibition/",
         "status": "partial",
-        "inventory_count": null,
-        "added_count": 0,
+        "inventory_count": 4,
+        "added_count": 1,
         "missing_or_failure_reason": "已尝试入口及替代来源，四入口/分页与全量逐项比对仍未完成",
         "additional_checks": [
           {
@@ -33293,6 +33609,18 @@
             "status": "partial",
             "missing_or_failure_reason": "取得正文，尚未完成该入口全量清单比对",
             "checked_at": "2027-01-02T05:49:30Z"
+          },
+          {
+            "url": "https://mimt.jp/blog/museum/19770/",
+            "checked_at": "2027-01-02T05:53:30Z",
+            "status": "complete",
+            "missing_or_failure_reason": null
+          },
+          {
+            "url": "https://mimt.jp/small-gallery/",
+            "checked_at": "2027-01-02T05:53:30Z",
+            "status": "partial",
+            "missing_or_failure_reason": "核对当前小企画作为主展特別章，未来小企画仍待查"
           }
         ],
         "checked_at": "2027-01-02T05:49:30Z"
@@ -33545,8 +33873,8 @@
         "name": "東京国立近代美術館",
         "url": "https://www.momat.go.jp/exhibitions",
         "status": "partial",
-        "inventory_count": null,
-        "added_count": 0,
+        "inventory_count": 8,
+        "added_count": 2,
         "missing_or_failure_reason": "已尝试入口及替代来源，四入口/分页与全量逐项比对仍未完成",
         "additional_checks": [
           {
@@ -33584,6 +33912,12 @@
             "status": "partial",
             "missing_or_failure_reason": "取得正文，尚未完成该入口全量清单比对",
             "checked_at": "2027-01-02T05:49:30Z"
+          },
+          {
+            "url": "https://www.momat.go.jp/wp-content/uploads/2026/10/MOMAT_2027schedule_release_1020.pdf",
+            "checked_at": "2027-01-02T05:53:30Z",
+            "status": "complete",
+            "missing_or_failure_reason": null
           }
         ],
         "checked_at": "2027-01-02T05:49:30Z"
@@ -35902,10 +36236,16 @@
       {
         "source": "市川慧 HAUNTOLOGY 00",
         "url": "https://prtimes.jp/main/html/rd/p/000000465.000038948.html",
-        "checked_at": "2027-01-02T05:49:30Z",
+        "checked_at": "2027-01-02T05:53:30Z",
         "announcement_date": "2026-11-25",
-        "status": "pending",
-        "missing_or_failure_reason": "官方公告首段12/26、活动概要12/27，艺术家活动页为JS无正文；开幕日冲突待主办方更新。；本轮仍未完成可靠实质更新核验，保留线索。"
+        "status": "complete",
+        "missing_or_failure_reason": null,
+        "added_count": 1,
+        "added_ids": [
+          "ichikawa-kei-hauntology00-2026"
+        ],
+        "missing_count": 0,
+        "notes": "主办方原始公告及ArtSticker作品页均明确会期12/26–1/24、地址、免费入场。"
       },
       {
         "source": "横尾忠則 生老病死・異",
@@ -35930,7 +36270,7 @@
         "url": "https://www.tokyoartbeat.com/articles/-/0yen-museum-gallery-news-jan-202612",
         "checked_at": "2027-01-02T05:49:30Z",
         "pages_checked": 1,
-        "oldest_date_seen": "2026-12-27",
+        "oldest_date_seen": "2026-12-28",
         "status": "complete",
         "inventory_count": 6,
         "already_present_count": 4,
@@ -57939,7 +58279,7 @@
     "backfill_status": "partial",
     "feedback_learning_audit": {
       "status": "complete",
-      "checked_at": "2027-01-02T05:49:30Z",
+      "checked_at": "2027-01-02T05:54:00Z",
       "source_updated_at": "2026-12-26 07:25:17.161+00",
       "record_count": 252,
       "matched_count": 252,
@@ -58330,10 +58670,10 @@
     "last_run_summary": {
       "date": "2027-01-02",
       "original_count": 447,
-      "added_count": 15,
-      "added_now": 10,
-      "added_future": 5,
-      "backfilled_count": 10,
+      "added_count": 19,
+      "added_now": 11,
+      "added_future": 8,
+      "backfilled_count": 14,
       "added_ids": [
         "retsubasho-mon-2027",
         "senbonzakura-15th-yurakucho-2026",
@@ -58349,93 +58689,37 @@
         "wicked-shiki-tokyo-2027",
         "aladdin-shiki-tokyo-2027-h1",
         "back-to-future-shiki-tokyo-2026-27",
-        "teamlab-borderless-asymmetry-2026"
+        "teamlab-borderless-asymmetry-2026",
+        "mimt-kyoto-seasons-2027",
+        "momat-collection-2027-spring",
+        "momat-japan-korea-paris-biennale-2027",
+        "ichikawa-kei-hauntology00-2026"
       ],
       "retained_due": 251,
-      "retained_verified": 180,
-      "retained_pending": 71,
+      "retained_verified": 204,
+      "retained_pending": 47,
       "bucket_changes": 39,
       "status": "partial",
-      "notes": "1/2 PR TIMES 36发布者RSS/档案入口，12/19–1/2共有108条RSS近期条目；固定源/补充/替代共199个入口请求（176个正文达到可读标准），部分分页重复或有未排查入口，未完成全量清单。新增15项已核实基本会期会场内容。逐项留存核心字段匹配与待核记录见retained_refresh_audit。"
+      "notes": "1/2 PR TIMES 36发布者RSS/档案入口，12/19–1/2共有108条RSS近期条目；固定源/补充/替代共199个入口请求（176个正文达到可读标准），部分分页重复或有未排查入口，未完成全量清单。新增19项已核实基本会期会场内容。逐项留存核心字段匹配与待核记录见retained_refresh_audit。 二轮补录4项并定向核实24项前轮未决来源。"
     },
     "retained_refresh_audit": {
       "checked_at": "2027-01-02T05:49:30Z",
       "status": "partial",
       "due_count": 251,
       "source_access_count": 232,
-      "core_source_checked_count": 180,
-      "pending_count": 71,
+      "core_source_checked_count": 204,
+      "pending_count": 47,
       "source_urls_attempted": 195,
       "ticket_pages_attempted": 65,
       "ticket_pages_readable_count": 55,
       "ticket_terms_reviewed_count": 32,
-      "notes": "逐ID对照可解析的官方/正式票务正文并核标题、会场、会期字段；核心字段不明或需要人工判读保留待核。票务价格/销售条件与实时库存分开，未声称实时库存已核齐。上轮未决有效项目95项均重试。",
+      "notes": "逐ID对照可解析的官方/正式票务正文并核标题、会场、会期字段；核心字段不明或需要人工判读保留待核。票务价格/销售条件与实时库存分开，未声称实时库存已核齐。上轮未决有效项目95项均重试。 二轮定向检索逐项核对24项官方替代来源，其中日期纠正Julianknxx，确认馆方休馆及特定场次；其余待核继续保留。 source_access_count为首批原始官方/正式票务正文可读活动数，二轮替代来源成功数量单列。",
       "pending": [
-        {
-          "id": "nmwa-showa-conservation-2026",
-          "url": "https://www.nmwa.go.jp/en/exhibitions/",
-          "reason": "官方/票务正文不可读或无可解析内容；替代日历未取得完整证据",
-          "prior_pending_reason": "正文未获得: 无可读正文"
-        },
-        {
-          "id": "ann-veronica-janssens-hermes-2026",
-          "url": "https://www.hermes.com/jp/ja/content/401713-mgeditopagearticleforumf74/",
-          "reason": "核心字段待核：止日",
-          "prior_pending_reason": "核心字段待核: 名称,会場"
-        },
-        {
-          "id": "noguchi-infections-kahaku-2026",
-          "url": "https://prtimes.jp/main/html/rd/p/000001270.000047048.html",
-          "reason": "核心字段待核：标题",
-          "prior_pending_reason": "核心字段待核: 名称,会場,会期"
-        },
-        {
-          "id": "mori-art-award-katayama-2026",
-          "url": "https://www.mori.art.museum/jp/exhibitions/moricaf2026/index.html",
-          "reason": "核心字段待核：标题",
-          "prior_pending_reason": "核心字段待核: 名称,会場"
-        },
-        {
-          "id": "komura-yukidai-tamayama-shiseido-2026",
-          "url": "https://gallery.shiseido.com/jp/exhibition/tag_exhibition/future/",
-          "reason": "核心字段待核：标题、起日、止日",
-          "prior_pending_reason": "核心字段待核: 名称,会期"
-        },
-        {
-          "id": "awt-koji-kamoji-everyday-2026",
-          "url": "https://www.takeninagawa.com/en/exhibitions/15242/",
-          "reason": "核心字段待核：标题",
-          "prior_pending_reason": "核心字段待核: 名称,会期"
-        },
-        {
-          "id": "awt-julianknxx-space-un-2026",
-          "url": "https://spaceun.tokyo/exhibition_event/708/",
-          "reason": "核心字段待核：标题",
-          "prior_pending_reason": "核心字段待核: 名称"
-        },
-        {
-          "id": "robot-garden-shiki-tokyo-2026",
-          "url": "https://www.shiki.jp/applause/robot/",
-          "reason": "核心字段待核：标题、东京会场、起日",
-          "prior_pending_reason": "核心字段待核: 名称,会場,会期"
-        },
-        {
-          "id": "little-prince-tcv-2026",
-          "url": "https://tcv.roppongihills.com/jp/exhibitions/hoshinooujisama/index.html",
-          "reason": "核心字段待核：标题",
-          "prior_pending_reason": "核心字段待核: 名称"
-        },
         {
           "id": "metro-ishitsubutsu-2026",
           "url": "https://www.tokyometro.jp/news/2026/225526.html",
           "reason": "核心字段待核：东京会场",
           "prior_pending_reason": "正文未获得: HTTP Error 403: Forbidden"
-        },
-        {
-          "id": "masks-seikado-2026",
-          "url": "https://www.seikado.or.jp/exhibition/next_exhibition/",
-          "reason": "官方/票务正文不可读或无可解析内容；替代日历未取得完整证据",
-          "prior_pending_reason": "核心字段待核: 名称,会場,会期"
         },
         {
           "id": "lee-wal-jong-light-kcc-2026",
@@ -58456,28 +58740,10 @@
           "prior_pending_reason": "核心字段待核: 会場,会期"
         },
         {
-          "id": "lotus-sutra-suntory-2026",
-          "url": "https://www.suntory.co.jp/sma/exhibition/2026_4/index.html",
-          "reason": "官方/票务正文不可读或无可解析内容；替代日历未取得完整证据",
-          "prior_pending_reason": "正文未获得: HTTP Error 403: Forbidden"
-        },
-        {
-          "id": "kaiho-ever-after-crea-2026",
-          "url": "https://www.tohostage.com/ever_after/",
-          "reason": "核心字段待核：止日",
-          "prior_pending_reason": "核心字段待核: 会期"
-        },
-        {
           "id": "uo10-yurakucho-2026",
           "url": "https://uo10.jp/",
           "reason": "核心字段待核：起日、止日",
           "prior_pending_reason": "核心字段待核: 会期"
-        },
-        {
-          "id": "lion-king-tokyo-2027-h1",
-          "url": "https://www.shiki.jp/stage_schedule/?aj=0&ggc=4026&rid=0057",
-          "reason": "核心字段待核：起日、止日",
-          "prior_pending_reason": "核心字段待核: 名称,会期"
         },
         {
           "id": "dialogue-opus-mon-2027",
@@ -58486,34 +58752,10 @@
           "prior_pending_reason": "核心字段待核: 会場"
         },
         {
-          "id": "shiki-osama-tachikawa-2027",
-          "url": "https://www.shiki.jp/release_list/",
-          "reason": "核心字段待核：标题",
-          "prior_pending_reason": "核心字段待核: 名称,会場"
-        },
-        {
-          "id": "kaj-franck-opera-city-2027",
-          "url": "https://www.operacity.jp/ag/press/pdf/251205_2026sch.pdf",
-          "reason": "官方/票务正文不可读或无可解析内容；替代日历未取得完整证据",
-          "prior_pending_reason": "正文未获得: 无可读正文"
-        },
-        {
-          "id": "tokyo-art-book-fair-2026-jan2027",
-          "url": "https://www.mot-art-museum.jp/exhibitions/tokyo-art-book-fair-2026/",
-          "reason": "核心字段待核：起日、止日",
-          "prior_pending_reason": "核心字段待核: 名称,会期"
-        },
-        {
           "id": "okada-mosaico-kagurazaka-jan-2027",
           "url": "https://mosaico.jp/mosaic-world/nahomi-okada/nahomiokada16/",
           "reason": "核心字段待核：止日",
           "prior_pending_reason": "核心字段待核: 会期"
-        },
-        {
-          "id": "hina-genji-seikado-2027",
-          "url": "https://www.seikado.or.jp/exhibition/schedule/",
-          "reason": "官方/票务正文不可读或无可解析内容；替代日历未取得完整证据",
-          "prior_pending_reason": "核心字段待核: 名称,会場"
         },
         {
           "id": "sunpride-mot-2027",
@@ -58522,32 +58764,8 @@
           "prior_pending_reason": "核心字段待核: 名称"
         },
         {
-          "id": "dig-shibuya-2027",
-          "url": "https://prtimes.jp/main/html/rd/p/000000021.000131142.html",
-          "reason": "核心字段待核：东京会场",
-          "prior_pending_reason": "核心字段待核: 会場"
-        },
-        {
           "id": "edo-oshare-2027",
           "url": "https://prtimes.jp/a/?f=d38211-1140-07e359f994ed091b8d67abee223784d2.pdf",
-          "reason": "核心字段待核：标题",
-          "prior_pending_reason": "核心字段待核: 名称"
-        },
-        {
-          "id": "yamaga-seika-2027",
-          "url": "https://www.ejrcf.or.jp/gallery/exhibition.html",
-          "reason": "核心字段待核：标题",
-          "prior_pending_reason": "核心字段待核: 名称"
-        },
-        {
-          "id": "ghost-club-crea-2027",
-          "url": "https://www.tohostage.com/ghostclub/",
-          "reason": "核心字段待核：日期邻近、场次或更正需人工确认",
-          "prior_pending_reason": "核心字段待核: 名称"
-        },
-        {
-          "id": "kooza-tokyo-2027",
-          "url": "https://prtimes.jp/main/html/rd/p/000000037.000018172.html",
           "reason": "核心字段待核：标题",
           "prior_pending_reason": "核心字段待核: 名称"
         },
@@ -58562,12 +58780,6 @@
           "url": "https://www.tohostage.com/ragtime/",
           "reason": "核心字段待核：起日、止日",
           "prior_pending_reason": "核心字段待核: 会期"
-        },
-        {
-          "id": "shiki-elcos-tokyo-2027",
-          "url": "https://www.shiki.jp/applause/elcos/ticket_schedule/",
-          "reason": "核心字段待核：标题",
-          "prior_pending_reason": "核心字段待核: 名称"
         },
         {
           "id": "tsukista-10th-beyond-harvest-moon-2027",
@@ -58622,12 +58834,6 @@
           "url": "https://www.suntory.co.jp/sma/exhibition/future.html",
           "reason": "官方/票务正文不可读或无可解析内容；替代日历未取得完整证据",
           "prior_pending_reason": "正文未获得: HTTP Error 403: Forbidden"
-        },
-        {
-          "id": "kawashima-operacity-2027",
-          "url": "https://www.operacity.jp/ag/press/pdf/261209_2027sch.pdf",
-          "reason": "官方/票务正文不可读或无可解析内容；替代日历未取得完整证据",
-          "prior_pending_reason": "正文未获得: 无可读正文"
         },
         {
           "id": "dancing-bauhaus-shiodome-2027",
@@ -58726,11 +58932,6 @@
           "id": "teamlab-planets-body-waves-2026",
           "url": "https://prtimes.jp/main/html/rd/p/000001209.000007339.html",
           "reason": "核心字段待核：日期邻近、场次或更正需人工确认"
-        },
-        {
-          "id": "saishu-densha-tokyo-2026",
-          "url": "https://prtimes.jp/main/html/rd/p/000000081.000067263.html",
-          "reason": "核心字段待核：东京会场"
         },
         {
           "id": "edo-tokyo-immersive-audio-2026",
@@ -59681,8 +59882,105 @@
         {
           "id": "face-sompo-2028",
           "url": "https://www.sompo-museum.org/exhibitions/schedule/"
+        },
+        {
+          "id": "nmwa-showa-conservation-2026",
+          "url": "https://www.nmwa.go.jp/jp/exhibitions/2026showa100.html"
+        },
+        {
+          "id": "ann-veronica-janssens-hermes-2026",
+          "url": "https://www.hermes.com/jp/ja/content/401713-mgeditopagearticleforumf74/"
+        },
+        {
+          "id": "noguchi-infections-kahaku-2026",
+          "url": "https://www.kahaku.go.jp/tenji-event/nid00003997.html"
+        },
+        {
+          "id": "mori-art-award-katayama-2026",
+          "url": "https://www.mori.art.museum/jp/exhibitions/moricaf2026/"
+        },
+        {
+          "id": "komura-yukidai-tamayama-shiseido-2026",
+          "url": "https://gallery.shiseido.com/jp/exhibition/10043/"
+        },
+        {
+          "id": "awt-koji-kamoji-everyday-2026",
+          "url": "https://www.takeninagawa.com/exhibitions/15283/"
+        },
+        {
+          "id": "awt-julianknxx-space-un-2026",
+          "url": "https://spaceun.tokyo/en/"
+        },
+        {
+          "id": "robot-garden-shiki-tokyo-2026",
+          "url": "https://cms.shiki.jp/applause/robot/"
+        },
+        {
+          "id": "little-prince-tcv-2026",
+          "url": "https://tcv.roppongihills.com/jp/exhibitions/hoshinooujisama/06/index.html"
+        },
+        {
+          "id": "masks-seikado-2026",
+          "url": "https://www.seikado.or.jp/exhibition/next_exhibition/"
+        },
+        {
+          "id": "lotus-sutra-suntory-2026",
+          "url": "https://www.suntory.co.jp/sma/exhibition/2026_4/index.html"
+        },
+        {
+          "id": "kaiho-ever-after-crea-2026",
+          "url": "https://naotokaiho.com/contents/1094777"
+        },
+        {
+          "id": "shiki-osama-tachikawa-2027",
+          "url": "https://www.shiki.jp/applause/roba/ticket_schedule/"
+        },
+        {
+          "id": "kaj-franck-opera-city-2027",
+          "url": "https://www.operacity.jp/ag/exh306/j/visitus.php"
+        },
+        {
+          "id": "tokyo-art-book-fair-2026-jan2027",
+          "url": "https://tokyoartbookfair.com/news/16103/"
+        },
+        {
+          "id": "hina-genji-seikado-2027",
+          "url": "https://www.seikado.or.jp/xo_event/%E3%81%8A%E3%81%B2%E3%81%AA%E3%81%95%E3%81%BE%E3%81%A8%E6%B5%AE%E4%B8%96%E7%B5%B5%E3%81%AE%E6%BA%90%E6%B0%8F%E7%B5%B5/"
+        },
+        {
+          "id": "dig-shibuya-2027",
+          "url": "https://digshibuya.com/"
+        },
+        {
+          "id": "yamaga-seika-2027",
+          "url": "https://www.ejrcf.or.jp/gallery/exhibition.html"
+        },
+        {
+          "id": "ghost-club-crea-2027",
+          "url": "https://www.tohostage.com/ghostclub/"
+        },
+        {
+          "id": "kooza-tokyo-2027",
+          "url": "https://www.cirque-japan.jp/"
+        },
+        {
+          "id": "shiki-elcos-tokyo-2027",
+          "url": "https://www.shiki.jp/applause/elcos/"
+        },
+        {
+          "id": "lion-king-tokyo-2027-h1",
+          "url": "https://www.shiki.jp/applause/lionking/ticket_schedule/"
+        },
+        {
+          "id": "kawashima-operacity-2027",
+          "url": "https://www.operacity.jp/ag/press/pdf/261209_2027sch.pdf#page=2"
+        },
+        {
+          "id": "saishu-densha-tokyo-2026",
+          "url": "https://prtimes.jp/main/html/rd/p/000000081.000067263.html"
         }
-      ]
+      ],
+      "alternative_core_verified_count": 24
     },
     "last_manual_refresh_at": "2026-10-31",
     "additional_collection_runs": [
