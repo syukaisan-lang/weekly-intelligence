@@ -8200,6 +8200,36 @@
       "reason": "Link实际交易而非搜索意向；仅限该钱包，不能推断日本整体市场或因果",
       "domain": "AI与EC",
       "reviewed_at": "2026-12-28T05:59:05Z"
+    },
+    "a068398ee4b7002949": {
+      "source_signature": "cc8143c1",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "skip",
+      "confidence": "high",
+      "evidence": [
+        "2026年の越境ECヒットランキング1位は「おもちゃ・ホビー・グッズ」となり、購入件数は伸長率+70.6%と流通が拡大した。"
+      ],
+      "use": "海外購買動向の把握",
+      "gain": "Buyee実績だが国内ECではない",
+      "reason": "実測の伸長率はあるが主題が越境ECで対象外。国内施策への直接的な根拠なし。",
+      "domain": "越境EC",
+      "reviewed_at": "2027-01-02T03:00:15Z"
+    },
+    "04d957166e8d94c073": {
+      "source_signature": "a183da05",
+      "review_version": 41,
+      "two_pass": true,
+      "verdict": "brief",
+      "confidence": "high",
+      "evidence": [
+        "マーラータンは2025年夏ごろに注目され始めて以来、検索数が増え続けており、その勢いを維持している。"
+      ],
+      "use": "検索需要の仮説形成",
+      "gain": "検索の持続性を示す事例",
+      "reason": "検索実績と将来予測を区別。個別食品・雑貨中心で予測精度や売上検証がなく、摘要で十分。",
+      "domain": "消費者トレンド",
+      "reviewed_at": "2027-01-02T03:00:15Z"
     }
   }
 }
